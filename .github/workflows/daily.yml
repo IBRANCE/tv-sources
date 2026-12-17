@@ -1,0 +1,56 @@
+# 每日直播流水线：拉上游 → ffprobe 全量探测 → drift → 汇总报告 → 提交产物。
+# 只跑直播链：点播三级真探测需要 Java 宿主与本机真实源包（公开仓红线），留在本地 daily.sh。
+name: daily
+
+on:
+  schedule:
+    - cron: '30 23 * * *'   # UTC 23:30 = 北京 07:30，与本地 cron 错开半小时
+  workflow_dispatch:         # 手动触发（Actions 页面 Run workflow）
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # runner 自带 node/python3/ffmpeg，不用额外装
+      - name: 拉取并聚合上游
+        run: node scripts/fetch.mjs
+
+      - name: 直播存活探测（全量）
+        run: python3 scripts/probe-live.py --limit 0
+
+      - name: 上游漂移监控
+        run: python3 scripts/drift.py   # 无本机配置时 spider 段自动标 configExists=false
+
+      - name: 汇总报告
+        run: node scripts/report.mjs
+
+      - name: 提交产物
+        run: |
+          git config user.name 'tv-sources-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/drift.json
+          if git diff --cached --quiet; then
+            echo '产物无变化，跳过提交'
+          else
+            git commit -m "chore(daily): 更新聚合与探测产物 $(date -u '+%F')"
+            git push
+          fi
+
+      # 探测报告里只有域名级 URL；万一上游引入异常内容，用 artifact 留档排查
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe-details
+          path: cache/live-probe/
+          retention-days: 7
+          if-no-files-found: ignore

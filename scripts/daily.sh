@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# daily.sh —— 每日一轮：fetch → probe-live（全量）→ probe-vod → drift → report
+# daily.sh —— 每日一轮：fetch → probe-live（全量）→ probe-vod → pack-vod → drift → report → publish
 #
 # 为什么是 `set -uo pipefail` 而不是 `set -euo pipefail`：
 #   要求「某一步失败不中断后续」——-e 会在第一步就退出，vdo probe 挂掉时报告也不会生成，
@@ -9,14 +9,14 @@
 # 日志：cache/daily-logs/<YYYY-MM-DD>.log（cache/ 已 gitignore）
 # 用法：bash scripts/daily.sh [--only fetch,drift] [--skip probe-vod] [--dry-run] [--help]
 #
-# --only / --skip 按步骤名过滤，步骤名：fetch probe-live probe-vod drift report
-#   --only 常用于本地联调（只跑前两步，全量探测交给 cron 或专门的机器）。
+# --only / --skip 按步骤名过滤，步骤名：fetch probe-live probe-vod pack-vod drift report publish
+#   --only 常用于本地联调（只跑前几步）；--no-push 让 publish 只 commit 不 push。
 #
 set -uo pipefail
 
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO=$(cd "$HERE/.." && pwd)
-STEPS=(fetch probe-live probe-vod drift report)
+STEPS=(fetch probe-live probe-vod pack-vod drift report publish)
 NODE=${NODE:-node}
 PY=${PYTHON:-python3}
 
@@ -28,11 +28,13 @@ usage() {
 ONLY=""
 SKIP=""
 DRY_RUN=0
+NO_PUSH=0
 while (($#)); do
   case "$1" in
     --only) ONLY="${2:-}"; shift 2 || shift ;;
     --skip) SKIP="${2:-}"; shift 2 || shift ;;
     --dry-run) DRY_RUN=1; shift ;;
+    --no-push) NO_PUSH=1; shift ;;
     -h|--help) usage; exit 0 ;;
     *) printf '未知参数：%s\n' "$1" >&2; usage >&2; exit 2 ;;
   esac
@@ -126,8 +128,50 @@ run_step fetch      scripts/fetch.mjs      "$NODE" scripts/fetch.mjs
 # 全量探测必须显式 --limit 0：probe-live.py 的 --limit 默认 60（实测踩过：注释写"不传即全量"但默认抽样，存活率偏乐观）
 run_step probe-live scripts/probe-live.py  "$PY" scripts/probe-live.py --limit 0
 run_step probe-vod  scripts/probe-vod.py   "$PY" scripts/probe-vod.py
+run_step pack-vod   scripts/pack-vod.py    "$PY" scripts/pack-vod.py
 run_step drift      scripts/drift.py       "$PY" scripts/drift.py
 run_step report     scripts/report.mjs     "$NODE" scripts/report.mjs
+
+# publish：只提交直播链产物与脱敏报告。点播源包（cache/vod/）与完整站点配置绝不入库——
+# 本仓是公开仓，这个判断写死在这里而不是依赖调用者自觉。
+publish() {
+  local paths="dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/vod-probe.json report/drift.json"
+  git add $paths || return 0
+  if git diff --cached --quiet; then
+    say "[publish] 产物无变化，不提交"
+    return 0
+  fi
+  git commit -q -m "chore(daily): 更新聚合与探测产物 $(date '+%F')"
+  if ((NO_PUSH)); then
+    say "[publish] 已 commit（--no-push，留在本地）"
+  elif git push -q; then
+    say "[publish] 已提交并推送"
+  else
+    say "[publish] push 失败（网络/凭证），commit 留在本地"
+    return 1
+  fi
+}
+
+# publish 不走 run_step：run_step 只会执行外部命令，包一层让它同样吃 --only/--skip/--dry-run
+if step_enabled publish; then
+  RAN+=("publish")
+  say ""
+  say "──── [publish] $(date '+%T')"
+  if ((DRY_RUN)); then
+    say "[publish] $ git add <直播链产物> && commit && push"
+    RC[publish]=0
+  else
+    publish
+    rc=$?
+    RC[publish]=$rc
+    if ((rc == 0)); then
+      say "[publish] ✓ 完成 $(date '+%T')"
+    else
+      say "[publish] ✗ 失败 exit=$rc"
+      FAILED=$((FAILED + 1))
+    fi
+  fi
+fi
 
 say ""
 say "════════════════════════════════════════════════════════"
