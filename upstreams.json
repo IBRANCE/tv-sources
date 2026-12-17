@@ -1,0 +1,69 @@
+{
+  "$comment": "上游清单。live 数组每条是社区维护的直播源；vod 不从 GitHub 拉，默认读本机 TV 数据目录的 config.sites.json（真实源包，不入库），报告只留站点名与健康结论。",
+  "live": [
+    {
+      "name": "vbskycn",
+      "desc": "直播源（每日更新·社区维护）",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+      "mirrors": [
+        "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Guovin",
+      "desc": "公共直播源（每日更新）",
+      "format": "m3u",
+      "url": "https://guovin.github.io/iptv-api/result.m3u",
+      "mirrors": [],
+      "enabled": true
+    },
+    {
+      "name": "iptv-org",
+      "desc": "iptv-org 中文台（zho 语言包，一条顶 cn+hk+tw）",
+      "format": "m3u",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "mirrors": [],
+      "enabled": true
+    },
+    {
+      "name": "collect-tv-txt",
+      "desc": "kimwang1978 每日聚合（多格式）",
+      "format": "txt",
+      "url": "https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt",
+      "mirrors": [
+        "https://gh-proxy.com/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt"
+      ],
+      "enabled": false,
+      "$comment": "2026-12-17 实测上游两个候选文件都只剩 569 字节（内容已搬走），探测阶段发现其 merged_output.txt 只剩广告元数据；上游恢复后再开"
+    },
+    {
+      "name": "YueChan",
+      "desc": "YueChan 静态维护（港台补充）",
+      "format": "m3u",
+      "url": "https://raw.githubusercontent.com/YueChan/Static/main/api.m3u",
+      "mirrors": [],
+      "enabled": false,
+      "$comment": "默认关：与前三条重叠大，先聚合验证再开"
+    }
+  ],
+  "vod": {
+    "mode": "local-config",
+    "configCandidates": [
+      "~/.local/share/com.meow.tv/data/config.sites.json",
+      "server/host/data/config.sites.json"
+    ],
+    "$comment": "探测目标=本机已导入源包的 sites 表；jar 地址漂移由 drift 监控盯 config 的 spider 字段"
+  },
+  "groupZh": {
+    "CCTV": "央视", "cctv": "央视", "卫视": "卫视", "NewTV": "nova",
+    "News": "新闻", "General": "综合", "Undefined": "未分组", "Other": "其他",
+    "Sports": "体育", "Movie": "电影", "Series": "剧集", "Music": "音乐",
+    "Kids": "少儿", "Documentary": "纪实", "Entertainment": "综艺", "Educational": "教育",
+    "Food": "美食", "Shop": "购物", "Religious": "宗教", "Legislative": "政务",
+    "Animation": "动画", "Travel": "旅游", "Outdoor": "户外", "Weather": "气象",
+    "Science": "科教", "Culture": "文化", "Lifestyle": "生活", "Auto": "汽车",
+    "Business": "财经", "Classic": "经典", "Family": "家庭"
+  }
+}

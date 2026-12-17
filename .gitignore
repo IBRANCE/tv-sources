@@ -1,0 +1,9 @@
+node_modules/
+cache/
+tmp/
+*.log
+__pycache__/
+# 真实源包与站点配置绝不入库
+config.sites.json
+*.jar
+*.dex

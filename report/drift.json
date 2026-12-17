@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-12-17T14:57:19+08:00",
+  "timeoutSeconds": 15,
+  "concurrency": 4,
+  "elapsedSeconds": 6.0,
+  "upstreamsFile": "upstreams.json",
+  "upstreams": [
+    {
+      "name": "YueChan",
+      "desc": "YueChan 静态维护（港台补充）",
+      "enabled": false,
+      "url": "https://raw.githubusercontent.com/YueChan/Static/main/api.m3u",
+      "host": "raw.githubusercontent.com",
+      "ok": false,
+      "status": "broken",
+      "httpStatus": 404,
+      "latencyMs": 2569.1,
+      "method": "HEAD",
+      "error": "HTTP 404",
+      "changed": false,
+      "previousUrl": null,
+      "mirrors": []
+    },
+    {
+      "name": "Guovin",
+      "desc": "公共直播源（每日更新）",
+      "enabled": true,
+      "url": "https://guovin.github.io/iptv-api/result.m3u",
+      "host": "guovin.github.io",
+      "ok": true,
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 2112.6,
+      "method": "HEAD",
+      "error": null,
+      "changed": false,
+      "previousUrl": null,
+      "mirrors": []
+    },
+    {
+      "name": "collect-tv-txt",
+      "desc": "kimwang1978 每日聚合（多格式）",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt",
+      "host": "raw.githubusercontent.com",
+      "ok": true,
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 464.6,
+      "method": "HEAD",
+      "error": null,
+      "changed": false,
+      "previousUrl": null,
+      "mirrors": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt",
+          "host": "gh-proxy.com",
+          "ok": true,
+          "httpStatus": 200,
+          "latencyMs": 3032.1,
+          "method": "HEAD",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "iptv-org",
+      "desc": "iptv-org 中文台（zho 语言包，一条顶 cn+hk+tw）",
+      "enabled": true,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "host": "iptv-org.github.io",
+      "ok": true,
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 2587.6,
+      "method": "HEAD",
+      "error": null,
+      "changed": false,
+      "previousUrl": null,
+      "mirrors": []
+    },
+    {
+      "name": "vbskycn",
+      "desc": "直播源（每日更新·社区维护）",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+      "host": "raw.githubusercontent.com",
+      "ok": true,
+      "status": "ok",
+      "httpStatus": 200,
+      "latencyMs": 2462.3,
+      "method": "HEAD",
+      "error": null,
+      "changed": false,
+      "previousUrl": null,
+      "mirrors": [
+        {
+          "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+          "host": "gh-proxy.com",
+          "ok": true,
+          "httpStatus": 200,
+          "latencyMs": 3140.7,
+          "method": "HEAD",
+          "error": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "upstreams": 5,
+    "enabledUpstreams": 4,
+    "urls": 7,
+    "ok": 6,
+    "broken": 1,
+    "upstreamsBroken": 1,
+    "brokenUpstreams": [
+      "YueChan"
+    ],
+    "changed": 0,
+    "changedUpstreams": [],
+    "spiderChanged": false,
+    "spiderBroken": false
+  },
+  "spider": {
+    "configPath": "~/.local/share/com.meow.tv/data/config.sites.json",
+    "configExists": true,
+    "urlHost": "oss4liview.moji.com",
+    "fileName": "1abe79877806271570e8c466b5fe3476.jpg",
+    "declaredMd5": "0820e221d17afac4239893ffea24e065",
+    "md5": "0820e221d17afac4239893ffea24e065",
+    "previousMd5": "0820e221d17afac4239893ffea24e065",
+    "sizeBytes": 1070633,
+    "changed": false,
+    "broken": false,
+    "md5Mismatch": false,
+    "consecutiveBroken": 0,
+    "checkedAt": "2026-12-17T14:57:18+08:00",
+    "note": "md5 与上次一致"
+  }
+}

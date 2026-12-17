@@ -1,0 +1,7349 @@
+{
+  "generatedAt": "2026-12-17T15:14:12+0800",
+  "engine": {
+    "version": "unknown",
+    "sites": 327,
+    "configuredSites": 326,
+    "spiderJar": true,
+    "jars": [
+      {
+        "name": "607dbe55-spider.jar",
+        "ok": true,
+        "msg": null
+      },
+      {
+        "name": "bf90b03d-spider.jar",
+        "ok": true,
+        "msg": null
+      },
+      {
+        "name": "69882de-spider.jar",
+        "ok": true,
+        "msg": null
+      }
+    ]
+  },
+  "summary": {
+    "total": 327,
+    "searchOk": 110,
+    "detailOk": 108,
+    "playOk": 98,
+    "dead": 229,
+    "toolSites": [],
+    "reasonKinds": {
+      "empty": 59,
+      "timeout": 72,
+      "unknown": 88,
+      "source-down": 6,
+      "client-parse": 4
+    }
+  },
+  "sites": [
+    {
+      "key": "1080zyk4.com",
+      "name": "优质资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2181,
+        "count": 16,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 434
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "cdn.yzzy32-play.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": "",
+      "warmup": true
+    },
+    {
+      "key": "1080资源库",
+      "name": "1080资源库",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2794,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1555
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "yzzy.play-cdn17.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": "",
+      "warmup": true
+    },
+    {
+      "key": "155zy2.com",
+      "name": "155-资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1297,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 585
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "c.v155p.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "18av_py",
+      "name": "18av",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2398,
+        "count": 14,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1893
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "详情正常但无播放线路（vod_play_url 空）",
+      "diagnosisKind": "empty",
+      "stage": "play"
+    },
+    {
+      "key": "360zy.com",
+      "name": "360 资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2759,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 356
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "vod1.maowushi.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "360zyzz",
+      "name": "360资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3758,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1265
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "vod1.maowushi.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "360资源",
+      "name": "360资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2234,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 407
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "vod1.maowushi.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "51papaya_py",
+      "name": "51木瓜",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "6182104_py",
+      "name": "618大扫荡",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2791,
+        "count": 2,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 716
+      },
+      "play": {
+        "ok": true,
+        "ms": 2,
+        "urlHost": "8u3m21v2.krwwy.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "911baoliao_py",
+      "name": "911爆料网",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6632,
+        "count": 30,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 7140
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "详情正常但无播放线路（vod_play_url 空）",
+      "diagnosisKind": "empty",
+      "stage": "play"
+    },
+    {
+      "key": "91dashen_py",
+      "name": "91大神",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7524,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "91kdw_py",
+      "name": "91Porn蝌蚪窝",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3923,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 373
+      },
+      "play": {
+        "ok": true,
+        "ms": 2,
+        "urlHost": "m.892539.xyz"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "91md.me",
+      "name": "麻豆视频",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3453,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 522
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "t27.cdn2020.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "91porna_py",
+      "name": "91porna",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1463,
+        "count": 23,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2628
+      },
+      "play": {
+        "ok": true,
+        "ms": 2,
+        "urlHost": "yd-jhph-hls.bustvg.cn"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "AiNewDuoDuoGuard",
+      "name": "多多4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewGuanYingGuard",
+      "name": "观影4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewHuBanGuard",
+      "name": "虎斑4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10005,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewHuaJuanGuard",
+      "name": "花卷4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewJuTouGuard",
+      "name": "剧透4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewKuaiYingGuard",
+      "name": "快影4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10005,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewLaBiGuard",
+      "name": "蜡笔4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewLibvioGuard",
+      "name": "立播4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewMuOuGuard",
+      "name": "木偶4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10001,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewPianKuGuard",
+      "name": "盘库4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewWoNiu4KGuard",
+      "name": "蜗牛4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewWoggGuard",
+      "name": "玩偶4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10002,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewYiDong4KGuard",
+      "name": "逸动4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiNewZhiNan4KGuard",
+      "name": "原盘4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10005,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiPan1MeGuard",
+      "name": "盘迷4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AiQwMkvGuard",
+      "name": "七味4K",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AnimeAiGongHeGuoGuard",
+      "name": "共和动漫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AnimeAiMoDuGuard",
+      "name": "魔都动漫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AnimeCiYuanChengGuard",
+      "name": "次元动漫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "AnimeXiFanGuard",
+      "name": "稀饭动漫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard",
+      "name": "哔哩合集",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#2",
+      "name": "哔哩戏曲",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10007,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#3",
+      "name": "哔哩歌曲",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#4",
+      "name": "少儿教育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#5",
+      "name": "小学课堂",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#6",
+      "name": "初中课堂",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliGuard#7",
+      "name": "高中课堂",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BiliYsGuard",
+      "name": "哔哩影视",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BookAi23TingShuGuard",
+      "name": "爱上听书",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BookAiYueTingGuard",
+      "name": "悦庭听书",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BookHeMaGuard",
+      "name": "小马听书",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "BookHongGuoGuard",
+      "name": "小红听书",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "CK资源",
+      "name": "CK资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 6171,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "ChildrenAiBaoBaoGuard",
+      "name": "宝宝儿歌",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ChildrenAiBeiWaGuard",
+      "name": "贝贝儿歌",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ChildrenAiTuTuGuard",
+      "name": "兔兔儿歌",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "Douban",
+      "name": "豆瓣",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 1,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "DuanJuAiHaoKanGuard",
+      "name": "短剧好看",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "DuanJuAiQiMiaoGuard",
+      "name": "短剧小猫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "DuanJuAiWeiGuanGuard",
+      "name": "短剧小薇",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10002,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "DuanJuAiXingYaGuard",
+      "name": "短剧星星",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "FakeAi115ShareGuard",
+      "name": "115分享",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "LiveAiDouYuGuard",
+      "name": "斗鱼直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "LiveAiHuYaGuard",
+      "name": "虎牙直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ManJuAiHeMaGuard",
+      "name": "漫短小马",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ManJuAiHongGuoGuard",
+      "name": "漫短小红",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ManJuAiHuoLongGuard",
+      "name": "漫剧小龙",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ManJuAiQiMaoGuard",
+      "name": "漫剧小猫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10006,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "ManJuAiXiFanGuard",
+      "name": "漫短小喜",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "MusicAi163Guard",
+      "name": "易听音乐",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "MusicAiKuWoaGuard",
+      "name": "小酷音乐",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10006,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "MusicAiQingTingGuard",
+      "name": "蜻蜓电台",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10007,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "MusicAiTangDouGuard",
+      "name": "跳舞教学",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "MyPanGuard",
+      "name": "我的网盘",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "Naixxzy.com",
+      "name": "奶香资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 1848,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "NewDouBanGuard",
+      "name": "免费分享",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "NewDouBanGuard#2",
+      "name": "更新日期20261208",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10005,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "PanConfigGuard",
+      "name": "配置中心",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "PushGuard",
+      "name": "推送",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SoAiAiPanSoGuard",
+      "name": "爱盘综合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SoAiHaiYinGuard",
+      "name": "盘搜综合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10005,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SoAiPanSooGuard",
+      "name": "九七综合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SoAiQuanPanGuard",
+      "name": "全盘综合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SoKaKaGuard",
+      "name": "卡卡综合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiFeiQiuGuard",
+      "name": "飞球体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiGuaZiGuard",
+      "name": "瓜子体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiKaFeiGuard",
+      "name": "咖啡体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiKanQiuTongGuard",
+      "name": "球通体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiKanqiuGuard",
+      "name": "八八体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "SportAiWweGuard",
+      "name": "WWE体育",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "U酷资源",
+      "name": "U酷资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2013,
+        "count": 6,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 5175
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "ukzyvod3.ukubf5.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiBoBoGuard",
+      "name": "伯伯秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiDuBoKuGuard",
+      "name": "独播秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiGuLuGuard",
+      "name": "咕噜秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10000,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiGuaZiGuard",
+      "name": "瓜子秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiHanXiaoQuanGuard",
+      "name": "韩剧秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 12622,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiIkanBotGuard",
+      "name": "爱看采集",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiJianPianGuard",
+      "name": "贱片秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 7489,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1849
+      },
+      "play": {
+        "ok": true,
+        "ms": 1665,
+        "urlHost": "mv.gzlcl.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiJuXiaFanGuard",
+      "name": "下饭秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4733,
+        "count": 24,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1010
+      },
+      "play": {
+        "ok": true,
+        "ms": 2868,
+        "urlHost": "xg.minotv.cn"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiJuZhiGuard",
+      "name": "橘汁秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3732,
+        "count": 21,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1927
+      },
+      "play": {
+        "ok": true,
+        "ms": 2339,
+        "urlHost": "v9-forum.picovr.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiPingGuoGuard",
+      "name": "苹果秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3266,
+        "count": 21,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1426
+      },
+      "play": {
+        "ok": true,
+        "ms": 2219,
+        "urlHost": "onvideo-safety.ssrcdn.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiReBoGuard",
+      "name": "热播秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3127,
+        "count": 1,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1455
+      },
+      "play": {
+        "ok": true,
+        "ms": 2393,
+        "urlHost": "43.248.96.62"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiWenCaiGuard",
+      "name": "文才秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3632,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2269
+      },
+      "play": {
+        "ok": true,
+        "ms": 1298,
+        "urlHost": "ppvod011.blbtgg.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAiYiYsGuard",
+      "name": "伊影秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 18175,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "WexAiYueYueGuard",
+      "name": "闪电秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 9502,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 5231
+      },
+      "play": {
+        "ok": true,
+        "ms": 5006,
+        "urlHost": "127.0.0.1"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAppV7Guard",
+      "name": "师兄秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAppV7Guard#2",
+      "name": "粉猪秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "WexAppV7Guard#3",
+      "name": "追剧秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5735,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 4882
+      },
+      "play": {
+        "ok": true,
+        "ms": 2251,
+        "urlHost": "49.233.180.127"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAppV7Guard#4",
+      "name": "柚子秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6261,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 4722
+      },
+      "play": {
+        "ok": true,
+        "ms": 1660,
+        "urlHost": "svip.ryplay16.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "WexAppV7Guard#5",
+      "name": "太奇秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3990,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2451
+      },
+      "play": {
+        "ok": false,
+        "ms": 10009,
+        "urlHost": ""
+      },
+      "diagnosis": "播放 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "play"
+    },
+    {
+      "key": "WexAppV7Guard#6",
+      "name": "黄人秒播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2740,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2926
+      },
+      "play": {
+        "ok": false,
+        "ms": 10010,
+        "urlHost": ""
+      },
+      "diagnosis": "播放 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "play"
+    },
+    {
+      "key": "WexFengYe4KGuard",
+      "name": "小枫秒播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 19043,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "WoGGGuard",
+      "name": "玩偶哥哥4K弹幕饭太硬",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2262,
+        "count": 31,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1831
+      },
+      "play": {
+        "ok": false,
+        "ms": 10009,
+        "urlHost": ""
+      },
+      "diagnosis": "播放 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "play"
+    },
+    {
+      "key": "acfan_py",
+      "name": "AcFan",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "aidan_video",
+      "name": "艾旦福利视频",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2661,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2104
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "lzv34.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "aidjst_py",
+      "name": "Ai顶级涩图",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "aijav_py",
+      "name": "AiJav",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "airav_py",
+      "name": "疯AV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "aituitu_py",
+      "name": "爱推图",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "aosikazy.com",
+      "name": "-奥斯卡-",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 9412,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "api.guangsuapi.com",
+      "name": "光速资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5396,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 366
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v.gsuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "api.ukuapi88.com",
+      "name": "U酷影视",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "apidanaizi.com",
+      "name": "-大奶子-",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "apilj.com",
+      "name": "辣椒资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 9357,
+        "count": 20,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 222
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vip7.ljplay261208.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "apilsbzy1.com",
+      "name": "-老色逼-",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "apiyutu.com",
+      "name": "玉兔资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "app7555",
+      "name": "555影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 8218,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 752
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "svip.ryplay16.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "avtop10_py",
+      "name": "AVTOP10",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7880,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "aw51_py",
+      "name": "51暗网",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "baopianku_py",
+      "name": "爆片库",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "bdzy1.com",
+      "name": "百度云zy",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6853,
+        "count": 10,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 7085
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "b2.bdzybf22.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "bfzy.tv",
+      "name": "暴风资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 7866,
+        "count": 20,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 196
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "c1.ddbbffcdn.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "bili_zhibo_py",
+      "name": "哔哩直播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 651,
+        "count": 1,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 138
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "cn-gdgz-fx-01-17.bilivideo.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "builtin_光速资源",
+      "name": "光速资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 387,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 144
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "v.gsuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "builtin_量子资源",
+      "name": "量子资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 14083,
+        "count": 20,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 400
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "v.cdnlz28.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "builtin_闪电资源",
+      "name": "闪电资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4939,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "caiji.moduapi.cc",
+      "name": "魔都动漫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "cartoonporno_py",
+      "name": "成人卡通",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "chimei_py",
+      "name": "魑魅魍魉",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "cj.lzcaiji.com",
+      "name": "量子资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5365,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 211
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "lzcdn33v1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "ckzy.me",
+      "name": "CK-资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7037,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "daily_battle_daluandou_py",
+      "name": "每日大乱斗Python",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "didizy.com",
+      "name": "滴滴资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5299,
+        "count": 14,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 5853
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v.didibo2.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "donw",
+      "name": "DONW影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2620,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2344
+      },
+      "play": {
+        "ok": false,
+        "ms": 1285,
+        "urlHost": ""
+      },
+      "diagnosis": "播放地址为空",
+      "diagnosisKind": "empty",
+      "stage": "play"
+    },
+    {
+      "key": "doudouzy.com",
+      "name": "豆豆资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5530,
+        "count": 16,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 428
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v.didibo2.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "douyin_py",
+      "name": "抖阴",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "duanju_57_py",
+      "name": "57短剧Python",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "dyttzy",
+      "name": "电影天堂",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6119,
+        "count": 10,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": false,
+        "ms": 3322
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索正常但详情为空",
+      "diagnosisKind": "empty",
+      "stage": "detail"
+    },
+    {
+      "key": "dyttzyapi.com",
+      "name": "电影天堂",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 10498,
+        "count": 7,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 718
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "svip.dyttplay1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "fanhaowang_py",
+      "name": "番号网",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "fcjav_py",
+      "name": "FCJAV",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 948,
+        "count": 1,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 323
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "详情正常但无播放线路（vod_play_url 空）",
+      "diagnosisKind": "empty",
+      "stage": "play"
+    },
+    {
+      "key": "ffzyapi.com",
+      "name": "非凡资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5103,
+        "count": 13,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 538
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vod.feifei-online.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "fhapi9.com",
+      "name": "番号资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1643,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2895
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "15fh2602.fhv2026.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "fuli74p_py",
+      "name": "74P福利图",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "gaokao_py",
+      "name": "三年高考五年模拟",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "getav_py",
+      "name": "GetAV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "guotianxiang_py",
+      "name": "国色天香",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1991,
+        "count": 5,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 138
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "wcqp.rhpeda.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "haolaiwu_py",
+      "name": "好莱污影院",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3810,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "hdb_py",
+      "name": "黄豆瓣",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 149,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "heiliaozy.cc",
+      "name": "黑料资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2503,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 5517
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "bf.qugt.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "hhlz_py",
+      "name": "嘿嘿连载",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 16,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "hhzy",
+      "name": "黄河资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3749,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 171
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.hhuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "hjsq_py",
+      "name": "海角社区",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2736,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1732
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "127.0.0.1"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "hsck_py",
+      "name": "黄色仓库",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "hsckzy.xyz",
+      "name": "黄色仓库",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5711,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 336
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hsckyun.yeffpe.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "huangdou_new_py",
+      "name": "黄豆短剧",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5368,
+        "count": 1,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 235
+      },
+      "play": {
+        "ok": true,
+        "ms": 196,
+        "urlHost": "lzlukvca.cc"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "hubff_py",
+      "name": "hubff",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "huoporn_py",
+      "name": "HuoPorn",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8730,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "iKun资源",
+      "name": "iKun资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4503,
+        "count": 14,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 479
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "bfikuncdn.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "ikunzy.com",
+      "name": "iKun资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5817,
+        "count": 14,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 701
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "bfikuncdn.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "iqiyizyapi.com",
+      "name": "-爱奇艺-",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 6534,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "javdb_py",
+      "name": "JavDB",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "javgg_py",
+      "name": "JavGG",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jinguo_py",
+      "name": "禁果短剧",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jingxian_py",
+      "name": "精仙阁",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jinricp_py",
+      "name": "JinriCP韩国女团",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jinyingzy.com",
+      "name": "金鹰点播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4750,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 629
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "hd.kuktxu.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "jiuheyi_py",
+      "name": "九合一",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jkunzyapi.com",
+      "name": "jkun资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6122,
+        "count": 13,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 405
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "sryndbsfvd.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "jpsn_py",
+      "name": "极品少女",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_GG盘",
+      "name": "网盘  GG盘js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_TG搜索",
+      "name": "网盘  TG搜索js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 383,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：fetch failed",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "js_TRex",
+      "name": "网盘  T-Rexjs",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_TY影视",
+      "name": "影视  TY影视js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 342,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：fetch failed",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "js_剧迷",
+      "name": "影视  剧迷js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 381,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：fetch failed",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "js_奇点搜索",
+      "name": "网盘  奇点搜索js",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 8705,
+        "count": 4,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "pan.quark.cn"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "js_库库光影",
+      "name": "网盘  库库光影js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_无名小站",
+      "name": "网盘  无名小站js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_清欢短剧",
+      "name": "网盘  清欢短剧js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 472,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：fetch failed",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "js_珈珈搜索",
+      "name": "网盘  珈珈搜索js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 5448,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "js_盘搜",
+      "name": "网盘  盘搜js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 495,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：fetch failed",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "js_袋鼠影视",
+      "name": "影视  袋鼠影视js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7759,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_追新番",
+      "name": "网盘  追新番js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "js_韩小圈",
+      "name": "影视  韩小圈js",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "jszy",
+      "name": "极速资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3487,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 378
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "vv.jisuzyv.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "jszyapi.com",
+      "name": "极速资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3896,
+        "count": 8,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1064
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vv.jisuzyv.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "juhe_py",
+      "name": "采集聚合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "kafei_zhibo_py",
+      "name": "咖啡直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "km_py",
+      "name": "快猫",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 13,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "knm111_py",
+      "name": "口爆大全AV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 11371,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "kpsp_py",
+      "name": "看片视频",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1007,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 587
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "hm-img.hdstfb.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "kuaichezy.com",
+      "name": "快车资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4481,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "kuangbiao_py",
+      "name": "狂飙短剧",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "kugou_py",
+      "name": "酷狗直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 9144,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "lbapi9.com",
+      "name": "乐播资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 15774,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "lclf_py",
+      "name": "绿茶楼凤",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 15,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "live_py",
+      "name": "直播盒子",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 18,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "lovedan.net",
+      "name": "艾旦影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5770,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1761
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "lzv34.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "luojubj_py",
+      "name": "萝莉聚集",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "lusushequ_py",
+      "name": "六速社区Python",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "luwangi_py",
+      "name": "撸王宝典",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10515,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "lzizy.net",
+      "name": "量子影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6696,
+        "count": 20,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 283
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v.cdnlz29.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "madouyy_py",
+      "name": "麻豆影院",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "mamazipai_py",
+      "name": "妈妈自拍",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "mdtv_py",
+      "name": "麻豆TV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "mimei_py",
+      "name": "迷妹网",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "missav_py",
+      "name": "MissAV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "mitao_py",
+      "name": "蜜桃源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "mitaoyuan_py",
+      "name": "蜜桃源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3880,
+        "count": 6,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1064
+      },
+      "play": {
+        "ok": true,
+        "ms": 613,
+        "urlHost": "chisha.pplom.cn"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "miyun_py",
+      "name": "蜜云视频",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "mmav_py",
+      "name": "猫咪AV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 25,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "mmmh_py",
+      "name": "迷妹漫画",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 6180,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "mtzy.me",
+      "name": "茅台资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4992,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "mw_py",
+      "name": "漫蛙",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3001,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "nvshenxuesheng_py",
+      "name": "女神学生",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8006,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "one_py",
+      "name": "one",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 26,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "oumei_py",
+      "name": "欧美大片直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7178,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "pandalive_pro_py",
+      "name": "PandaLive专业版",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "pandalive_py",
+      "name": "熊猫直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10070,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "pektino_py",
+      "name": "推特涩涩",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 9893,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "pipixia_py",
+      "name": "皮皮虾",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：MissingSchema: Invalid URL '/apptov5/v1/search/lists?wd=狂飙&p…",
+      "diagnosisKind": "source-down",
+      "stage": "search"
+    },
+    {
+      "key": "qimao_py",
+      "name": "七猫高清",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "qzjp_py",
+      "name": "茄子精品",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "rijiushengqing_py",
+      "name": "日久生情",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "rryy_py",
+      "name": "2048",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 30,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "shandianzy.com",
+      "name": "闪电资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 6175,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "shayuapi.com",
+      "name": "鲨鱼资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 10382,
+        "count": 20,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 362
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vip8.3sybf.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "shenshi_comic_py",
+      "name": "绅士漫画",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "sifangyanjiushuo_py",
+      "name": "私房研究所",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "sise_image_py",
+      "name": "四色图片",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "sise_py",
+      "name": "四色",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "siwaletu_py",
+      "name": "丝袜乐土",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7615,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "slapibf.com",
+      "name": "森林资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5168,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 357
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "232402.sl3split.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "suonizy.net",
+      "name": "索尼资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 17387,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "thisav_py",
+      "name": "蝴蝶ThisAV完整版",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "thzy8.me",
+      "name": "桃花资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3390,
+        "count": 19,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1234
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "thm3u8.co"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tiktok_lianbo_py",
+      "name": "TikTok连播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 14,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "tuiimg_py",
+      "name": "推图网",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 2,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "tuite_py",
+      "name": "推特APP",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "tv_back-023_csp_SNzy",
+      "name": "索尼高清ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 14825,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "tv_back-023_csp_非凡资源",
+      "name": "非凡资源ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 7973,
+        "count": 8,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": false,
+        "ms": 5435
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索正常但详情为空",
+      "diagnosisKind": "empty",
+      "stage": "detail"
+    },
+    {
+      "key": "tv_back-023_taopian",
+      "name": "淘片采集ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2449,
+        "count": 15,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 3998
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "sd8.taopianplay1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-023_火狐",
+      "name": "火狐采集ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5446,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 194
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.hhuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-023_百度",
+      "name": "百度采集ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 19230,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "tv_back-023_虎牙",
+      "name": "虎牙采集ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4277,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 420
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hd.kuktxu.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-023_量子资源",
+      "name": "量子资源ok线路1",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 13051,
+        "count": 20,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 439
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v.cdnlz28.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-024_360",
+      "name": "360采集荐片",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 950,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 814
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vod1.maowushi.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-024_暴風",
+      "name": "暴風采集荐片",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 8092,
+        "count": 20,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 638
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "c1.ddbbffcdn.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-024_索尼",
+      "name": "索尼采集荐片",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 1264,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "tv_back-026_JuLiang",
+      "name": "巨量资源1号VIP源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1864,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2297
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "jimaoys88.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-026_feifan",
+      "name": "非凡资源1号VIP源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5572,
+        "count": 13,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 3511
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vod.feifei-online.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "tv_back-026_tiantang",
+      "name": "天堂资源1号VIP源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4169,
+        "count": 10,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 499
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vip.dytt-broadcast.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "vvvideo_py",
+      "name": "VV视频",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "wangluo_zhibo_py",
+      "name": "网络直播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回非 JSON（null）",
+      "diagnosisKind": "client-parse",
+      "stage": "search"
+    },
+    {
+      "key": "wujinzy.com",
+      "name": "无尽影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4799,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 532
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v10.ppqrrs.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "wujinzy.me",
+      "name": "无尽资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5170,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 214
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v10.ppqrrs.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "wuyuetian_py",
+      "name": "五月天",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "wuyuexingkong_py",
+      "name": "五月星空",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "www.haohuazy.com",
+      "name": "豪华资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 253,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 126
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.hhuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.hongniuzy.com",
+      "name": "红牛资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3254,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 396
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hn.bfvvs.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.huyaapi.com",
+      "name": "虎牙资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 588,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 400
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hd.kuktxu.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.jingpinx.com",
+      "name": "精品资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 7515,
+        "count": 8,
+        "word": "庆余年"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 619
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "aim3u8.vip"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.kxgav.com",
+      "name": "白嫖资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 8560,
+        "count": 2,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 365
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "video60.bpzy1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.maoyanzy.com",
+      "name": "猫眼资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1545,
+        "count": 9,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 195
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.maoyanplay.top"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.moduzy.net",
+      "name": "魔都资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4751,
+        "count": 15,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 811
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.modujx17.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.msnii.com",
+      "name": "-美少女-",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6453,
+        "count": 1,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 311
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "video38.msn17.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.pgxdy.com",
+      "name": "-黄AVZY",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 7663,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "www.ryzyw.com",
+      "name": "如意资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 6509,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 719
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "svip.ryplay16.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "www.subozy.com",
+      "name": "速播资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 1865,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "x99dh_comic_py",
+      "name": "X99漫画导航",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 923,
+        "count": 4,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 6151
+      },
+      "play": {
+        "ok": false,
+        "ms": 4804,
+        "urlHost": ""
+      },
+      "diagnosis": "播放地址不是 http（需 parse 解析）",
+      "diagnosisKind": "client-parse",
+      "stage": "play"
+    },
+    {
+      "key": "x99dh_video_py",
+      "name": "X99视频导航",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5447,
+        "count": 36,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 676
+      },
+      "play": {
+        "ok": false,
+        "ms": 1,
+        "urlHost": ""
+      },
+      "diagnosis": "播放地址为空",
+      "diagnosisKind": "empty",
+      "stage": "play"
+    },
+    {
+      "key": "xgongchang_py",
+      "name": "X工厂",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "xiaohetang_py",
+      "name": "蝴蝶影视小荷塘",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "xiaojizy.live",
+      "name": "小鸡资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5789,
+        "count": 8,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1956
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "xjzym3u-api.cdn-xj.cc"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "xiaoxuemei_py",
+      "name": "小学妹",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2393,
+        "count": 10,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1
+      },
+      "play": {
+        "ok": true,
+        "ms": 6576,
+        "urlHost": "vostrely.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "xingba111.com",
+      "name": "杏吧资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1906,
+        "count": 13,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 203
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v6.xbp866.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "xinlangapi.com",
+      "name": "新浪资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1923,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 377
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.xluuss.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "xiongmao_py",
+      "name": "熊猫福利",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 305,
+        "count": 15,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 164
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "127.0.0.1"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "xiuxiu_py",
+      "name": "秀秀",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "xjjjuhe_py",
+      "name": "小姐姐聚合",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "yaseyingku_py",
+      "name": "亚色影库",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2776,
+        "count": 44,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 751
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "jhyfcdcjugdell.cfd"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "yayazy3.com",
+      "name": "鸭鸭资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 9452,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "yemah_py",
+      "name": "野马中文",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "yeshe_py",
+      "name": "夜社",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8007,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "yeyehanmeng_py",
+      "name": "夜夜春梦",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "yhzy.cc",
+      "name": "樱花资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "yidouge_py",
+      "name": "一抖阁",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3003,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "ytblive_py",
+      "name": "YouTube直播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1048,
+        "count": 5,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1791
+      },
+      "play": {
+        "ok": false,
+        "ms": 1,
+        "urlHost": ""
+      },
+      "diagnosis": "播放地址不是 http（需 parse 解析）",
+      "diagnosisKind": "client-parse",
+      "stage": "play"
+    },
+    {
+      "key": "yuesetv_py",
+      "name": "悦色TV",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3004,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "yumeige_agg_py",
+      "name": "阅妹阁聚合",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1547,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1056
+      },
+      "play": {
+        "ok": true,
+        "ms": 1,
+        "urlHost": "hm-vip.hdstfb.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "zangjige_py",
+      "name": "藏姬阁",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8007,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "zhibo_pingtai_py",
+      "name": "直播平台",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 408,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回非 JSON（null）",
+      "diagnosisKind": "client-parse",
+      "stage": "search"
+    },
+    {
+      "key": "zhiboluping_py",
+      "name": "直播录屏",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "zhizhewanshui_py",
+      "name": "智者玩水",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8008,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
+      "diagnosisKind": "timeout",
+      "stage": "search"
+    },
+    {
+      "key": "zuida.xyz",
+      "name": "最大资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "zuidazy.co",
+      "name": "最大点播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 9166,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "丫丫点播",
+      "name": "丫丫点播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 2961,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "光速资源",
+      "name": "光速资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10010,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "天涯资源",
+      "name": "天涯资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 8483,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "如意资源",
+      "name": "如意资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4684,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2817
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "svip.ryplay16.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "影视工厂",
+      "name": "影视工厂",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4281,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 169
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "lzcdn33v1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "快车资源",
+      "name": "快车资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 3314,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "新浪点播",
+      "name": "新浪点播",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 581,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 332
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.xluuss.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "无尽资源",
+      "name": "无尽资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3560,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 123
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v10.ppqrrs.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "暴风资源",
+      "name": "暴风资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3668,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 179
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "s3.bfllvip.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "最大资源",
+      "name": "最大资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2674,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 142
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "v15.zuidazym3u8.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "极速资源",
+      "name": "极速资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4055,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 385
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vv.jisuzyv.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "樱花资源",
+      "name": "樱花资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "牛牛点播",
+      "name": "牛牛点播",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4633,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "电影天堂资源",
+      "name": "电影天堂资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 5050,
+        "count": 10,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 306
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vip.dytt-broadcast.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "百度云资源",
+      "name": "百度云资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 10009,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索 返回空响应",
+      "diagnosisKind": "unknown",
+      "stage": "search"
+    },
+    {
+      "key": "索尼资源",
+      "name": "索尼资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 5750,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "红牛资源",
+      "name": "红牛资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1878,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 2002
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hn.bfvvs.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "茅台资源",
+      "name": "茅台资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4379,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 4539,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 140
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hd.kuktxu.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "豪华资源",
+      "name": "豪华资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 2004,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 176
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.hhuus.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "速播资源",
+      "name": "速播资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 939,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 166
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.xluuss.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "量子资源站",
+      "name": "量子资源站",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3532,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 872
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "lzcdn33v1.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "金鹰资源",
+      "name": "金鹰资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 3969,
+        "count": 20,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 369
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "hd.kuktxu.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "閃電资源",
+      "name": "閃電资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 4972,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    },
+    {
+      "key": "非凡影视",
+      "name": "非凡影视",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 14001,
+        "count": 3,
+        "word": "三体"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 3492
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "vip.ffzy-plays.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "魔都资源",
+      "name": "魔都资源",
+      "kind": "site",
+      "search": {
+        "ok": true,
+        "ms": 1922,
+        "count": 15,
+        "word": "狂飙"
+      },
+      "detail": {
+        "ok": true,
+        "ms": 1574
+      },
+      "play": {
+        "ok": true,
+        "ms": 0,
+        "urlHost": "play.modujx17.com"
+      },
+      "diagnosis": "正常",
+      "diagnosisKind": "ok",
+      "stage": ""
+    },
+    {
+      "key": "鸭鸭资源",
+      "name": "鸭鸭资源",
+      "kind": "site",
+      "search": {
+        "ok": false,
+        "ms": 1330,
+        "count": 0
+      },
+      "detail": {
+        "ok": false,
+        "ms": 0
+      },
+      "play": {
+        "ok": false,
+        "ms": 0,
+        "urlHost": ""
+      },
+      "diagnosis": "搜索无结果（接口可达，词全空）",
+      "diagnosisKind": "empty",
+      "stage": "search"
+    }
+  ]
+}

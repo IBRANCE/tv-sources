@@ -1,0 +1,153 @@
+#!/usr/bin/env bash
+#
+# daily.sh —— 每日一轮：fetch → probe-live（全量）→ probe-vod → drift → report
+#
+# 为什么是 `set -uo pipefail` 而不是 `set -euo pipefail`：
+#   要求「某一步失败不中断后续」——-e 会在第一步就退出，vdo probe 挂掉时报告也不会生成，
+#   而报告恰恰是失败时最该有的东西。所以这里显式记账每个步骤的 exit code，最后汇总。
+#
+# 日志：cache/daily-logs/<YYYY-MM-DD>.log（cache/ 已 gitignore）
+# 用法：bash scripts/daily.sh [--only fetch,drift] [--skip probe-vod] [--dry-run] [--help]
+#
+# --only / --skip 按步骤名过滤，步骤名：fetch probe-live probe-vod drift report
+#   --only 常用于本地联调（只跑前两步，全量探测交给 cron 或专门的机器）。
+#
+set -uo pipefail
+
+HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+REPO=$(cd "$HERE/.." && pwd)
+STEPS=(fetch probe-live probe-vod drift report)
+NODE=${NODE:-node}
+PY=${PYTHON:-python3}
+
+usage() {
+  sed -n '3,16p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
+  printf '\n可选参数：\n  --only a,b   只跑这些步骤\n  --skip a,b   跳过这些步骤\n  --dry-run    只打印将要执行的命令\n'
+}
+
+ONLY=""
+SKIP=""
+DRY_RUN=0
+while (($#)); do
+  case "$1" in
+    --only) ONLY="${2:-}"; shift 2 || shift ;;
+    --skip) SKIP="${2:-}"; shift 2 || shift ;;
+    --dry-run) DRY_RUN=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) printf '未知参数：%s\n' "$1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+in_list() { # in_list needle csv
+  [[ -z "$2" ]] && return 1
+  local IFS=','
+  local item
+  for item in $2; do
+    [[ "${item// /}" == "$1" ]] && return 0
+  done
+  return 1
+}
+
+step_enabled() {
+  local name="$1"
+  if [[ -n "$ONLY" ]] && ! in_list "$name" "$ONLY"; then return 1; fi
+  if in_list "$name" "$SKIP"; then return 1; fi
+  return 0
+}
+
+DATE=$(date +%Y-%m-%d)
+LOG_DIR="$REPO/cache/daily-logs"
+LOG="$LOG_DIR/$DATE.log"
+mkdir -p "$LOG_DIR" "$REPO/cache"
+
+if ((DRY_RUN)); then
+  printf 'repo=%s\nlog=%s\n' "$REPO" "$LOG"
+else
+  # 全部输出同时进日志：cron 里没人看 stdout，出事只能靠这个文件复盘
+  exec > >(tee -a "$LOG") 2>&1
+fi
+
+say() { printf '%s\n' "$*"; }
+
+say "════════════════════════════════════════════════════════"
+say " tv-sources daily · $(date '+%F %T %Z')"
+say " repo=$REPO"
+say " node=$("$NODE" -v 2>/dev/null || echo '缺失') python=$("$PY" --version 2>&1 || echo '缺失')"
+say " 步骤=${STEPS[*]}${ONLY:+ only=$ONLY}${SKIP:+ skip=$SKIP}"
+say "════════════════════════════════════════════════════════"
+
+declare -A RC=()
+declare -a RAN=()
+FAILED=0
+SKIPPED=0
+
+# run_step <step-name> <script-relpath> <command...>
+run_step() {
+  local name="$1" script="$2"
+  shift 2
+  if ! step_enabled "$name"; then
+    say ""
+    say "──── [$name] 已按参数排除"
+    return 0
+  fi
+  RAN+=("$name")
+  say ""
+  say "──── [$name] $(date '+%T')"
+
+  if [[ ! -f "$REPO/$script" ]]; then
+    say "[$name] ⚠ 跳过：$script 不存在（这一步由别的脚本负责产出，等它落地后重跑即可）"
+    RC[$name]=127
+    FAILED=$((FAILED + 1))
+    return 0
+  fi
+
+  if ((DRY_RUN)); then
+    say "[$name] \$ $*"
+    RC[$name]=0
+    return 0
+  fi
+
+  say "[$name] \$ $*"
+  "$@"
+  local rc=$?
+  RC[$name]=$rc
+  if ((rc == 0)); then
+    say "[$name] ✓ 完成 $(date '+%T')"
+  else
+    say "[$name] ✗ 失败 exit=$rc —— 继续后续步骤"
+    FAILED=$((FAILED + 1))
+  fi
+  return 0
+}
+
+cd "$REPO" || { say "进不去 $REPO"; exit 2; }
+
+run_step fetch      scripts/fetch.mjs      "$NODE" scripts/fetch.mjs
+# 全量探测必须显式 --limit 0：probe-live.py 的 --limit 默认 60（实测踩过：注释写"不传即全量"但默认抽样，存活率偏乐观）
+run_step probe-live scripts/probe-live.py  "$PY" scripts/probe-live.py --limit 0
+run_step probe-vod  scripts/probe-vod.py   "$PY" scripts/probe-vod.py
+run_step drift      scripts/drift.py       "$PY" scripts/drift.py
+run_step report     scripts/report.mjs     "$NODE" scripts/report.mjs
+
+say ""
+say "════════════════════════════════════════════════════════"
+say " 汇总 $(date '+%F %T')"
+for name in "${STEPS[@]}"; do
+  if [[ -n "${RC[$name]:-}" ]]; then
+    case "${RC[$name]}" in
+      0)   say "  ✓ $name" ;;
+      127) say "  ⚠ $name（脚本缺失）" ;;
+      *)   say "  ✗ $name exit=${RC[$name]}" ;;
+    esac
+  else
+    say "  · $name（未执行）"
+  fi
+done
+say " 失败 $FAILED 步 · 日志 cache/daily-logs/$DATE.log"
+say "════════════════════════════════════════════════════════"
+
+if ((FAILED > 0)); then
+  say "有步骤失败：报告可能不完整（report.mjs 会把缺失输入写进 missing 数组）。"
+  exit 1
+fi
+exit 0

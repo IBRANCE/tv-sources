@@ -1,0 +1,129 @@
+{
+  "generatedAt": "2026-12-17T07:06:37.304Z",
+  "upstreams": [
+    {
+      "name": "vbskycn",
+      "desc": "直播源（每日更新·社区维护）",
+      "format": "m3u",
+      "ok": true,
+      "urlUsed": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+      "channels": 329,
+      "groups": 10,
+      "urls": 328,
+      "error": null,
+      "attempts": [
+        {
+          "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Guovin",
+      "desc": "公共直播源（每日更新）",
+      "format": "m3u",
+      "ok": true,
+      "urlUsed": "https://guovin.github.io/iptv-api/result.m3u",
+      "channels": 346,
+      "groups": 37,
+      "urls": 774,
+      "error": null,
+      "attempts": [
+        {
+          "url": "https://guovin.github.io/iptv-api/result.m3u",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "iptv-org",
+      "desc": "iptv-org 中文台（zho 语言包，一条顶 cn+hk+tw）",
+      "format": "m3u",
+      "ok": true,
+      "urlUsed": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "channels": 233,
+      "groups": 32,
+      "urls": 238,
+      "error": null,
+      "attempts": [
+        {
+          "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "merged": {
+    "channels": 886,
+    "urls": 1607,
+    "groupCount": 66,
+    "groupDistribution": {
+      "央视频道": 32,
+      "卫视频道": 37,
+      "电影频道": 80,
+      "数字频道": 2,
+      "儿童频道": 9,
+      "地方频道": 176,
+      "纪录频道": 20,
+      "解说频道": 2,
+      "音乐频道": 5,
+      "春晚频道": 17,
+      "央视付费频道": 11,
+      "广东频道": 7,
+      "浙江频道": 20,
+      "北京频道": 1,
+      "上海频道": 15,
+      "重庆频道": 2,
+      "江苏频道": 25,
+      "辽宁频道": 1,
+      "湖南频道": 4,
+      "湖北频道": 9,
+      "广西频道": 6,
+      "天津频道": 1,
+      "四川频道": 13,
+      "陕西频道": 3,
+      "福建频道": 11,
+      "海南频道": 3,
+      "河南频道": 14,
+      "河北频道": 17,
+      "贵州频道": 1,
+      "甘肃频道": 5,
+      "新疆频道": 1,
+      "山东频道": 8,
+      "安徽频道": 20,
+      "吉林频道": 3,
+      "内蒙古频道": 1,
+      "云南频道": 4,
+      "青海频道": 4,
+      "黑龙江频道": 9,
+      "港·澳·台": 15,
+      "体育频道": 15,
+      "动画频道": 11,
+      "游戏频道": 2,
+      "经典剧场": 11,
+      "宗教": 12,
+      "未分组": 40,
+      "新闻": 29,
+      "少儿": 8,
+      "综合": 57,
+      "购物": 2,
+      "财经": 7,
+      "综艺": 11,
+      "体育": 8,
+      "Movies": 14,
+      "Education": 10,
+      "文化": 10,
+      "纪实": 4,
+      "音乐": 3,
+      "生活": 8,
+      "经典": 1,
+      "气象": 1,
+      "动画": 3,
+      "政务": 1,
+      "户外": 1,
+      "科教": 1,
+      "家庭": 1,
+      "旅游": 1
+    }
+  }
+}
