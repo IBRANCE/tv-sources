@@ -34,7 +34,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 TV_SOURCES = Path(__file__).resolve().parent.parent
-DEFAULT_MEOW = Path("/home/burce/WorkSpace/github/meow")
+DEFAULT_MEOW = Path.home() / "WorkSpace/github/meow"   # 与本仓同级的 meow checkout，不写死用户目录
 DEFAULT_CONFIG = Path.home() / ".local/share/com.meow.tv/data/config.sites.json"
 TOOL_SITES = {"Config"}          # 工具站：照常探测，但汇总里单列
 DEFAULT_WORDS = ["狂飙", "三体", "庆余年"]
