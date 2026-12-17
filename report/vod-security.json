@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T16:39:13+0800",
+  "generatedAt": "2026-12-17T09:15:46+0000",
   "summary": {
     "total": 1153,
-    "pass": 1110,
+    "pass": 1142,
     "suspect": 2,
-    "blocked": 41
+    "blocked": 9
   },
   "sites": [
     {
@@ -923,20 +923,16 @@
       "name": "🔥┃设置Token",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_KungFu404"
     },
     {
       "name": "🎰┃蜂蜜┃商店",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Market"
     },
     {
@@ -1095,140 +1091,112 @@
       "name": "💢┃耐看┃电影",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_XBPQ"
     },
     {
       "name": "🌎┃美剧┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_KmeiJu"
     },
     {
       "name": "🏳️┃素白┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_SuBaiBai"
     },
     {
       "name": "💕┃爱看┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Ikan"
     },
     {
       "name": "🐕┃疯狗┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_FengGo"
     },
     {
       "name": "⭕┃剧圈┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Juqq"
     },
     {
       "name": "💌┃至臻┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Netfixtv"
     },
     {
       "name": "🎼┃Vid┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Vidhub2"
     },
     {
       "name": "🕵┃忍者┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_AppRZ"
     },
     {
       "name": "️️👌┃Fre┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_FreeOK"
     },
     {
       "name": "🦙┃毛驴┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_MaoLv"
     },
     {
       "name": "🏰┃圣城┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_SC1080"
     },
     {
       "name": "💋┃爱看┃Bot",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Ikanbot"
     },
     {
       "name": "🍁┃久久┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_XYQHiker"
     },
     {
@@ -1331,30 +1299,24 @@
       "name": "👀┃快看┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Kuaikan"
     },
     {
       "name": "️️💦┃哔嘀┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Bdys"
     },
     {
       "name": "🦐┃皮皮┃影视",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_PipiXia"
     },
     {
@@ -1473,40 +1435,32 @@
       "name": "🧲美剧迷",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_MeijuMi"
     },
     {
       "name": "🧲迅雷吧",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_Xunlei8"
     },
     {
       "name": "📺央视｜大全",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_CCTV"
     },
     {
       "name": "📺央视｜少儿",
       "apiHost": "",
       "jarHost": "raw.liucn.cc",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_央视_少儿_8dd2b173"
     },
     {
@@ -3831,60 +3785,48 @@
       "name": "🅱️八九影视",
       "apiHost": "88.180189.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_八九影视_dbbbce5d"
     },
     {
       "name": "🅱️360资源",
       "apiHost": "360zy.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_360资源_681a4ef4"
     },
     {
       "name": "🅱️影图资源",
       "apiHost": "cj.vodimg.top",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_影图资源_f33c5418"
     },
     {
       "name": "🅱️视频影集",
       "apiHost": "",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_WebVidHub"
     },
     {
       "name": "🅱️非凡影集",
       "apiHost": "api.ffzyapi.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_非凡影集_2feab60f"
     },
     {
       "name": "🅱️iKun资源",
       "apiHost": "ikzy1.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_iKun资源_00f77ab4"
     },
     {
@@ -3907,20 +3849,16 @@
       "name": "🅱️量子影院",
       "apiHost": "cj.lzcaiji.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_量子影院_f8738703"
     },
     {
       "name": "🅱️闪电影视",
       "apiHost": "sdzyapi.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_闪电影视_5df75282"
     },
     {
@@ -3943,10 +3881,8 @@
       "name": "🅱️索尼影视",
       "apiHost": "suoniapi.com",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "_索尼影视_0a7eae95"
     },
     {
@@ -4513,10 +4449,8 @@
       "name": "🧲BLSGod┃磁力",
       "apiHost": "",
       "jarHost": "gh-proxy.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-      ],
+      "verdict": "pass",
+      "reasons": [],
       "key": "csp_BLSGod"
     },
     {
@@ -7541,7 +7475,7 @@
       "jarHost": "raw.githubusercontent.com",
       "verdict": "blocked",
       "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
       ],
       "key": "csp_Huya"
     },
@@ -7551,7 +7485,7 @@
       "jarHost": "raw.githubusercontent.com",
       "verdict": "blocked",
       "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
       ],
       "key": "csp_Douyu"
     },
@@ -8169,8 +8103,10 @@
       "name": "🐧腾腾┃JX",
       "apiHost": "rihou.cc",
       "jarHost": "pan.szfx.top",
-      "verdict": "pass",
-      "reasons": [],
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：URLError: <urlopen error [Errno 111] Connection refused>"
+      ],
       "key": "_腾腾_JX_b71670c3"
     },
     {
@@ -8389,7 +8325,7 @@
       "jarHost": "raw.githubusercontent.com",
       "verdict": "blocked",
       "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
       ],
       "key": "csp_Nangua"
     },
@@ -8415,7 +8351,7 @@
       "jarHost": "raw.githubusercontent.com",
       "verdict": "blocked",
       "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
       ],
       "key": "csp_WexNmys"
     },
@@ -8425,7 +8361,7 @@
       "jarHost": "raw.githubusercontent.com",
       "verdict": "blocked",
       "reasons": [
-        "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
       ],
       "key": "csp_Yhys"
     },
@@ -9329,27 +9265,27 @@
     },
     {
       "host": "gh-proxy.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "733c1f92be365eddf38a5bae8d2a405e",
+      "size": 2691942,
+      "contentType": "application/octet-stream",
+      "error": null
     },
     {
       "host": "gh-proxy.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "80a3cb3f8b19c815d0dc0c1cdd06fd92",
+      "size": 385046,
+      "contentType": "application/octet-stream",
+      "error": null
     },
     {
       "host": "gh-proxy.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "6ee323d5574fd9408bd8a4332c3431c4",
+      "size": 979466,
+      "contentType": "application/octet-stream",
+      "error": null
     },
     {
       "host": "gitee.com",
@@ -9377,99 +9313,99 @@
     },
     {
       "host": "pan.szfx.top",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "host": "raw.liucn.cc",
       "ok": true,
-      "md5": "c5c866ed8f092c350477cf7727137bd3",
-      "size": 1157457,
-      "contentType": "application/zip",
+      "md5": "fc692ca5f9fa2dfa443f96c37edaa81a",
+      "size": 696542,
+      "contentType": "application/java-archive",
       "error": null
     },
     {
-      "host": "raw.githubusercontent.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-    },
-    {
-      "host": "raw.githubusercontent.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-    },
-    {
-      "host": "raw.githubusercontent.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-    },
-    {
-      "host": "raw.githubusercontent.com",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "host": "raw.liucn.cc",
+      "ok": true,
+      "md5": "888a64f65aab54892980ded5c6da9a6e",
+      "size": 804779,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "888a64f65aab54892980ded5c6da9a6e",
+      "size": 804779,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "332d0e5a28640ee88589390ad4a23a39",
+      "size": 821266,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "a21ea6f5dd3b5f922b3a7f54d3bd0f16",
+      "size": 388112,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "9060b67dfec8782aca6e79ba17c0979b",
+      "size": 368262,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-    },
-    {
-      "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
-    },
-    {
-      "host": "raw.liucn.cc",
-      "ok": false,
-      "md5": null,
-      "size": null,
-      "contentType": null,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+      "ok": true,
+      "md5": "6120d08f4eb1edce507bfcd1b339c482",
+      "size": 397830,
+      "contentType": "application/java-archive",
+      "error": null
     },
     {
       "host": "tv.菜妮丝.top",
@@ -9492,7 +9428,7 @@
       "ok": true,
       "md5": "5fc50e177e16d0208fa0897c7cfc9c51",
       "size": 1843470,
-      "contentType": "application/zip",
+      "contentType": "image/png",
       "error": null
     },
     {
