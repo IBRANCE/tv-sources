@@ -474,11 +474,41 @@ def probe_site(base, site, name, args, detail_dir, warmup=False):
     if word_used:
         rec["search"]["word"] = word_used
     if not items:
-        # 搜索接口本身通了，只是没结果：算"可达但空"，三级里 search 仍是 ok=False
-        rec["stage"] = "search"
-        rec["diagnosisKind"] = "empty"
-        rec["diagnosis"] = "搜索无结果（接口可达，词全空）"
-        return rec, raw
+        # 搜索无结果 ≠ 死站：垂直/小众站（儿童/音乐/听书）往往没有「狂飙/三体/庆余年」这类词，
+        # 直接判死会误杀（2026-12-17 CI 实测 155 站被这样误杀，B站分区站全军覆没）。
+        # 回退 home → 分类取列表，再走 detail/play——与 /api/source-probe 的列表路径同口径。
+        resp = do_call("home", {})
+        if resp is None:
+            rec["stage"] = "search"
+            rec["diagnosisKind"], rec["diagnosis"] = "timeout", "搜索+首页超时（超出单站预算）"
+            return rec, raw
+        rec["search"]["ms"] += resp["ms"]
+        obj = parse_json(resp["text"])
+        raw["home"] = short(resp["text"], 400)
+        bad = classify_payload(obj, resp["text"], "首页")
+        if resp["status"] != 200 or bad:
+            kind, msg = bad if bad else classify_error(resp["error"], resp["status"], resp["text"])
+            rec["stage"] = "search"
+            rec["diagnosisKind"], rec["diagnosis"] = "empty", f"搜索无结果且首页异常（{msg}）"
+            return rec, raw
+        classes = (obj or {}).get("class") or []
+        tid = ""
+        if classes and isinstance(classes[0], dict):
+            tid = str(classes[0].get("type_id") or classes[0].get("tid") or "")
+        resp = do_call("category", {"tid": tid, "pg": "1"})
+        if resp is not None:
+            rec["search"]["ms"] += resp["ms"]
+            obj = parse_json(resp["text"])
+            raw["category"] = short(resp["text"], 400)
+            if resp["status"] == 200 and not classify_payload(obj, resp["text"], "分类"):
+                items = extract_list(obj)
+        if not items:
+            rec["stage"] = "search"
+            rec["diagnosisKind"] = "empty"
+            rec["diagnosis"] = "搜索无结果（接口可达，词全空；home/分类也无内容）"
+            return rec, raw
+        rec["search"]["count"] = len(items)
+        rec["searchFallback"] = True
     rec["search"]["ok"] = True
 
     # ---------- ② 详情
