@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T09:15:46+0000",
+  "generatedAt": "2026-12-17T13:21:14+0000",
   "summary": {
-    "total": 1153,
-    "pass": 1142,
+    "total": 1146,
+    "pass": 1135,
     "suspect": 2,
     "blocked": 9
   },
@@ -4900,62 +4900,6 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_Live2Vod"
-    },
-    {
-      "name": "📀喵狸盘搜(搜索)",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AliPS"
-    },
-    {
-      "name": "📀易搜(搜索)",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Yisou"
-    },
-    {
-      "name": "📀UP云搜(搜索)",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Upyunso"
-    },
-    {
-      "name": "📀玩偶哥哥(优)",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_XYQHikerAL"
-    },
-    {
-      "name": "哔哩直播[js]",
-      "apiHost": "ghproxy.net",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "哔哩直播_js__b42593ef"
-    },
-    {
-      "name": "88看球(XYQ)",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_XYQBiu"
-    },
-    {
-      "name": "Ikun资源(切片)",
-      "apiHost": "ikunzyapi.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "Ikun资源_切片__51abb78b"
     },
     {
       "name": "旺旺┃二号",
