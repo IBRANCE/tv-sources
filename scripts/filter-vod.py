@@ -11,8 +11,8 @@
 
 保护闸（异常时不断链，保持全量包并退出码 5，daily.sh 记账）：
   1. 样本量闸：探测记录 < --min-probed（默认 50）——多半是 --limit 调试跑或实例崩了，不发过滤版；
-  2. 全通率闸：已探测站里三级全通率 < 20% —— 大概率是网络窗口（SNI 阻断/DNS 污染，实测踩过），
-     此时过滤会把包清空，宁可发全量包也不发空包。
+  2. 全通率闸：已探测站里三级全通率 < 5% —— 只有网络整体坍塌才会这么低（公开社区包常态 5-30%，2026-12-17 CI 首测 7% 属正常），
+     此时连好站也会被误杀，宁可发全量包也不发空包/残包。
 
 用法：python3 scripts/filter-vod.py [--pack dist/config.all.json]
            [--probe report/vod-probe-public.json] [--min-probed 50]
@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 TV_SOURCES = Path(__file__).resolve().parent.parent
-MIN_PASS_RATE = 0.20  # 已探测站里三级全通率闸（低于它视为网络劣化）
+MIN_PASS_RATE = 0.05  # 已探测站里三级全通率闸（低于它才视为探测整体失效；公开社区包常态 5-30%）
 
 
 def read_json(path: Path):
@@ -80,7 +80,7 @@ def main(argv=None) -> int:
     # 保护闸 2：已探测站里的全通率
     pass_rate = len(ok_keys) / max(1, len(records))
     if pass_rate < MIN_PASS_RATE:
-        print(f"[filter-vod] ⚠ 三级全通率 {pass_rate:.0%} < {MIN_PASS_RATE:.0%}——疑似网络窗口劣化，保留全量包不发过滤版", file=sys.stderr)
+        print(f"[filter-vod] ⚠ 三级全通率 {pass_rate:.0%} < {MIN_PASS_RATE:.0%}——探测整体失效（网络坍塌），保留全量包不发过滤版", file=sys.stderr)
         return 5
 
     kept = [s for s in sites if str(s.get("key")) in ok_keys]

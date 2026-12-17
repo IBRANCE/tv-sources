@@ -92,9 +92,11 @@ jobs:
             --budget 40 --warmup 4 --warmup-budget 300 \
             --pyrt-dir tv/server/pyrt
 
-      # blocked 过半退出码 4 / 探测保护闸退出码 5：照样走完 report/release，但整轮标红
+      # blocked 过半退出码 4 / 探测保护闸退出码 5：不中断后续步骤（继续 probe-live/release，
+      # 保留全量包），但步骤标 ⚠ 让整轮可见。scan-vod 的 4 同理。
       - name: 按探测结果过滤发布包
         if: env.TV_TOKEN != ''
+        continue-on-error: true
         run: python3 scripts/filter-vod.py
 
       - name: 直播存活探测（全量）
