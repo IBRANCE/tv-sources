@@ -92,6 +92,15 @@ jobs:
             --budget 40 --warmup 4 --warmup-budget 300 \
             --pyrt-dir tv/server/pyrt
 
+      # 探测步骤失败时把实例错误日志打出来（2026-12-17 dev-serve 45s 未就绪，err.log 当时没留档）
+      - name: 探测失败转储实例日志
+        if: failure()
+        run: |
+          for f in tv/tmp/*/inst/dev-server.err.log; do
+            [ -f "$f" ] && { echo "== $f =="; tail -120 "$f"; }
+          done
+
+
       # blocked 过半退出码 4 / 探测保护闸退出码 5：不中断后续步骤（继续 probe-live/release，
       # 保留全量包），但步骤标 ⚠ 让整轮可见。scan-vod 的 4 同理。
       - name: 按探测结果过滤发布包
