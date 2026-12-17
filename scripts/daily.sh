@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# daily.sh —— 每日一轮：fetch → probe-live（全量）→ probe-vod → pack-vod → drift → report → publish
+# daily.sh —— 每日一轮：fetch → fetch-vod → scan-vod → probe-vod-public → filter-vod → probe-live（全量）→ probe-vod → pack-vod → drift → report → publish → release
 #
 # 为什么是 `set -uo pipefail` 而不是 `set -euo pipefail`：
 #   要求「某一步失败不中断后续」——-e 会在第一步就退出，vdo probe 挂掉时报告也不会生成，
@@ -9,14 +9,14 @@
 # 日志：cache/daily-logs/<YYYY-MM-DD>.log（cache/ 已 gitignore）
 # 用法：bash scripts/daily.sh [--only fetch,drift] [--skip probe-vod] [--dry-run] [--help]
 #
-# --only / --skip 按步骤名过滤，步骤名：fetch probe-live probe-vod pack-vod drift report publish
+# --only / --skip 按步骤名过滤，步骤名：fetch fetch-vod scan-vod probe-vod-public filter-vod probe-live probe-vod pack-vod drift report publish release
 #   --only 常用于本地联调（只跑前几步）；--no-push 让 publish 只 commit 不 push。
 #
 set -uo pipefail
 
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO=$(cd "$HERE/.." && pwd)
-STEPS=(fetch probe-live probe-vod pack-vod drift report publish)
+STEPS=(fetch fetch-vod scan-vod probe-vod-public filter-vod probe-live probe-vod pack-vod drift report publish release)
 NODE=${NODE:-node}
 PY=${PYTHON:-python3}
 
@@ -125,6 +125,15 @@ run_step() {
 cd "$REPO" || { say "进不去 $REPO"; exit 2; }
 
 run_step fetch      scripts/fetch.mjs      "$NODE" scripts/fetch.mjs
+run_step fetch-vod  scripts/fetch-vod.mjs  "$NODE" scripts/fetch-vod.mjs
+# scan-vod 退出码 4 = 上游疑似整体投毒（过半站点被拦）：照样走完 report/release，但汇总里记失败
+run_step scan-vod   scripts/scan-vod.py    "$PY" scripts/scan-vod.py
+# 公开包三级真探测（headless apiserver 探 dist/config.all.json）：千余站 × 并发约 40-60 分钟，
+# 本地 cron 扛得住；CI 无 Java 宿主跑不了，所以 CI 侧不产出 config.all.json（见 workflow）。
+run_step probe-vod-public scripts/probe-vod.py "$PY" scripts/probe-vod.py --config dist/config.all.json --out report/vod-probe-public.json --workers 6
+# 只发「今天三级全通」的站。filter-vod 退出码 5 = 保护闸（覆盖率/全通率过低，网络劣化）——
+# 此时保留全量包继续走 publish/release，宁可发全量不发空包，但汇总里记失败。
+run_step filter-vod scripts/filter-vod.py  "$PY" scripts/filter-vod.py
 # 全量探测必须显式 --limit 0：probe-live.py 的 --limit 默认 60（实测踩过：注释写"不传即全量"但默认抽样，存活率偏乐观）
 run_step probe-live scripts/probe-live.py  "$PY" scripts/probe-live.py --limit 0
 run_step probe-vod  scripts/probe-vod.py   "$PY" scripts/probe-vod.py
@@ -132,10 +141,11 @@ run_step pack-vod   scripts/pack-vod.py    "$PY" scripts/pack-vod.py
 run_step drift      scripts/drift.py       "$PY" scripts/drift.py
 run_step report     scripts/report.mjs     "$NODE" scripts/report.mjs
 
-# publish：只提交直播链产物与脱敏报告。点播源包（cache/vod/）与完整站点配置绝不入库——
-# 本仓是公开仓，这个判断写死在这里而不是依赖调用者自觉。
+# publish：提交直播链产物、点播公开聚合包（scan-vod 过滤后）与脱敏报告。
+# 本机私有源包（cache/vod/config.all.json）与完整站点配置依然绝不入库——红线只放宽了
+# 「公开上游聚合包」，本机 TV 数据目录里的真实配置照旧不出仓。
 publish() {
-  local paths="dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/vod-probe.json report/drift.json"
+  local paths="dist/iptv.m3u dist/fetch-summary.json dist/config.all.json report/latest.json report/latest.html report/live-probe.json report/vod-probe.json report/vod-security.json report/drift.json"
   git add $paths || return 0
   if git diff --cached --quiet; then
     say "[publish] 产物无变化，不提交"
@@ -151,6 +161,9 @@ publish() {
     return 1
   fi
 }
+
+# release：产物有变化才发日期 tag；TV 端用 releases/latest/download 固定地址引用。
+run_step release    scripts/release.sh     bash scripts/release.sh
 
 # publish 不走 run_step：run_step 只会执行外部命令，包一层让它同样吃 --only/--skip/--dry-run
 if step_enabled publish; then

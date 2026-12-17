@@ -1,23 +1,27 @@
 {
-  "generatedAt": "2026-12-17T07:39:10.949Z",
-  "generatedAtLocal": "2026/12/17 15:39:10",
+  "generatedAt": "2026-12-17T08:17:04.979Z",
+  "generatedAtLocal": "2026/12/17 16:17:04",
   "timezone": "Asia/Shanghai",
   "missing": [],
   "inputs": {
     "fetch": {
       "path": "dist/fetch-summary.json",
       "present": true,
-      "mtime": "2026-12-17T07:34:31.244Z"
+      "mtime": "2026-12-17T07:39:58.133Z"
     },
     "liveProbe": {
       "path": "report/live-probe.json",
       "present": true,
-      "mtime": "2026-12-17T07:39:10.604Z"
+      "mtime": "2026-12-17T07:39:58.133Z"
     },
     "vodProbe": {
       "path": "report/vod-probe.json",
       "present": true,
-      "mtime": "2026-12-17T07:34:00.224Z"
+      "mtime": "2026-12-17T07:14:12.182Z"
+    },
+    "vodSecurity": {
+      "path": "report/vod-security.json",
+      "present": true
     },
     "drift": {
       "path": "report/drift.json",
@@ -9371,6 +9375,259 @@
         "ms": null
       },
       {
+        "key": "百度云资源",
+        "name": "百度云资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 10009
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回空响应",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "光速资源",
+        "name": "光速资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 10010
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回空响应",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "快车资源",
+        "name": "快车资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 3314
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "茅台资源",
+        "name": "茅台资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 4379
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "牛牛点播",
+        "name": "牛牛点播",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 4633
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "閃電资源",
+        "name": "閃電资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 4972
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "索尼资源",
+        "name": "索尼资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 5750
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "天涯资源",
+        "name": "天涯资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 8483
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "丫丫点播",
+        "name": "丫丫点播",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 2961
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "鸭鸭资源",
+        "name": "鸭鸭资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 1330
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "樱花资源",
+        "name": "樱花资源",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 10009
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回空响应",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
         "key": "acfan_py",
         "name": "AcFan",
         "host": "",
@@ -10567,12 +10824,12 @@
         "ms": null
       },
       {
-        "key": "ckzy.me",
-        "name": "CK-资源",
+        "key": "CK资源",
+        "name": "CK资源",
         "host": "",
         "search": {
           "ok": false,
-          "ms": 7037
+          "ms": 6171
         },
         "detail": {
           "ok": false,
@@ -10590,12 +10847,12 @@
         "ms": null
       },
       {
-        "key": "CK资源",
-        "name": "CK资源",
+        "key": "ckzy.me",
+        "name": "CK-资源",
         "host": "",
         "search": {
           "ok": false,
-          "ms": 6171
+          "ms": 7037
         },
         "detail": {
           "ok": false,
@@ -11303,6 +11560,213 @@
         "ms": null
       },
       {
+        "key": "js_袋鼠影视",
+        "name": "影视  袋鼠影视js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 7759
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_韩小圈",
+        "name": "影视  韩小圈js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 3004
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_珈珈搜索",
+        "name": "网盘  珈珈搜索js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 5448
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索无结果（接口可达，词全空）",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_剧迷",
+        "name": "影视  剧迷js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 381
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：fetch failed",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_库库光影",
+        "name": "网盘  库库光影js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 3003
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_盘搜",
+        "name": "网盘  盘搜js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 495
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：fetch failed",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_清欢短剧",
+        "name": "网盘  清欢短剧js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 472
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：fetch failed",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_无名小站",
+        "name": "网盘  无名小站js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 3004
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
+        "key": "js_追新番",
+        "name": "网盘  追新番js",
+        "host": "",
+        "search": {
+          "ok": false,
+          "ms": 3003
+        },
+        "detail": {
+          "ok": false,
+          "ms": 0
+        },
+        "playerContent": {
+          "ok": false,
+          "ms": 0
+        },
+        "ok": false,
+        "level": 0,
+        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
+        "stage": "search",
+        "warmup": false,
+        "ms": null
+      },
+      {
         "key": "js_GG盘",
         "name": "网盘  GG盘js",
         "host": "",
@@ -11390,213 +11854,6 @@
         "ok": false,
         "level": 0,
         "reason": "搜索 返回错误：fetch failed",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_剧迷",
-        "name": "影视  剧迷js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 381
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：fetch failed",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_库库光影",
-        "name": "网盘  库库光影js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3003
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_无名小站",
-        "name": "网盘  无名小站js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3004
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_清欢短剧",
-        "name": "网盘  清欢短剧js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 472
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：fetch failed",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_珈珈搜索",
-        "name": "网盘  珈珈搜索js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 5448
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索无结果（接口可达，词全空）",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_盘搜",
-        "name": "网盘  盘搜js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 495
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：fetch failed",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_袋鼠影视",
-        "name": "影视  袋鼠影视js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 7759
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_追新番",
-        "name": "网盘  追新番js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3003
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "js_韩小圈",
-        "name": "影视  韩小圈js",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3004
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：js runtime SocketTimeoutException: Read timed out",
         "stage": "search",
         "warmup": false,
         "ms": null
@@ -13304,12 +13561,12 @@
         "ms": null
       },
       {
-        "key": "tv_back-023_csp_SNzy",
-        "name": "索尼高清ok线路1",
+        "key": "tv_back-023_百度",
+        "name": "百度采集ok线路1",
         "host": "",
         "search": {
           "ok": false,
-          "ms": 14825
+          "ms": 19230
         },
         "detail": {
           "ok": false,
@@ -13321,7 +13578,7 @@
         },
         "ok": false,
         "level": 0,
-        "reason": "搜索无结果（接口可达，词全空）",
+        "reason": "搜索 返回空响应",
         "stage": "search",
         "warmup": false,
         "ms": null
@@ -13350,12 +13607,12 @@
         "ms": null
       },
       {
-        "key": "tv_back-023_百度",
-        "name": "百度采集ok线路1",
+        "key": "tv_back-023_csp_SNzy",
+        "name": "索尼高清ok线路1",
         "host": "",
         "search": {
           "ok": false,
-          "ms": 19230
+          "ms": 14825
         },
         "detail": {
           "ok": false,
@@ -13367,7 +13624,7 @@
         },
         "ok": false,
         "level": 0,
-        "reason": "搜索 返回空响应",
+        "reason": "搜索无结果（接口可达，词全空）",
         "stage": "search",
         "warmup": false,
         "ms": null
@@ -13624,259 +13881,6 @@
         "stage": "search",
         "warmup": false,
         "ms": null
-      },
-      {
-        "key": "WexAppV7Guard#2",
-        "name": "粉猪秒播",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 10010
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回空响应",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "WexAppV7Guard#5",
-        "name": "太奇秒播",
-        "host": "",
-        "search": {
-          "ok": true,
-          "ms": 3990
-        },
-        "detail": {
-          "ok": true,
-          "ms": 2451
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 10009
-        },
-        "ok": false,
-        "level": 2,
-        "reason": "播放 返回空响应",
-        "stage": "play",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "WexAppV7Guard#6",
-        "name": "黄人秒播",
-        "host": "",
-        "search": {
-          "ok": true,
-          "ms": 2740
-        },
-        "detail": {
-          "ok": true,
-          "ms": 2926
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 10010
-        },
-        "ok": false,
-        "level": 2,
-        "reason": "播放 返回空响应",
-        "stage": "play",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "WexFengYe4KGuard",
-        "name": "小枫秒播",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 19043
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索无结果（接口可达，词全空）",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "WoGGGuard",
-        "name": "玩偶哥哥4K弹幕饭太硬",
-        "host": "",
-        "search": {
-          "ok": true,
-          "ms": 2262
-        },
-        "detail": {
-          "ok": true,
-          "ms": 1831
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 10009
-        },
-        "ok": false,
-        "level": 2,
-        "reason": "播放 返回空响应",
-        "stage": "play",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "wuyuetian_py",
-        "name": "五月天",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3003
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "wuyuexingkong_py",
-        "name": "五月星空",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 3003
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索 返回错误：py runtime SocketTimeoutException: Read timed out",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "www.pgxdy.com",
-        "name": "-黄AVZY",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 7663
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索无结果（接口可达，词全空）",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "www.subozy.com",
-        "name": "速播资源",
-        "host": "",
-        "search": {
-          "ok": false,
-          "ms": 1865
-        },
-        "detail": {
-          "ok": false,
-          "ms": 0
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 0
-        },
-        "ok": false,
-        "level": 0,
-        "reason": "搜索无结果（接口可达，词全空）",
-        "stage": "search",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "x99dh_comic_py",
-        "name": "X99漫画导航",
-        "host": "",
-        "search": {
-          "ok": true,
-          "ms": 923
-        },
-        "detail": {
-          "ok": true,
-          "ms": 6151
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 4804
-        },
-        "ok": false,
-        "level": 2,
-        "reason": "播放地址不是 http（需 parse 解析）",
-        "stage": "play",
-        "warmup": false,
-        "ms": null
-      },
-      {
-        "key": "x99dh_video_py",
-        "name": "X99视频导航",
-        "host": "",
-        "search": {
-          "ok": true,
-          "ms": 5447
-        },
-        "detail": {
-          "ok": true,
-          "ms": 676
-        },
-        "playerContent": {
-          "ok": false,
-          "ms": 1
-        },
-        "ok": false,
-        "level": 2,
-        "reason": "播放地址为空",
-        "stage": "play",
-        "warmup": false,
-        "ms": null
       }
     ],
     "deadTotal": 229
@@ -13983,8 +13987,240 @@
       "spiderBroken": false
     }
   },
+  "vodSecurity": {
+    "available": true,
+    "generatedAt": "2026-12-17T16:16:53+0800",
+    "totals": {
+      "total": 1153,
+      "pass": 1129,
+      "suspect": 2,
+      "blocked": 22
+    },
+    "flagged": [
+      {
+        "name": "👀┃快看┃影视",
+        "apiHost": "",
+        "jarHost": "raw.liucn.cc",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "️️💦┃哔嘀┃影视",
+        "apiHost": "",
+        "jarHost": "raw.liucn.cc",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🦐┃皮皮┃影视",
+        "apiHost": "",
+        "jarHost": "raw.liucn.cc",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🧲美剧迷",
+        "apiHost": "",
+        "jarHost": "raw.liucn.cc",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🧲迅雷吧",
+        "apiHost": "",
+        "jarHost": "raw.liucn.cc",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "影视 | 建安",
+        "apiHost": "154.219.117.232",
+        "jarHost": "",
+        "verdict": "suspect",
+        "reasons": [
+          "api 主机是裸 IP"
+        ]
+      },
+      {
+        "name": "短剧专辑┃刺桐",
+        "apiHost": "catbox.n13.club",
+        "jarHost": "coss.yupoo.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 567: Unknown Status"
+        ]
+      },
+      {
+        "name": "建安资源┃刺桐",
+        "apiHost": "154.219.117.232",
+        "jarHost": "",
+        "verdict": "suspect",
+        "reasons": [
+          "api 主机是裸 IP"
+        ]
+      },
+      {
+        "name": "🅱️八九影视",
+        "apiHost": "88.180189.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️360资源",
+        "apiHost": "360zy.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️影图资源",
+        "apiHost": "cj.vodimg.top",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️非凡影集",
+        "apiHost": "api.ffzyapi.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️iKun资源",
+        "apiHost": "ikzy1.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️量子影院",
+        "apiHost": "cj.lzcaiji.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️闪电影视",
+        "apiHost": "sdzyapi.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🅱️索尼影视",
+        "apiHost": "suoniapi.com",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🧲BLSGod┃磁力",
+        "apiHost": "",
+        "jarHost": "gh-proxy.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "虎牙┃1080P",
+        "apiHost": "",
+        "jarHost": "raw.githubusercontent.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+        ]
+      },
+      {
+        "name": "斗鱼┃1080P",
+        "apiHost": "",
+        "jarHost": "raw.githubusercontent.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+        ]
+      },
+      {
+        "name": "星牙┃短剧",
+        "apiHost": "git.yylx.win",
+        "jarHost": "tv.菜妮丝.top",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：UnicodeEncodeError: 'latin-1' codec can't encode characters in position 3-5: ordinal not in range(256)"
+        ]
+      },
+      {
+        "name": "🥣┃稀饭┃影视",
+        "apiHost": "",
+        "jarHost": "wp.kayyw.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+        ]
+      },
+      {
+        "name": "💤南瓜｜APP",
+        "apiHost": "",
+        "jarHost": "raw.githubusercontent.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1085)>"
+        ]
+      },
+      {
+        "name": "🌾农民┃影视",
+        "apiHost": "",
+        "jarHost": "raw.githubusercontent.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+        ]
+      },
+      {
+        "name": "🚢宇航┃影视",
+        "apiHost": "",
+        "jarHost": "raw.githubusercontent.com",
+        "verdict": "blocked",
+        "reasons": [
+          "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+        ]
+      }
+    ],
+    "jars": {
+      "total": 23,
+      "ok": 12
+    }
+  },
   "health": {
-    "updatedAt": "2026-12-17T07:39:10.949Z",
+    "updatedAt": "2026-12-17T08:17:04.979Z",
     "source": "report/latest.json",
     "upstreams": [
       {

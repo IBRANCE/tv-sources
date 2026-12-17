@@ -49,21 +49,133 @@
     }
   ],
   "vod": {
-    "mode": "local-config",
-    "configCandidates": [
+    "mode": "remote",
+    "$comment": "mode=remote：从公开上游聚合点播（fetch-vod.mjs → scan-vod.py → dist/config.all.json，可发 release）；本机私有包走 scripts/pack-vod.py（cache/vod/，不入库）。",
+    "upstreams": [
+      {
+        "name": "jovian聚合",
+        "desc": "每日 Actions 更新 + 12h 健康巡检的聚合仓（1831 站）",
+        "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json"
+        ],
+        "enabled": true,
+        "$comment": "2026-12-17 实测 200/721KB/1831 站。风险：spider 依赖第三方 jar、外域 api 多——scan-vod 会钉扎 jar md5"
+      },
+      {
+        "name": "tvbox-clean",
+        "desc": "shenzengquan 净化聚合·每日更新（1291 站）",
+        "url": "https://raw.githubusercontent.com/shenzengquan/tvbox-clean/main/tvbox.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/shenzengquan/tvbox-clean/main/tvbox.json"
+        ],
+        "enabled": true,
+        "$comment": "2026-12-17 实测 200/436KB/1291 站。风险：上游 spider 字段异常（指向图片非 jar），站点需扫描二次筛选"
+      },
+      {
+        "name": "qist/OK影视",
+        "desc": "qist/tvbox 13959★ 每日更新（153 站）",
+        "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
+          "https://cdn.jsdelivr.net/gh/qist/tvbox@master/dianshi.json"
+        ],
+        "enabled": true,
+        "$comment": "2026-12-17 实测 200/41KB/153 站。相对路径 jar ./jar/spider.jar（仓内托管 md5 固定），fetch-vod 会按配置 URL 绝对化"
+      },
+      {
+        "name": "老刘备",
+        "desc": "liu673cn/box 829★ 2026-08 更新（234 站）",
+        "url": "https://liu673cn.github.io/box/m.json",
+        "mirrors": [
+          "https://raw.liucn.cc/box/m.json",
+          "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json"
+        ],
+        "enabled": true,
+        "$comment": "2026-12-17 实测 200/58KB/234 站。JSON 带 // 注释+尾逗号（fetch-vod 已容错解析）；主 URL 用 github.io 保 CI 可达，墙内直连域作镜像"
+      },
+      {
+        "name": "noimank",
+        "desc": "noimank/tvbox 4076★ 2026-11 更新·GitLab 托管（64 站）",
+        "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+        "mirrors": [],
+        "enabled": true,
+        "$comment": "2026-12-17 实测 200/35KB/64 站。风险：spider 跨仓库依赖 gh-proxy jar、ext 外域多"
+      },
+      {
+        "name": "高天流云",
+        "desc": "gaotianliuyun/gao 8431★ 单仓站点最多，但 2024-11 起停更（298 站）",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+          "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json"
+        ],
+        "enabled": false,
+        "$comment": "2026-12-17 实测可达但停更 2 年，链接衰减累积；221 个 drpy2.js 站点依赖 ./lib 相对路径。上游恢复更新后再开"
+      },
+      {
+        "name": "ttkx",
+        "desc": "tmoom/ttkx 2025-03 停更，配置仍存活（126 站）",
+        "url": "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/ttkx/main/t.json"
+        ],
+        "enabled": false,
+        "$comment": "2026-12-17 实测可达但停更 21 个月，稳定度降档；JSON 带注释、相对 jar ./lib/ttkx.jar"
+      },
+      {
+        "name": "挺好多仓",
+        "desc": "ztha.top 多仓嵌套（32 个子仓）",
+        "url": "http://ztha.top/TVBox/GYCK.json",
+        "mirrors": [],
+        "enabled": false,
+        "$comment": "2026-12-17 实测可展开（抽查子仓 thdjk.json 48 站），但 http 明文 + 墙内直连域 + 子仓质量不一，CI 可达性存疑；确认稳定后再开"
+      }
+    ],
+    "security": {
+      "allowedSchemes": [
+        "http",
+        "https"
+      ],
+      "$comment-schemes": "api/ext/jar 只允许 http(s)；clan://、assets:// 等本地协议在 release 消费端没有对应文件，直接拦截",
+      "domainBlocklist": []
+    },
+    "localConfigCandidates": [
       "~/.local/share/com.meow.tv/data/config.sites.json",
       "server/host/data/config.sites.json"
-    ],
-    "$comment": "探测目标=本机已导入源包的 sites 表；jar 地址漂移由 drift 监控盯 config 的 spider 字段"
+    ]
   },
   "groupZh": {
-    "CCTV": "央视", "cctv": "央视", "卫视": "卫视", "NewTV": "nova",
-    "News": "新闻", "General": "综合", "Undefined": "未分组", "Other": "其他",
-    "Sports": "体育", "Movie": "电影", "Series": "剧集", "Music": "音乐",
-    "Kids": "少儿", "Documentary": "纪实", "Entertainment": "综艺", "Educational": "教育",
-    "Food": "美食", "Shop": "购物", "Religious": "宗教", "Legislative": "政务",
-    "Animation": "动画", "Travel": "旅游", "Outdoor": "户外", "Weather": "气象",
-    "Science": "科教", "Culture": "文化", "Lifestyle": "生活", "Auto": "汽车",
-    "Business": "财经", "Classic": "经典", "Family": "家庭"
+    "CCTV": "央视",
+    "cctv": "央视",
+    "卫视": "卫视",
+    "NewTV": "nova",
+    "News": "新闻",
+    "General": "综合",
+    "Undefined": "未分组",
+    "Other": "其他",
+    "Sports": "体育",
+    "Movie": "电影",
+    "Series": "剧集",
+    "Music": "音乐",
+    "Kids": "少儿",
+    "Documentary": "纪实",
+    "Entertainment": "综艺",
+    "Educational": "教育",
+    "Food": "美食",
+    "Shop": "购物",
+    "Religious": "宗教",
+    "Legislative": "政务",
+    "Animation": "动画",
+    "Travel": "旅游",
+    "Outdoor": "户外",
+    "Weather": "气象",
+    "Science": "科教",
+    "Culture": "文化",
+    "Lifestyle": "生活",
+    "Auto": "汽车",
+    "Business": "财经",
+    "Classic": "经典",
+    "Family": "家庭"
   }
 }

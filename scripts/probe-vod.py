@@ -638,6 +638,8 @@ def main(argv=None):
     ap.add_argument("--no-seed-jars", action="store_true", help="不预置 jar 缓存")
     ap.add_argument("--no-policy", action="store_true", help="不复制 policy.json（drpy 脚本源会全挂）")
     ap.add_argument("--keep-data", action="store_true", help="保留 data-dir（默认也保留，仅提示用）")
+    ap.add_argument("--pyrt-dir", default="",
+                    help="pyrt 插件目录（含 pyrt.py，CI 上从 TV Release 的 pyrt zip 解出）；不给则 .py 源按运行时未配置处理")
     args = ap.parse_args(argv)
 
     args.words = args.word or list(DEFAULT_WORDS)
@@ -648,6 +650,16 @@ def main(argv=None):
     detail_dir = run_dir / "sites"
     detail_dir.mkdir(exist_ok=True)
 
+    # pyrt sidecar：.py 源的运行时。CI/裸机上应用插件不会自动起，这里自己拉起一个，
+    # 目录从 --pyrt-dir 传（TV Release 的 pyrt zip 解出来的插件目录）；起不来就让 .py 源报运行时未配置。
+    pyrt = None
+    pyrt_addr = ""
+    if args.pyrt_dir:
+        pyrt = PyRuntime(args.pyrt_dir, run_dir / "pyrt.log")
+        pyrt_addr = pyrt.start()
+        if pyrt_addr:
+            log(f"pyrt sidecar：{pyrt_addr}")
+
     server = None
     try:
         if args.no_spawn:
@@ -657,7 +669,7 @@ def main(argv=None):
                 raise SystemExit(f"找不到真实源包配置：{config_path}")
             real = prepare_instance(meow, Path(args.data_dir), config_path,
                                     seed_jars=not args.no_seed_jars,
-                                    copy_policy=not args.no_policy)
+                                    copy_policy=not args.no_policy, pyrt_addr=pyrt_addr)
             port = pick_port(args.port)
             server = DevServer(meow, real, port, args.timeout_min, run_dir / "dev-serve.log")
             base = server.start()
@@ -759,6 +771,8 @@ def main(argv=None):
     finally:
         if server is not None:
             server.stop()
+        if pyrt is not None:
+            pyrt.stop()
 
 
 if __name__ == "__main__":

@@ -74,6 +74,7 @@ const INPUTS = {
   fetch: path.join(DIST_DIR, 'fetch-summary.json'),
   liveProbe: path.join(REPORT_DIR, 'live-probe.json'),
   vodProbe: path.join(REPORT_DIR, 'vod-probe.json'),
+  vodSecurity: path.join(REPORT_DIR, 'vod-security.json'),
   drift: path.join(REPORT_DIR, 'drift.json'),
 }
 
@@ -416,9 +417,38 @@ function summarizeDrift(raw) {
   }
 }
 
+function normalizeVodSecurity(raw) {
+  if (!raw) return null
+  const list = firstArray(raw, ['sites', 'items', 'results']) || []
+  // 报告里只保留 suspect / blocked——pass 的进发布包就行，不用在报告里占版面
+  const flagged = list
+    .filter((s) => s && s.verdict && s.verdict !== 'pass')
+    .map((s) => ({
+      name: pickStr(s, ['name']) || '未命名',
+      apiHost: pickStr(s, ['apiHost']) || '',
+      jarHost: pickStr(s, ['jarHost']) || '',
+      verdict: pickStr(s, ['verdict']) || 'unknown',
+      reasons: Array.isArray(s.reasons) ? s.reasons.map(String) : [],
+    }))
+  const totals = raw.summary || raw.totals || {}
+  const jars = Array.isArray(raw.jars) ? raw.jars : []
+  return {
+    available: true,
+    generatedAt: pickStr(raw, ['generatedAt']) || null,
+    totals: {
+      total: pickNum(totals, ['total']),
+      pass: pickNum(totals, ['pass']),
+      suspect: pickNum(totals, ['suspect']) ?? flagged.filter((s) => s.verdict === 'suspect').length,
+      blocked: pickNum(totals, ['blocked']) ?? flagged.filter((s) => s.verdict === 'blocked').length,
+    },
+    flagged,
+    jars: { total: jars.length, ok: jars.filter((j) => j && j.ok !== false).length },
+  }
+}
+
 // ---------------------------------------------------------------- 组装
 
-function buildModel({ fetch, probe, vod, drift, missing }) {
+function buildModel({ fetch, probe, vod, vodSecurity, drift, missing }) {
   const gen = new Date()
 
   // 上游存活率表：以 probe 为主，补 fetch 的频道数
@@ -473,6 +503,7 @@ function buildModel({ fetch, probe, vod, drift, missing }) {
       fetch: { path: relOf(INPUTS.fetch), present: Boolean(fetch), mtime: null },
       liveProbe: { path: relOf(INPUTS.liveProbe), present: Boolean(probe), mtime: null },
       vodProbe: { path: relOf(INPUTS.vodProbe), present: Boolean(vod), mtime: null },
+      vodSecurity: { path: relOf(INPUTS.vodSecurity), present: Boolean(vodSecurity) },
       drift: { path: relOf(INPUTS.drift), present: Boolean(drift) },
     },
     live: {
@@ -503,6 +534,7 @@ function buildModel({ fetch, probe, vod, drift, missing }) {
         }
       : { available: false },
     drift: drift || { available: false },
+    vodSecurity: vodSecurity || { available: false },
     // 给客户端回填源健康得分用的最小元数据（见 docs/integration.md）
     health: {
       updatedAt: gen.toISOString(),
@@ -581,6 +613,7 @@ function renderHtml(m) {
 
   const liveTotals = m.live.totals
   const vodTotals = m.vod.available ? m.vod.totals : null
+  const secTotals = m.vodSecurity.available ? m.vodSecurity.totals : null
   const drift = m.drift
 
   // 总览卡片
@@ -599,6 +632,11 @@ function renderHtml(m) {
       k: '点播站点健康',
       v: vodTotals ? `${fmtNum(vodTotals.alive)} / ${fmtNum(vodTotals.total)}` : '—',
       x: vodTotals ? `三级全通 · 搜索 ${fmtNum(vodTotals.searchOk)} / 详情 ${fmtNum(vodTotals.detailOk)} / 播放 ${fmtNum(vodTotals.playerOk)}` : 'vod-probe 数据缺失',
+    },
+    {
+      k: '点播安全扫描',
+      v: secTotals ? `${fmtNum(secTotals.pass)} / ${fmtNum(secTotals.total)}` : '—',
+      x: secTotals ? `通过 · 拦截 ${fmtNum(secTotals.blocked)} · 存疑 ${fmtNum(secTotals.suspect)}` : 'vod-security 数据缺失',
     },
     {
       k: '漂移监控',
@@ -718,7 +756,7 @@ ${sp.note ? `<div class="dim" style="font-size:12px;padding:0 0 12px">${esc(sp.n
   out.push('<body><div class="wrap">')
   out.push('<h1>tv-sources 运维报告</h1>')
   out.push(
-    `<p class="sub">生成时间 <b>${esc(m.generatedAtLocal)}</b>（${esc(m.timezone)}）· 数据来源 <code>dist/fetch-summary.json</code> <code>report/live-probe.json</code> <code>report/vod-probe.json</code> <code>report/drift.json</code></p>`,
+    `<p class="sub">生成时间 <b>${esc(m.generatedAtLocal)}</b>（${esc(m.timezone)}）· 数据来源 <code>dist/fetch-summary.json</code> <code>report/live-probe.json</code> <code>report/vod-probe.json</code> <code>report/vod-security.json</code> <code>report/drift.json</code></p>`,
   )
   out.push(missingBanner)
   out.push(`<div class="cards">${cardHtml}</div>`)
@@ -731,7 +769,25 @@ ${engineLine}
 <table><thead><tr><th>站点</th><th>搜索</th><th>详情</th><th>播放</th><th>域名</th><th>原因</th></tr></thead><tbody>
 ${vodBody}
 </tbody></table>${vodMore}</div>`)
+  // 点播安全扫描面板：只列 suspect / blocked（pass 的不占版面）
+  const flagged = m.vodSecurity.available ? m.vodSecurity.flagged : []
+  const secHtml = !m.vodSecurity.available
+    ? '<div class="panel"><h2>点播安全扫描</h2><div class="empty">report/vod-security.json 缺失，本轮未做防投毒扫描</div></div>'
+    : `<div class="panel"><h2>点播安全扫描<span class="count">通过 ${fmtNum(m.vodSecurity.totals.pass)} / 共 ${fmtNum(m.vodSecurity.totals.total)} · 拦截 ${fmtNum(m.vodSecurity.totals.blocked)} · 存疑 ${fmtNum(m.vodSecurity.totals.suspect)}</span></h2>
+${m.vodSecurity.jars.total ? `<div class="dim" style="font-size:12px;padding:0 0 10px">jar 完整性：${fmtNum(m.vodSecurity.jars.ok)}/${fmtNum(m.vodSecurity.jars.total)} 个下载检查通过（md5 基线钉扎）</div>` : ''}
+<table><thead><tr><th>站点</th><th>结论</th><th>api 域名</th><th>jar 域名</th><th>原因</th></tr></thead><tbody>
+${flagged.length
+  ? flagged
+      .map(
+        (s) =>
+          `<tr><td>${esc(s.name)}</td><td>${s.verdict === 'blocked' ? '<span class="tag bad">已拦截</span>' : '<span class="tag warn">存疑</span>'}</td><td class="mono">${esc(s.apiHost || '—')}</td><td class="mono">${esc(s.jarHost || '—')}</td><td class="mono">${esc(s.reasons.join('；') || '—')}</td></tr>`,
+      )
+      .join('')
+  : '<tr><td colspan="5" class="empty">没有 suspect / blocked 站点</td></tr>'}
+</tbody></table></div>`
+
   if (deadChHtml) out.push(deadChHtml)
+  out.push(secHtml)
   out.push(driftHtml)
   out.push(
     `<footer>本页由 <code>scripts/report.mjs</code> 生成，单文件自包含（无外部 CSS/JS/字体）。<br>机器可读版本：<code>report/latest.json</code>（含 <code>health.upstreams[].aliveRate</code>，客户端回填源健康得分用）。<br>单位：存活率为抽样频道里 ffprobe 能出流的比例；点播三级 = search → detail → playerContent。</footer>`,
@@ -743,10 +799,11 @@ ${vodBody}
 // ---------------------------------------------------------------- main
 
 async function main() {
-  const [fetchIn, probeIn, vodIn, driftIn] = await Promise.all([
+  const [fetchIn, probeIn, vodIn, secIn, driftIn] = await Promise.all([
     readJsonSafe(INPUTS.fetch),
     readJsonSafe(INPUTS.liveProbe),
     readJsonSafe(INPUTS.vodProbe),
+    readJsonSafe(INPUTS.vodSecurity),
     readJsonSafe(INPUTS.drift),
   ])
 
@@ -754,6 +811,7 @@ async function main() {
   if (!fetchIn.present) missing.push(relOf(INPUTS.fetch))
   if (!probeIn.present) missing.push(relOf(INPUTS.liveProbe))
   if (!vodIn.present) missing.push(relOf(INPUTS.vodProbe))
+  if (!secIn.present) missing.push(relOf(INPUTS.vodSecurity))
   if (!driftIn.present) missing.push(relOf(INPUTS.drift))
 
   for (const [label, io] of [
@@ -768,9 +826,10 @@ async function main() {
   const fetch = fetchIn.present ? normalizeFetch(fetchIn.value) : null
   const probe = probeIn.present ? normalizeProbeLive(probeIn.value) : null
   const vod = vodIn.present ? normalizeVod(vodIn.value) : null
+  const vodSecurity = secIn.present ? normalizeVodSecurity(secIn.value) : null
   const drift = driftIn.present ? summarizeDrift(driftIn.value) : null
 
-  const model = buildModel({ fetch, probe, vod, drift, missing })
+  const model = buildModel({ fetch, probe, vod, vodSecurity, drift, missing })
   model.inputs.fetch.mtime = fetchIn.mtime
   model.inputs.liveProbe.mtime = probeIn.mtime
   model.inputs.vodProbe.mtime = vodIn.mtime

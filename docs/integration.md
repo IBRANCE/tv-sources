@@ -6,13 +6,13 @@
 
 | 产物 | 内容 | TV 端入口 |
 |---|---|---|
-| `dist/iptv.m3u` | 5 条上游直播源聚合去重后的单文件列表（m3u，线路逗号合并） | 设置页「直播源」 |
-| `dist/config.all.json` | 点播源包（sites 表 + `spider`） | 设置「搜索与源 → 换源 → 配置地址」 |
-| `report/latest.json` / `latest.html` | 最近一轮探测汇总（源级 + 抽样频道级 + 点播三级 + 漂移） | 人工看 `latest.html`；`latest.json` 供回填 |
+| `dist/iptv.m3u` | 上游直播源聚合去重后的单文件列表（m3u，线路逗号合并） | 设置页「直播源」填 Release latest 地址 |
+| `dist/config.all.json` | 点播公开聚合包（公开上游聚合 + scan-vod.py 安全扫描过滤后的 sites 表），随 Release 发布 | 设置「搜索与源 → 换源 → 配置地址」填 Release latest 地址 |
+| `cache/vod/config.all.json` | 本机私有源包（pack-vod.py 打包，只在本机） | 「配置地址」填局域网地址 |
+| `report/latest.json` / `latest.html` | 最近一轮探测汇总（源级 + 抽样频道级 + 点播三级 + 安全扫描 + 漂移） | 人工看 `latest.html`；`latest.json` 供回填 |
+| `report/vod-security.json` | 点播防投毒扫描报告（域名级 blocked/suspect 明细 + jar md5） | 人工看；发布前把关 |
 | `report/live-probe.json` / `vod-probe.json` / `drift.json` | 各步骤原始探测结果 | `latest.json` 的输入 |
 | `dist/fetch-summary.json` | 抓取阶段各上游结果（频道数 / 分组数 / 实际命中的 URL） | `latest.json` 的输入 |
-
-> 当前管线**尚未产出** `dist/config.all.json`（见 §三）；`report/latest.json` 的 `missing` 数组会如实记录缺哪个输入。
 
 ## 二、TV 端消费方式
 
@@ -28,14 +28,16 @@
 
 填完后判据：直播页能看到频道、分组与合并线路（线路 label 形如「线路 3 · <源名>」）；`lastSourceUrl` / 源得分正常累积。
 
-### 2.2 点播源包：`dist/config.all.json`（当前未产出）
+### 2.2 点播源包：`dist/config.all.json`（公开聚合 + Release）
 
-- **现状**：`upstreams.json` 的 `vod.mode = "local-config"`——点播探测目标就是**本机 TV 已导入的源包**（`~/.local/share/com.meow.tv/data/config.sites.json`），`report/vod-probe.json` 只记录这批站点的三级探测结论（search → detail → playerContent），不产出可分发的源包。
-- **将来产出时的接法**（管线补上 `dist/config.all.json` 后，无需改客户端）：
-  1. 把 `config.all.json` 放到 http(s) 可达地址（同 §2.1 三种方式）。
-  2. TV 设置 →「搜索与源」→「换源」：填「配置地址」→ 点「读取」看预览（站点数 / 冲突）→ 选「切换（替换）」或「并入（追加）」→ 确认导入。完整步骤与自检见 meow `site/docs/guide/source-pack.md`。
-  3. 判据：导入卡下方「源 jar 状态」显示下载与 `Dex2Jvm` 转换结果；设置 →「连接」的站点数与源包一致；搜索一个常见片名能出结果。
-  4. 管线侧配套：`drift.py` 目前盯本机 config 的 `spider` 字段 md5；源包进 `dist/` 后应把监控对象换成 `dist/config.all.json` 的 `spider` jar，md5 变化在 `report/drift.json` 标红。
+- **产出链**：`upstreams.json` 的 `vod.upstreams`（公开 TVBox 风格上游）→ `fetch-vod.mjs` 聚合去重 → `scan-vod.py` 防投毒扫描（blocked 站点剔除）→ `dist/config.all.json` → 随 Release 发布。
+- **TV 端接法**（无需改客户端）：
+  1. 设置 →「搜索与源」→「换源」：「配置地址」填 Release 固定地址：
+     `https://github.com/IBRANCE/tv-sources/releases/latest/download/config.all.json`
+     → 点「读取」看预览（站点数 / 冲突）→ 选「切换（替换）」或「并入（追加）」→ 确认导入。完整步骤与自检见 meow `site/docs/guide/source-pack.md`。
+  2. 判据：导入卡下方「源 jar 状态」显示下载与 `Dex2Jvm` 转换结果；设置 →「连接」的站点数与源包一致；搜索一个常见片名能出结果。
+- **本机私有包**（`cache/vod/config.all.json`）照旧走局域网地址导入，不入库、不发 release。
+- **投毒防线**：发布包只含 scheme 合法（http/https）、域名不在黑名单、jar md5 通过钉扎校验的站点；`report/vod-security.json` 与 `latest.html` 的「点播安全扫描」面板可逐站核对 blocked/suspect 原因。
 
 ## 三、探测报告元数据：`report/latest.json`
 
@@ -45,13 +47,14 @@
 |---|---|---|
 | `generatedAt` / `generatedAtLocal` / `timezone` | string | 生成时间（UTC / 本地 / 时区名） |
 | `missing` | string[] | 缺失的输入产物；某一步失败时报告仍会生成，缺的写在这里 |
-| `inputs` | object | `{ fetch, liveProbe, vodProbe, drift }`，各含 `{ path, present, mtime }` |
+| `inputs` | object | `{ fetch, liveProbe, vodProbe, vodSecurity, drift }`，各含 `{ path, present }`（fetch/liveProbe/vodProbe 另有 mtime） |
 | `live.fetch` | object | `{ available, generatedAt, upstreams[], totals{ upstreams, channels, mergedChannels, mergedUrls, groups } }` |
 | `live.probe` | object | `{ available, generatedAt, mode, upstreams[{ name, probed, alive, aliveRate, dead, note }], totals{ upstreams, probed, alive, aliveRate }, deadChannels[], deadChannelTotal }` |
 | `live.upstreams[]` | object[] | 抓取+探测合并视图：`{ name, channels, urls, groups, fetchOk, probed, alive, aliveRate, note }` |
 | `live.totals` | object | `{ upstreams, channels, mergedChannels, groups, probed, alive, aliveRate }` |
 | `live.deadChannels[]` | object[] | 探测失败频道：`{ upstream, name, host, status, dead, resolution, codec, bitrate, error }`（只到域名级，不含完整 URL） |
 | `vod` | object | `{ available, generatedAt, mode:"three-level", totals{ total, alive, dead, searchOk, detailOk, playerOk, aliveRate }, engine{ version, sites, configuredSites, spiderJar, jarsTotal, jarsOk }, dead[], deadTotal }` |
+| `vodSecurity` | object | `{ available, generatedAt, totals{ total, pass, suspect, blocked }, flagged[{ name, apiHost, jarHost, verdict, reasons[] }], jars{ total, ok } }`——防投毒扫描摘要，只列 suspect/blocked |
 | `drift` | object | `{ available, generatedAt, upstreams[], spider{ present, configPath, host, file, md5, previousMd5, declaredMd5, changed, broken, md5Mismatch, note, checkedAt }, summary{ urls, ok, broken, changed, spiderChanged, spiderBroken } }` |
 | **`health`** | object | **回填专用**：`{ updatedAt, source:"report/latest.json", upstreams[{ name, aliveRate, channels, probed, alive }] }`，按 aliveRate 降序 |
 
@@ -74,27 +77,35 @@
 
 ## 四、每日更新
 
-cron 示例（每天 07:30 一轮 fetch → probe-live → probe-vod → drift → report）：
+cron 示例（每天 07:30 一轮 fetch → fetch-vod → scan-vod → probe-live → probe-vod → pack-vod → drift → report → publish → release）：
 
 ```cron
 30 7 * * * cd ~/WorkSpace/github/tv-sources && bash scripts/daily.sh
 ```
 
 - **日志**：`cache/daily-logs/<YYYY-MM-DD>.log`（`cache/` 已 gitignore；cron 里没人看 stdout，复盘只靠这个文件）。
-- **失败判据**：任一步骤非 0 时脚本退出码为 1，但后续步骤照跑；`report/latest.json` 的 `missing` 数组会列出缺的输入。步骤名 `fetch / probe-live / probe-vod / drift / report`，可用 `--only` / `--skip` 过滤、`--dry-run` 预演。
+- **失败判据**：任一步骤非 0 时脚本退出码为 1，但后续步骤照跑；`report/latest.json` 的 `missing` 数组会列出缺的输入。步骤名 `fetch / fetch-vod / scan-vod / probe-live / probe-vod / pack-vod / drift / report / publish / release`，可用 `--only` / `--skip` 过滤、`--dry-run` 预演。`scan-vod` 退出码 4 = blocked 过半（上游疑似整体投毒），照常走完但汇总记账。
 - 点播探测跑独立 data-dir 的 headless apiserver 实例，不碰正在运行的桌面 TV。
-- 产物入库（`dist/`、`report/`）后 push 即发布到 Pages；提交节奏由维护者控制。
+- 产物入库（`dist/`、`report/`）后 push 即发布；`release.sh` 在产物哈希相对当日 release 有变化时发日期 tag。
 
-## 五、GitHub Pages 托管
+## 五、发布渠道（Release + Pages）
 
-建议单独开 `gh-pages`（或用 Pages 默认分支配置）只放这几样：
+### 5.1 Release（主渠道，TV 端引用）
+
+`release.sh` 发日期 tag（`vYYYY.MM.DD`），资产：
 
 | 放 | 不放 |
 |---|---|
-| `dist/iptv.m3u` | `dist/config.all.json`（若将来产出：含 spider jar 地址与 token） |
-| `report/latest.json`、`latest.html`、`live-probe.json`、`vod-probe.json`、`drift.json` | 任何 `config.sites.json`、`*.jar` / `*.dex`、解密产物、token |
-| `dist/fetch-summary.json` | `cache/`（本机源包缓存与探测缓存） |
+| `dist/iptv.m3u` | 本机私有源包（`cache/vod/config.all.json`） |
+| `dist/config.all.json`（公开聚合包，scan-vod 过滤后） | 任何 `config.sites.json`、token、解密产物 |
+| `report/latest.json`、`latest.html` | 任何 jar 文件本体（jar 只在报告里留 md5 与域名） |
 
-红线（与 README 一致）：**真实源包 / 站点配置 / jar / 任何 token 绝不进 Pages 与公开库**。报告本身只写站点名、URL 域名级摘要与健康结论，可以公开；`live.deadChannels` 已按域名级脱敏，引用时不要另行补全 URL。
+TV 端固定引用 `https://github.com/IBRANCE/tv-sources/releases/latest/download/<文件名>`，latest 永远指向最近一次发布。
 
-判据：push 前用 `git status` 确认暂存区只有上表左列；`.gitignore` 已挡 `config.sites.json`、`*.jar`、`*.dex`，但**不要用 `git add -f` 绕过**。
+### 5.2 Pages（可选，报告与人审）
+
+`dist/iptv.m3u` 与 `report/` 入库 push 后即发布到 Pages；`vod-security.json` 同样入库，发布前人工把关 blocked 名单。
+
+红线（与 README 一致）：**本机真实源包 / 站点配置 / 任何 token 绝不进 Release、Pages 与公开库**；公开聚合包（`dist/config.all.json`）是唯一放行的点播产物，且必须过 scan-vod.py。报告只写站点名、URL 域名级摘要与健康结论；`live.deadChannels` 已按域名级脱敏，引用时不要另行补全 URL。
+
+判据：push 前用 `git status` 确认暂存区没有 `config.sites.json`；`.gitignore` 已挡本机私有配置、`*.jar`、`*.dex`，但**不要用 `git add -f` 绕过**。

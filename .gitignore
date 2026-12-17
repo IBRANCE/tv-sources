@@ -7,3 +7,6 @@ __pycache__/
 config.sites.json
 *.jar
 *.dex
+
+# CI/探测运行时注入的 sidecar 地址（jsRuntime/pyRuntimeAddr），绝不入库
+dist/policy.json

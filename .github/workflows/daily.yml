@@ -1,10 +1,14 @@
-# 每日直播流水线：拉上游 → ffprobe 全量探测 → drift → 汇总报告 → 提交产物。
-# 只跑直播链：点播三级真探测需要 Java 宿主与本机真实源包（公开仓红线），留在本地 daily.sh。
+# 每日流水线：直播链（拉上游 → ffprobe 全量探测）+ 点播链（拉公开上游 → 安全扫描 →
+# 三级真探测 → 过滤）→ 汇总报告 → 提交产物 → 发 Release。
+#
+# 点播三级真探测需要 Java 宿主（TV 仓 server/host）与 drpy/pyrt sidecar：
+# TV 仓是私有仓，检出它需要 secrets.TV_TOKEN（对 IBRANCE/TV 只读的 PAT）。
+# 没有 TV_TOKEN 时自动退化为「直播链 only」——dist/config.all.json 那轮不产出、不发布。
 name: daily
 
 on:
   schedule:
-    - cron: '30 23 * * *'   # UTC 23:30 = 北京 07:30，与本地 cron 错开半小时
+    - cron: '30 23 * * *'   # UTC 23:30 = 北京 07:30
   workflow_dispatch:         # 手动触发（Actions 页面 Run workflow）
 
 permissions:
@@ -15,18 +19,83 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  live:
+  daily:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
+    env:
+      TV_TOKEN: ${{ secrets.TV_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+
+      # TV 仓：三级探测的 Java 宿主与 drpy/pyrt 引擎都从这里来（私有仓）
+      - name: 检出 TV 仓
+        if: env.TV_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          repository: IBRANCE/TV
+          token: ${{ secrets.TV_TOKEN }}
+          path: tv
+          persist-credentials: false
 
       # runner 自带 node/python3，但没有 ffprobe（实测 run 50001135491 失败于此）
       - name: 安装 ffmpeg（ffprobe）
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
-      - name: 拉取并聚合上游
+      - uses: actions/setup-java@v4
+        if: env.TV_TOKEN != ''
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: actions/setup-node@v4
+        if: env.TV_TOKEN != ''
+        with:
+          node-version: '22'
+
+      # 点播引擎 sidecar：drpy（js/park/hgx 源）+ pyrt（.py 源）。
+      # 探测实例的 policy.json 指向它们；起不来时对应源本轮按「运行时未配置」失败，
+      # filter-vod 的样本量/全通率保护闸会兜底。
+      - name: 起点播引擎 sidecar（drpy / pyrt）
+        if: env.TV_TOKEN != ''
+        run: |
+          npm ci --prefix tv/server/drpy
+          (cd tv/server/drpy && DRPY_PORT=9330 nohup node server.js > /tmp/drpy.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:9330/health >/dev/null 2>&1 && break; sleep 1; done
+          curl -sf http://127.0.0.1:9330/health > /dev/null && echo 'drpy ✓' || echo '⚠ drpy 未就绪（js 源本轮会失败，见 /tmp/drpy.log）'
+          # pyrt：TV 仓自带 pyrt.py；py 脚本多为远程 URL，本地脚本目录给个空壳即可
+          mkdir -p tv/py-scripts
+          (cd tv/server/pyrt && PYRT_PORT=19332 PYRT_SCRIPTS="$GITHUB_WORKSPACE/tv/py-scripts" nohup python3 pyrt.py > /tmp/pyrt.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:19332/health >/dev/null 2>&1 && break; sleep 1; done
+          curl -sf http://127.0.0.1:19332/health > /dev/null && echo 'pyrt ✓' || echo '⚠ pyrt 未就绪（py 源本轮会失败，见 /tmp/pyrt.log）'
+          # policy.json：probe-vod 会把它拷进探测实例的 data-dir，注入 sidecar 地址
+          cat > dist/policy.json <<'EOF'
+          {"jsRuntime":"http://127.0.0.1:9330","pyRuntimeAddr":"http://127.0.0.1:19332"}
+          EOF
+
+      - name: 拉取并聚合直播上游
         run: node scripts/fetch.mjs
+
+      - name: 拉取并聚合点播上游
+        run: node scripts/fetch-vod.mjs
+
+      - name: 点播安全扫描（防投毒）
+        run: python3 scripts/scan-vod.py
+
+      - name: 点播三级真探测（1000+ 站，约 40-60 分钟）
+        if: env.TV_TOKEN != ''
+        timeout-minutes: 90
+        run: |
+          python3 scripts/probe-vod.py \
+            --config dist/config.all.json \
+            --out report/vod-probe-public.json \
+            --meow tv --workers 6 \
+            --budget 40 --warmup 4 --warmup-budget 300 \
+            --pyrt-dir tv/server/pyrt
+
+      # blocked 过半退出码 4 / 探测保护闸退出码 5：照样走完 report/release，但整轮标红
+      - name: 按探测结果过滤发布包
+        if: env.TV_TOKEN != ''
+        run: python3 scripts/filter-vod.py
 
       - name: 直播存活探测（全量）
         run: python3 scripts/probe-live.py --limit 0
@@ -41,7 +110,9 @@ jobs:
         run: |
           git config user.name 'tv-sources-bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/drift.json
+          git add dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/vod-security.json report/drift.json
+          [ -f dist/config.all.json ] && git add dist/config.all.json || true
+          [ -f report/vod-probe-public.json ] && git add report/vod-probe-public.json || true
           if git diff --cached --quiet; then
             echo '产物无变化，跳过提交'
           else
@@ -49,11 +120,18 @@ jobs:
             git push
           fi
 
+      - name: 发布 Release（产物有变化才发）
+        run: bash scripts/release.sh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       # 探测明细留档 7 天，排查上游异常内容用
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: probe-details
-          path: cache/live-probe/
+          path: |
+            cache/live-probe/
+            cache/vod/
           retention-days: 7
           if-no-files-found: ignore
