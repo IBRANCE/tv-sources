@@ -21,7 +21,7 @@ HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO=$(cd "$HERE/.." && pwd)
 TAG="v$(date +%Y.%m.%d)"
 TITLE="Daily Sources $(date +%Y-%m-%d)"
-ARTIFACTS=(dist/iptv.m3u dist/config.all.json report/latest.html report/latest.json)
+ARTIFACTS=(dist/iptv.m3u dist/config.all.json dist/config.pool.json report/latest.html report/latest.json)
 FORCE=0
 DRY_RUN=0
 
@@ -67,6 +67,7 @@ NOTES="每日聚合与探活产物。
 
 - iptv.m3u：直播聚合播放列表（上游 $(node -e "try{const s=require('./dist/fetch-summary.json');console.log(s.merged.channels+' 台 / '+s.merged.urls+' 线路')}catch{console.log('n/a')}")）
 - config.all.json：点播公开聚合包（安全扫描过滤后）
+- config.pool.json：本机池（可播站 + jarOnly 的 csp_ 站，自带 spider/parses 表）
 - latest.html / latest.json：探活报告
 
 TV 端导入：设置页「直播源」填 https://github.com/IBRANCE/tv-sources/releases/latest/download/iptv.m3u ，「配置地址」填 https://github.com/IBRANCE/tv-sources/releases/latest/download/config.all.json 。"

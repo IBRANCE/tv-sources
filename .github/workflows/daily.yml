@@ -103,6 +103,13 @@ jobs:
 
       # blocked 过半退出码 4 / 探测保护闸退出码 5：不中断后续步骤（继续 probe-live/release，
       # 保留全量包），但步骤标 ⚠ 让整轮可见。scan-vod 的 4 同理。
+      # 本机池产物要在 filter 之前生成：filter 就地改写 dist/config.all.json，
+      # 之后再算池子的可播子集就拿不到全量扫描包了。
+      - name: 生成本机池产物（dist/config.pool.json）
+        if: env.TV_TOKEN != ''
+        continue-on-error: true
+        run: python3 scripts/pool-pack.py
+
       - name: 按探测结果过滤发布包
         if: env.TV_TOKEN != ''
         continue-on-error: true
@@ -123,6 +130,7 @@ jobs:
           git config user.email 'actions@users.noreply.github.com'
           git add dist/iptv.m3u dist/fetch-summary.json report/latest.json report/latest.html report/live-probe.json report/vod-security.json report/drift.json
           [ -f dist/config.all.json ] && git add dist/config.all.json || true
+          [ -f dist/config.pool.json ] && git add dist/config.pool.json || true
           [ -f report/vod-probe-public.json ] && git add report/vod-probe-public.json || true
           if git diff --cached --quiet; then
             echo '产物无变化，跳过提交'

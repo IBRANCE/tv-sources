@@ -79,6 +79,14 @@ def main(argv=None) -> int:
         return 5
     # 保护闸 2：已探测站里的全通率
     pass_rate = len(ok_keys) / max(1, len(records))
+    #
+    # 分母只算「引擎能跑的站」：csp_/park_/hgx_ 这类要 jar 的站，CI 里没有 jar 运行时，
+    # 必然全红。本机池（sources/local-jar-pool.json）接入后这类站有 168 条，会把全通率
+    # 从 9.7% 压到 7.6%，再掉一点就误触 5% 保护闸、把全量包当发布包发出去。
+    # 口径与 filter 的取舍一致：这些站本来就进不了公共包（探不了 = 不放给别人）。
+    unpoppable = [r for r in records if str(r.get("key", "")).startswith(("csp_", "park_", "hgx_"))]
+    rate_denom = max(1, len(records) - len(unpoppable))
+    pass_rate = len(ok_keys) / rate_denom
     if pass_rate < MIN_PASS_RATE:
         print(f"[filter-vod] ⚠ 三级全通率 {pass_rate:.0%} < {MIN_PASS_RATE:.0%}——探测整体失效（网络坍塌），保留全量包不发过滤版", file=sys.stderr)
         return 5
@@ -91,6 +99,7 @@ def main(argv=None) -> int:
         "siteCount": len(kept),
         "probe": {
             "probed": len(records),
+            "unpoppable": len(unpoppable),
             "passed": len(ok_keys),
             "dropped": dropped,
             "passRate": round(pass_rate, 3),

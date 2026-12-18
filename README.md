@@ -8,6 +8,7 @@ TV（meow）的源维护仓：上游聚合 + 存活探测 + 防投毒扫描 + �
 |---|---|---|
 | `dist/iptv.m3u` | 全部上游直播源聚合去重后的单文件播放列表 | 设置页「直播源」填 Release 固定地址（见下） |
 | `dist/config.all.json` | 点播公开聚合包（公开上游聚合 + 安全扫描 + **当天三级探测全通**过滤后的 sites 表） | 设置页「配置地址」填 Release 固定地址 |
+| `dist/config.pool.json` | 本机池产物：只含 `sources/local-*.json` 两份池子的站——可播站按三级探测过滤，`csp_` 站按 jar 可达/md5 保留（`_pack.probe.jarOnly` 记数），带 `spider/parses/rules…` 顶层表 | 设置页「配置地址」填 Release 固定地址（自带 jar 与解析表，只有本机能用） |
 | `cache/vod/config.all.json` | 点播源包（本机真实配置打包，**只在本机，不入库**） | 设置页「配置地址」填局域网地址导入 |
 | `report/latest.json` / `latest.html` | 最近一轮探测报告（源级 + 抽样频道级） | 人工看；存活率元数据回填客户端 |
 | `report/vod-security.json` | 点播防投毒扫描报告（域名级，blocked/suspect 明细） | 人工看；发布前把关 |
@@ -19,6 +20,7 @@ TV（meow）的源维护仓：上游聚合 + 存活探测 + 防投毒扫描 + �
 ```text
 https://github.com/IBRANCE/tv-sources/releases/latest/download/iptv.m3u
 https://github.com/IBRANCE/tv-sources/releases/latest/download/config.all.json
+https://github.com/IBRANCE/tv-sources/releases/latest/download/config.pool.json
 ```
 
 ## 结构
@@ -26,11 +28,13 @@ https://github.com/IBRANCE/tv-sources/releases/latest/download/config.all.json
 ```
 upstreams.json      上游清单（直播社区源 + 点播公开上游 + 安全扫描配置，失效的条目 enabled:false）
 sources/local-pool.json 本机池兜底副本（634 条直连/drpy/pyrt 源；已剔隐私源与本机地址；daily 链当普通上游探测）
+sources/local-jar-pool.json 本机池 csp_ 部分（257 条需要 jar 的站 + 顶层 spider/parses/rules/hosts/doh 表）
 scripts/fetch.mjs   拉直播上游 → 解析（m3u/txt 双格式）→ 归一化 → 去重 → dist/iptv.m3u
 scripts/fetch-vod.mjs   拉点播公开上游（TVBox JSON/多仓）→ 归一化 → 去重 → cache/vod/merged-sites.json
 scripts/scan-vod.py     点播防投毒扫描（scheme/域名黑名单/jar md5 钉扎）→ dist/config.all.json + report/vod-security.json
 scripts/probe-vod.py    点播源真探测（headless apiserver：search → detail → playerContent）；--config 可探公开聚合包
 scripts/filter-vod.py   发布前按三级探测结果过滤：只发「今天探测可播」的站；覆盖率/全通率过低触发保护闸保留全量包
+scripts/pool-pack.py    生成本机池产物 dist/config.pool.json（可播站 + jarOnly 的 csp_ 站 + 顶层表）
 scripts/probe-live.py   直播存活性探测（ffprobe）
 scripts/probe-vod.py    点播源真探测（headless apiserver：search → detail → playerContent）
 scripts/drift.py        上游漂移监控（jar md5 / 上游 URL 可达性）

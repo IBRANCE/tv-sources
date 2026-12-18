@@ -53,6 +53,26 @@
     "$comment": "mode=remote：从公开上游聚合点播（fetch-vod.mjs → scan-vod.py → dist/config.all.json，可发 release）；本机私有包走 scripts/pack-vod.py（cache/vod/，不入库）。",
     "upstreams": [
       {
+        "name": "local-pool",
+        "desc": "本机池 2026-12-18 恢复版（634 条直连/drpy/pyrt 源，已剔隐私源与本机地址）",
+        "url": "https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json"
+        ],
+        "enabled": true,
+        "$comment": "本仓自托管：sources/local-pool.json 是与公共上游去重后的兜底副本（上游删站时这里还在）；原始 913 条里「需要 jar 的 csp_ 类 257 条」与「隐私源 22 条」不入仓，所以这个池子只能覆盖直连/js/py 三类"
+      },
+      {
+        "name": "local-jar-pool",
+        "desc": "本机池 csp_ 部分（257 条需要 jar 的站，已把包顶层 spider 下放成站级 jar）",
+        "url": "https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-jar-pool.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-jar-pool.json"
+        ],
+        "enabled": true,
+        "$comment": "CI 里没有 jar 运行时，这些站探不了：scan-vod 用 jar 可达/md5 钉扎把关，pool-pack 按 jarOnly 收进 dist/config.pool.json；公共聚合包仍只发可播站"
+      },
+      {
         "name": "jovian聚合",
         "desc": "每日 Actions 更新 + 12h 健康巡检的聚合仓（1831 站）",
         "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json",
@@ -101,16 +121,6 @@
         "mirrors": [],
         "enabled": true,
         "$comment": "2026-12-17 实测 200/35KB/64 站。风险：spider 跨仓库依赖 gh-proxy jar、ext 外域多"
-      },
-      {
-        "name": "local-pool",
-        "desc": "本机池 2026-12-18 恢复版（634 条直连/drpy/pyrt 源，已剔隐私源与本机地址）",
-        "url": "https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json",
-        "mirrors": [
-          "https://gh-proxy.com/https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json"
-        ],
-        "enabled": true,
-        "$comment": "本仓自托管：sources/local-pool.json 是与公共上游去重后的兜底副本（上游删站时这里还在）；原始 913 条里「需要 jar 的 csp_ 类 257 条」与「隐私源 22 条」不入仓，所以这个池子只能覆盖直连/js/py 三类"
       },
       {
         "name": "高天流云",
