@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T13:21:14+0000",
+  "generatedAt": "2026-12-18T02:33:30+0000",
   "summary": {
-    "total": 1146,
-    "pass": 1135,
+    "total": 1149,
+    "pass": 1138,
     "suspect": 2,
     "blocked": 9
   },
@@ -9044,6 +9044,30 @@
       "verdict": "pass",
       "reasons": [],
       "key": "金陵_影视_2c97d3d8"
+    },
+    {
+      "name": "懂片帝 • AI",
+      "apiHost": "raw.githubusercontent.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "懂片帝_AI_d8db7a9a"
+    },
+    {
+      "name": "厂长 • 影视",
+      "apiHost": "raw.githubusercontent.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "厂长_影视_45cf0b8c"
+    },
+    {
+      "name": "iKanPP • 外",
+      "apiHost": "raw.githubusercontent.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "iKanPP_外_56e8cf58"
     },
     {
       "name": "世界 • 听书",

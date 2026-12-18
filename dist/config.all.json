@@ -405,6 +405,16 @@
       "key": "建安资源_刺桐_eede4d05"
     },
     {
+      "name": "电视 | 直播[js]",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt",
+      "key": "电视_直播_js__c19b4116"
+    },
+    {
       "name": "旺旺┃二号",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod/",
@@ -1846,15 +1856,6 @@
       "key": "嘀嗒影视_60078bdb"
     },
     {
-      "name": "金陵 • 影视",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/shenzengquan/tvbox-clean/main/py/jsdb.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "key": "金陵_影视_8f7976fe"
-    },
-    {
       "name": "索尼-闪电",
       "type": 4,
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
@@ -1963,23 +1964,32 @@
       "quickSearch": 1,
       "filterable": 1,
       "key": "金陵_影视_2c97d3d8"
+    },
+    {
+      "name": "懂片帝 • AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/%E6%87%82%E7%89%87%E5%B8%9D.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "key": "懂片帝_AI_d8db7a9a"
     }
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-17T13:21:14+0000",
-    "siteCount": 100,
+    "generatedAt": "2026-12-18T02:33:30+0000",
+    "siteCount": 101,
     "scan": {
-      "total": 1146,
-      "pass": 1135,
+      "total": 1149,
+      "pass": 1138,
       "suspect": 2,
       "blocked": 9
     },
     "probe": {
-      "probed": 1038,
-      "passed": 100,
-      "dropped": 1037,
-      "passRate": 0.096,
+      "probed": 1041,
+      "passed": 101,
+      "dropped": 1039,
+      "passRate": 0.097,
       "report": "report/vod-probe-public.json"
     }
   }

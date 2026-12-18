@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T13:28:41+00:00",
+  "generatedAt": "2026-12-18T02:39:46+00:00",
   "timeoutSeconds": 15,
   "concurrency": 4,
-  "elapsedSeconds": 0.3,
+  "elapsedSeconds": 0.2,
   "upstreamsFile": "upstreams.json",
   "upstreams": [
     {
@@ -14,7 +14,7 @@
       "ok": false,
       "status": "broken",
       "httpStatus": 404,
-      "latencyMs": 92.1,
+      "latencyMs": 86.4,
       "method": "HEAD",
       "error": "HTTP 404",
       "changed": false,
@@ -30,7 +30,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 211.0,
+      "latencyMs": 123.6,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -46,7 +46,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 53.8,
+      "latencyMs": 164.4,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -57,7 +57,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 156.2,
+          "latencyMs": 144.2,
           "method": "HEAD",
           "error": null
         }
@@ -72,7 +72,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 95.4,
+      "latencyMs": 117.8,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -88,7 +88,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 57.6,
+      "latencyMs": 96.3,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -99,7 +99,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 151.4,
+          "latencyMs": 71.7,
           "method": "HEAD",
           "error": null
         }
@@ -134,7 +134,7 @@
     "broken": false,
     "md5Mismatch": false,
     "consecutiveBroken": 0,
-    "checkedAt": "2026-12-17T13:28:41+00:00",
+    "checkedAt": "2026-12-18T02:39:46+00:00",
     "note": "config.sites.json 未找到（已试 1 个候选路径）；跳过 jar 漂移检查（本机未装客户端或未导入源包）"
   }
 }
