@@ -103,6 +103,16 @@
         "$comment": "2026-12-17 实测 200/35KB/64 站。风险：spider 跨仓库依赖 gh-proxy jar、ext 外域多"
       },
       {
+        "name": "local-pool",
+        "desc": "本机池 2026-12-18 恢复版（634 条直连/drpy/pyrt 源，已剔隐私源与本机地址）",
+        "url": "https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json",
+        "mirrors": [
+          "https://gh-proxy.com/https://raw.githubusercontent.com/IBRANCE/tv-sources/main/sources/local-pool.json"
+        ],
+        "enabled": true,
+        "$comment": "本仓自托管：sources/local-pool.json 是与公共上游去重后的兜底副本（上游删站时这里还在）；原始 913 条里「需要 jar 的 csp_ 类 257 条」与「隐私源 22 条」不入仓，所以这个池子只能覆盖直连/js/py 三类"
+      },
+      {
         "name": "高天流云",
         "desc": "gaotianliuyun/gao 8431★ 单仓站点最多，但 2024-11 起停更（298 站）",
         "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",

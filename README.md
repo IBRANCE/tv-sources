@@ -25,6 +25,7 @@ https://github.com/IBRANCE/tv-sources/releases/latest/download/config.all.json
 
 ```
 upstreams.json      上游清单（直播社区源 + 点播公开上游 + 安全扫描配置，失效的条目 enabled:false）
+sources/local-pool.json 本机池兜底副本（634 条直连/drpy/pyrt 源；已剔隐私源与本机地址；daily 链当普通上游探测）
 scripts/fetch.mjs   拉直播上游 → 解析（m3u/txt 双格式）→ 归一化 → 去重 → dist/iptv.m3u
 scripts/fetch-vod.mjs   拉点播公开上游（TVBox JSON/多仓）→ 归一化 → 去重 → cache/vod/merged-sites.json
 scripts/scan-vod.py     点播防投毒扫描（scheme/域名黑名单/jar md5 钉扎）→ dist/config.all.json + report/vod-security.json
@@ -46,6 +47,7 @@ cache/                  抓取与探测缓存（不入库）
 
 - **可公开**：点播公开上游聚合包（`dist/config.all.json`，来源本身是公开仓/公开站，且经过 scan-vod.py 安全扫描）、脱敏报告（只写站点名、URL 域名级摘要与健康结论）。
 - **不可公开**：本机 TV 数据目录的真实源包 / 站点配置 / 任何 token（`cache/`、本机 config 一律 gitignore）——红线只放宽了「公开上游聚合包」，本机私有配置照旧不出仓。
+- 本机池只进「去 jar + 去隐私 + 去本机地址」的公开子集（`sources/local-pool.json`，634 条）：需要 jar 的 `csp_` 类 257 条与 `privacy.json` 名单里的源一律不入仓。
 - 点播探测跑自己的 headless 后端实例（独立 data-dir），不碰正在运行的桌面实例。
 - 上游投毒防线：release 前强制过 scan-vod.py（scheme 白名单、域名黑名单、jar md5 基线钉扎、声明 md5 校验），blocked 站点直接不进发布包；blocked 过半判上游整体投毒，整轮标红。
 
