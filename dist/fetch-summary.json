@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:52:36.662Z",
+  "generatedAt": "2026-12-20T02:02:05.138Z",
   "upstreams": [
     {
       "name": "vbskycn",
@@ -7,9 +7,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-      "channels": 324,
+      "channels": 333,
       "groups": 10,
-      "urls": 323,
+      "urls": 332,
       "error": null,
       "attempts": [
         {
@@ -42,7 +42,7 @@
       "ok": true,
       "urlUsed": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "channels": 233,
-      "groups": 32,
+      "groups": 31,
       "urls": 238,
       "error": null,
       "attempts": [
@@ -54,19 +54,19 @@
     }
   ],
   "merged": {
-    "channels": 881,
-    "urls": 1606,
-    "groupCount": 66,
+    "channels": 888,
+    "urls": 1618,
+    "groupCount": 65,
     "groupDistribution": {
-      "央视频道": 33,
+      "央视频道": 32,
       "卫视频道": 37,
-      "电影频道": 80,
+      "电影频道": 82,
       "数字频道": 2,
-      "儿童频道": 8,
-      "地方频道": 171,
-      "纪录频道": 20,
+      "儿童频道": 9,
+      "地方频道": 178,
+      "纪录频道": 19,
       "解说频道": 2,
-      "音乐频道": 5,
+      "音乐频道": 4,
       "春晚频道": 17,
       "央视付费频道": 11,
       "广东频道": 7,
@@ -113,14 +113,13 @@
       "Movies": 14,
       "Education": 10,
       "文化": 10,
-      "纪实": 4,
+      "纪实": 5,
       "音乐": 3,
       "生活": 8,
       "经典": 1,
       "气象": 1,
       "动画": 3,
       "政务": 1,
-      "户外": 1,
       "科教": 1,
       "家庭": 1,
       "旅游": 1

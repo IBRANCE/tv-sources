@@ -453,12 +453,6 @@
       "key": "黄色仓库_cf9a85b4"
     },
     {
-      "name": "海角社区",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
-      "key": "海角社区_69a3b18c"
-    },
-    {
       "name": "看片视频",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kpsp.py",
@@ -501,10 +495,22 @@
       "key": "一抖阁_bdc92976"
     },
     {
+      "name": "熊猫直播",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/pandalive.py",
+      "key": "熊猫直播_758c638a"
+    },
+    {
       "name": "PandaLive专业版",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/pandalive_pro.py",
       "key": "PandaLive专业版_ef6e6d23"
+    },
+    {
+      "name": "迷妹网",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/mimei.py",
+      "key": "迷妹网_44c563d6"
     },
     {
       "name": "爆片库",
@@ -571,6 +577,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/91kdw.py",
       "key": "91Porn蝌蚪窝_fc1728a3"
+    },
+    {
+      "name": "酷狗直播",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kugou.py",
+      "key": "酷狗直播_f1f282e9"
     },
     {
       "name": "直播录屏",
@@ -651,10 +663,22 @@
       "key": "蜜桃源_d322794f"
     },
     {
+      "name": "日久生情",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/rijiushengqing.py",
+      "key": "日久生情_ade7b88e"
+    },
+    {
       "name": "抖阴",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/douyin.py",
       "key": "抖阴_100a50a4"
+    },
+    {
+      "name": "911爆料网",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/911baoliao.py",
+      "key": "911爆料网_b1aecd7b"
     },
     {
       "name": "九合一",
@@ -663,10 +687,22 @@
       "key": "九合一_4c4194ec"
     },
     {
+      "name": "蝴蝶·ThisAV完整版",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/thisav.py",
+      "key": "蝴蝶_ThisAV完整版_ef5fc186"
+    },
+    {
       "name": "茄子精品",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/qzjp.py",
       "key": "茄子精品_afbe091e"
+    },
+    {
+      "name": "57短剧(Python)",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/57duanju.py",
+      "key": "57短剧_Python__43badc21"
     },
     {
       "name": "阅妹阁聚合",
@@ -691,6 +727,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/getav.py",
       "key": "GetAV_23c5c69e"
+    },
+    {
+      "name": "X99视频导航",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/x99dh_video.py",
+      "key": "X99视频导航_4979ded0"
     },
     {
       "name": "影视 | 天涯",
@@ -758,13 +800,6 @@
       "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
       "searchable": 1,
       "key": "优质资源_刺桐_e25660b5"
-    },
-    {
-      "name": "猫眼资源┃刺桐",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
-      "searchable": 1,
-      "key": "猫眼资源_刺桐_f032e6d5"
     },
     {
       "name": "茅台资源┃刺桐",
@@ -886,14 +921,6 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
       "key": "IK_43736c52"
-    },
-    {
-      "name": "猫眼影视",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
-      "searchable": 1,
-      "filterable": 1,
-      "key": "猫眼影视_5411fb39"
     },
     {
       "name": "魔都资源",
@@ -1181,6 +1208,14 @@
       "key": "天堂_弹幕_9c0be8d7"
     },
     {
+      "name": "HG┃资源",
+      "type": 1,
+      "api": "https://hong.hgyx.vip/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "key": "HG_资源_fbfa5eed"
+    },
+    {
       "name": "闪电┃二号",
       "type": 1,
       "api": "https://shandianzy.com/api.php/provide/vod/",
@@ -1205,12 +1240,39 @@
       "key": "索尼_闪电_0ed529a1"
     },
     {
+      "name": "路漫漫",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/路漫漫.png",
+      "key": "路漫漫_70690f08"
+    },
+    {
+      "name": "采集集合+",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+      "ext": "0",
+      "key": "采集集合__958a9bc9"
+    },
+    {
+      "name": "老张影视",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/zh/2242.php",
+      "key": "老张影视_664fe93a"
+    },
+    {
       "name": "Emby丨JS",
       "type": 3,
       "api": "https://17264.kstore.space/Emby.js",
       "searchable": 1,
       "filterable": 0,
       "key": "Emby丨JS_80bf5fe7"
+    },
+    {
+      "name": "采集┃聚合",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
+      "searchable": 1,
+      "key": "采集_聚合_0f2da0b4"
     },
     {
       "name": "简易 | 免扫",
@@ -2735,13 +2797,13 @@
   ],
   "_pack": {
     "kind": "local-pool",
-    "siteCount": 320,
+    "siteCount": 330,
     "probe": {
       "probed": 1176,
-      "passed": 152,
-      "alive": 152,
+      "passed": 162,
+      "alive": 162,
       "jarOnly": 168,
-      "dropped": 433,
+      "dropped": 423,
       "report": "report/vod-probe-public.json"
     },
     "note": "csp_ 站未做可播探测（CI 无 jar 支撑），只靠 scan-vod 的 jar md5/可达性把关"
