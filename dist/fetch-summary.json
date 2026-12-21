@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:02:05.138Z",
+  "generatedAt": "2026-12-21T02:24:51.725Z",
   "upstreams": [
     {
       "name": "vbskycn",
@@ -7,9 +7,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-      "channels": 333,
+      "channels": 329,
       "groups": 10,
-      "urls": 332,
+      "urls": 328,
       "error": null,
       "attempts": [
         {
@@ -54,16 +54,16 @@
     }
   ],
   "merged": {
-    "channels": 888,
-    "urls": 1618,
+    "channels": 885,
+    "urls": 1612,
     "groupCount": 65,
     "groupDistribution": {
       "央视频道": 32,
       "卫视频道": 37,
       "电影频道": 82,
       "数字频道": 2,
-      "儿童频道": 9,
-      "地方频道": 178,
+      "儿童频道": 8,
+      "地方频道": 176,
       "纪录频道": 19,
       "解说频道": 2,
       "音乐频道": 4,
