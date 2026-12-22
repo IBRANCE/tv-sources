@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-21T02:33:14+00:00",
+  "generatedAt": "2026-12-22T04:07:41+00:00",
   "upstreams": [
     {
       "name": "vbskycn",
-      "parsed": 329,
-      "probed": 329,
-      "alive": 304,
-      "aliveRate": 0.924,
+      "parsed": 318,
+      "probed": 318,
+      "alive": 294,
+      "aliveRate": 0.925,
       "byGroup": {
         "央视": {
-          "probed": 15,
-          "alive": 13
+          "probed": 13,
+          "alive": 12
         },
         "卫视": {
-          "probed": 21,
-          "alive": 20
+          "probed": 20,
+          "alive": 19
         },
         "地方": {
-          "probed": 180,
-          "alive": 158
+          "probed": 172,
+          "alive": 150
         },
         "电影": {
-          "probed": 66,
-          "alive": 66
+          "probed": 65,
+          "alive": 65
         },
         "纪录": {
           "probed": 19,
@@ -33,8 +33,8 @@
           "alive": 17
         },
         "儿童": {
-          "probed": 7,
-          "alive": 7
+          "probed": 8,
+          "alive": 8
         },
         "解说": {
           "probed": 2,
@@ -50,12 +50,12 @@
       "name": "Guovin",
       "parsed": 775,
       "probed": 775,
-      "alive": 345,
-      "aliveRate": 0.445,
+      "alive": 344,
+      "aliveRate": 0.444,
       "byGroup": {
         "央视": {
           "probed": 146,
-          "alive": 85
+          "alive": 84
         },
         "卫视": {
           "probed": 148,
@@ -103,16 +103,16 @@
       "name": "iptv-org",
       "parsed": 238,
       "probed": 238,
-      "alive": 90,
-      "aliveRate": 0.378,
+      "alive": 88,
+      "aliveRate": 0.37,
       "byGroup": {
         "央视": {
           "probed": 38,
-          "alive": 30
+          "alive": 29
         },
         "港澳台": {
           "probed": 8,
-          "alive": 1
+          "alive": 2
         },
         "地方": {
           "probed": 58,
@@ -124,15 +124,15 @@
         },
         "新闻": {
           "probed": 24,
-          "alive": 7
+          "alive": 6
         },
         "未分组": {
           "probed": 19,
-          "alive": 3
+          "alive": 4
         },
         "宗教": {
           "probed": 11,
-          "alive": 8
+          "alive": 7
         },
         "文化": {
           "probed": 9,
@@ -140,7 +140,7 @@
         },
         "电影": {
           "probed": 8,
-          "alive": 1
+          "alive": 0
         },
         "综艺": {
           "probed": 7,
@@ -191,26 +191,6 @@
   ],
   "channels": [
     {
-      "name": "CCTV5",
-      "upstream": "vbskycn",
-      "group": "央视",
-      "host": "gmxw.7766.org",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
-      "bitrate": null
-    },
-    {
-      "name": "CCTV8",
-      "upstream": "vbskycn",
-      "group": "央视",
-      "host": "gmxw.7766.org",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
-      "bitrate": null
-    },
-    {
       "name": "CCTV13",
       "upstream": "vbskycn",
       "group": "央视",
@@ -225,9 +205,9 @@
       "upstream": "vbskycn",
       "group": "央视",
       "host": "gmxw.7766.org",
-      "alive": true,
-      "resolution": "1920x1080",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -264,11 +244,11 @@
       "name": "CGTN",
       "upstream": "vbskycn",
       "group": "央视",
-      "host": "0472.org",
+      "host": "english-livetx.cgtn.com",
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 1000000
+      "bitrate": null
     },
     {
       "name": "CGTN法语",
@@ -361,16 +341,6 @@
       "bitrate": null
     },
     {
-      "name": "甘肃卫视",
-      "upstream": "vbskycn",
-      "group": "卫视",
-      "host": "218.13.170.98",
-      "alive": true,
-      "resolution": "1920x1080",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
       "name": "广东卫视",
       "upstream": "vbskycn",
       "group": "卫视",
@@ -396,7 +366,7 @@
       "group": "卫视",
       "host": "hlsal-ldvt.qing.mgtv.com",
       "alive": true,
-      "resolution": "3840x2160",
+      "resolution": "1920x1080",
       "codec": "hevc",
       "bitrate": null
     },
@@ -464,11 +434,11 @@
       "name": "西藏卫视",
       "upstream": "vbskycn",
       "group": "卫视",
-      "host": "112.27.5.218",
+      "host": "live.264788.xyz",
       "alive": true,
-      "resolution": "720x576",
-      "codec": "mpeg2video",
-      "bitrate": null
+      "resolution": "1920x1080",
+      "codec": "h264",
+      "bitrate": 8324009
     },
     {
       "name": "新疆卫视",
@@ -514,11 +484,11 @@
       "name": "内蒙古卫视",
       "upstream": "vbskycn",
       "group": "卫视",
-      "host": "play1-qk.nmtv.cn",
+      "host": "live.264788.xyz",
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": null
+      "bitrate": 8324009
     },
     {
       "name": "人间卫视",
@@ -586,7 +556,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "852x480",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -641,16 +611,6 @@
       "bitrate": 8192000
     },
     {
-      "name": "哈尔滨影视",
-      "upstream": "vbskycn",
-      "group": "电影",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
       "name": "大唐双龙传",
       "upstream": "vbskycn",
       "group": "电影",
@@ -668,7 +628,7 @@
       "alive": true,
       "resolution": "1920x960",
       "codec": "h264",
-      "bitrate": 1415168
+      "bitrate": 1137664
     },
     {
       "name": "天龙八部",
@@ -746,7 +706,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": 1462272
     },
@@ -756,7 +716,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -796,9 +756,9 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": null
+      "bitrate": 85
     },
     {
       "name": "李连杰电影",
@@ -806,7 +766,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "624x352",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -816,7 +776,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1920x1072",
       "codec": "h264",
       "bitrate": 8192000
     },
@@ -826,9 +786,9 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x800",
       "codec": "h264",
-      "bitrate": 1358848
+      "bitrate": 2944000
     },
     {
       "name": "楚汉骄雄",
@@ -838,7 +798,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 3341312
+      "bitrate": 3799040
     },
     {
       "name": "武侠电影",
@@ -896,9 +856,9 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x816",
       "codec": "h264",
-      "bitrate": 2165760
+      "bitrate": 1925120
     },
     {
       "name": "玄幻电影",
@@ -906,7 +866,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x688",
+      "resolution": "852x480",
       "codec": "h264",
       "bitrate": 1423360
     },
@@ -916,7 +876,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x800",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -926,7 +886,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 1423360
     },
@@ -956,7 +916,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "852x480",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -996,7 +956,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1280x544",
       "codec": "h264",
       "bitrate": null
     },
@@ -1008,7 +968,7 @@
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 1331200
+      "bitrate": 1433600
     },
     {
       "name": "电影战争片",
@@ -1028,7 +988,7 @@
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 1858560
+      "bitrate": 1690624
     },
     {
       "name": "电影梁家辉",
@@ -1036,7 +996,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1280x694",
       "codec": "h264",
       "bitrate": 1329152
     },
@@ -1078,7 +1038,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 2709504
+      "bitrate": 2678784
     },
     {
       "name": "电影贺岁",
@@ -1086,7 +1046,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1136x610",
+      "resolution": "1024x576",
       "codec": "h264",
       "bitrate": 2336768
     },
@@ -1096,9 +1056,9 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1024x576",
+      "resolution": "1024x544",
       "codec": "h264",
-      "bitrate": 911360
+      "bitrate": 1393664
     },
     {
       "name": "神雕侠侣",
@@ -1116,9 +1076,9 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x806",
+      "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 1475584
+      "bitrate": 2992128
     },
     {
       "name": "西游记2",
@@ -1146,7 +1106,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1920x904",
       "codec": "h264",
       "bitrate": null
     },
@@ -1166,7 +1126,7 @@
       "group": "电影",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "1920x1022",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -1266,7 +1226,7 @@
       "group": "儿童",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "960x720",
+      "resolution": "1024x768",
       "codec": "h264",
       "bitrate": null
     },
@@ -1279,6 +1239,16 @@
       "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 548864
+    },
+    {
+      "name": "海绵宝宝",
+      "upstream": "vbskycn",
+      "group": "儿童",
+      "host": "live.metshop.top",
+      "alive": true,
+      "resolution": "896x688",
+      "codec": "h264",
+      "bitrate": 1372431
     },
     {
       "name": "灌篮高手",
@@ -1296,7 +1266,7 @@
       "group": "儿童",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "640x464",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -1318,7 +1288,7 @@
       "alive": true,
       "resolution": "640x360",
       "codec": "h264",
-      "bitrate": 634204
+      "bitrate": 629997
     },
     {
       "name": "七台河新闻综合",
@@ -1478,7 +1448,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 2356000
+      "bitrate": 2545000
     },
     {
       "name": "任丘综合",
@@ -1621,16 +1591,6 @@
       "bitrate": null
     },
     {
-      "name": "古县综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "l2fpdktp.live.sxmty.com",
-      "alive": true,
-      "resolution": "720x576",
-      "codec": "h264",
-      "bitrate": 139529
-    },
-    {
       "name": "句容党建",
       "upstream": "vbskycn",
       "group": "地方",
@@ -1658,7 +1618,7 @@
       "alive": true,
       "resolution": "720x576",
       "codec": "h264",
-      "bitrate": 831934
+      "bitrate": 830333
     },
     {
       "name": "名山综合",
@@ -1667,56 +1627,6 @@
       "host": "m3u8channel-bx.yunxya.com",
       "alive": true,
       "resolution": "1920x1080",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "哈尔滨娱乐",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "哈尔滨新闻综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "哈尔滨生活",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "哈尔滨资讯",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "哈尔滨都市咨询",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
       "codec": "h264",
       "bitrate": null
     },
@@ -1781,10 +1691,10 @@
       "bitrate": null
     },
     {
-      "name": "定襄综合",
+      "name": "安徽导视",
       "upstream": "vbskycn",
       "group": "地方",
-      "host": "lbyzztfe.live.sxmty.com",
+      "host": "dspdhls.appcoo.com",
       "alive": false,
       "resolution": null,
       "codec": null,
@@ -1847,16 +1757,6 @@
       "host": "l.cztvcloud.com",
       "alive": true,
       "resolution": "1280x720",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "平遥新闻综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "tntgjhjb.live.sxmty.com",
-      "alive": true,
-      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -1985,10 +1885,10 @@
       "upstream": "vbskycn",
       "group": "地方",
       "host": "play.kankanlive.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
-      "bitrate": null
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
+      "bitrate": 2560000
     },
     {
       "name": "德惠综合",
@@ -1997,16 +1897,6 @@
       "host": "stream11.jlntv.cn",
       "alive": true,
       "resolution": "720x576",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "怀仁综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "1yp7hc5p.live.sxmty.com",
-      "alive": true,
-      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -2148,7 +2038,17 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 3248489
+      "bitrate": 3257664
+    },
+    {
+      "name": "松潘新闻综合",
+      "upstream": "vbskycn",
+      "group": "地方",
+      "host": "live.spccmc.com",
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
+      "bitrate": null
     },
     {
       "name": "松阳综合",
@@ -2231,16 +2131,6 @@
       "bitrate": null
     },
     {
-      "name": "汾西综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "qmmqvzoz.live.sxmty.com",
-      "alive": true,
-      "resolution": "1920x1080",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
       "name": "沐川综合",
       "upstream": "vbskycn",
       "group": "地方",
@@ -2264,10 +2154,10 @@
       "name": "泸县新闻综合",
       "upstream": "vbskycn",
       "group": "地方",
-      "host": "m3u8channel.ganzitv.com",
-      "alive": true,
-      "resolution": "1280x720",
-      "codec": "h264",
+      "host": "lxfile.lxxcb.cn",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -2288,7 +2178,7 @@
       "alive": true,
       "resolution": "720x576",
       "codec": "h264",
-      "bitrate": 598000
+      "bitrate": 586000
     },
     {
       "name": "浙江休闲台",
@@ -2495,9 +2385,9 @@
       "upstream": "vbskycn",
       "group": "地方",
       "host": "hzcm-live.media.hugd.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1280x720",
+      "codec": "h264",
       "bitrate": null
     },
     {
@@ -2528,7 +2418,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 1315548
+      "bitrate": 1299004
     },
     {
       "name": "玛纳斯综合",
@@ -2547,16 +2437,6 @@
       "host": "222.179.42.129",
       "alive": true,
       "resolution": "1920x1080",
-      "codec": "h264",
-      "bitrate": null
-    },
-    {
-      "name": "甘南县综合",
-      "upstream": "vbskycn",
-      "group": "地方",
-      "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
       "codec": "h264",
       "bitrate": null
     },
@@ -2598,7 +2478,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 1877000
+      "bitrate": 2287000
     },
     {
       "name": "福州生活",
@@ -2978,6 +2858,16 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
+      "bitrate": null
+    },
+    {
+      "name": "长影频道",
+      "upstream": "vbskycn",
+      "group": "地方",
+      "host": "tpc.x3322.net",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -3486,7 +3376,7 @@
       "group": "其他",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3566,7 +3456,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3576,7 +3466,7 @@
       "group": "央视",
       "host": "192.151.150.154",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3586,7 +3476,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3636,7 +3526,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3646,7 +3536,7 @@
       "group": "央视",
       "host": "107.150.60.122",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -3686,7 +3576,7 @@
       "group": "央视",
       "host": "107.150.60.122",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -3786,7 +3676,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3896,7 +3786,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -3946,7 +3836,7 @@
       "group": "央视",
       "host": "107.150.60.122",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -4136,7 +4026,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -4176,7 +4066,7 @@
       "group": "央视",
       "host": "63.141.230.178",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -4465,9 +4355,9 @@
       "upstream": "Guovin",
       "group": "央视",
       "host": "107.150.60.122",
-      "alive": true,
-      "resolution": "1280x720",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -4646,7 +4536,7 @@
       "group": "央视",
       "host": "38.75.136.137",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -4706,7 +4596,7 @@
       "group": "央视",
       "host": "38.75.136.137",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -5016,7 +4906,7 @@
       "group": "卫视",
       "host": "hlsal-ldvt.qing.mgtv.com",
       "alive": true,
-      "resolution": "3840x2160",
+      "resolution": "1920x1080",
       "codec": "hevc",
       "bitrate": null
     },
@@ -5026,7 +4916,7 @@
       "group": "卫视",
       "host": "hlsal-ldvt.qing.mgtv.com",
       "alive": true,
-      "resolution": "3840x2160",
+      "resolution": "1920x1080",
       "codec": "hevc",
       "bitrate": null
     },
@@ -5646,7 +5536,7 @@
       "group": "卫视",
       "host": "63.141.230.178",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -6436,7 +6326,7 @@
       "group": "地方",
       "host": "38.75.136.137",
       "alive": true,
-      "resolution": "900x720",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -6446,7 +6336,7 @@
       "group": "地方",
       "host": "173.208.234.146",
       "alive": true,
-      "resolution": "900x720",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -6476,7 +6366,7 @@
       "group": "地方",
       "host": "epg.pw",
       "alive": true,
-      "resolution": "900x720",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4000000
     },
@@ -6735,9 +6625,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "hzcm-live.media.hugd.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1280x720",
+      "codec": "h264",
       "bitrate": null
     },
     {
@@ -6795,9 +6685,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "l.cztvcloud.com",
-      "alive": true,
-      "resolution": "1280x720",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -6815,9 +6705,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "l.cztvcloud.com",
-      "alive": true,
-      "resolution": "1280x720",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -6828,7 +6718,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 224000
+      "bitrate": 226000
     },
     {
       "name": "北京新闻",
@@ -6858,7 +6748,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 227000
+      "bitrate": 229000
     },
     {
       "name": "上海纪实",
@@ -7108,7 +6998,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 227000
+      "bitrate": 229000
     },
     {
       "name": "第一财经",
@@ -7156,7 +7046,7 @@
       "group": "地方",
       "host": "63.141.230.178",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -7195,9 +7085,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "38.75.136.137",
-      "alive": true,
-      "resolution": "1920x1080",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -7205,9 +7095,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "63.141.230.178",
-      "alive": true,
-      "resolution": "1920x1080",
-      "codec": "h264",
+      "alive": false,
+      "resolution": null,
+      "codec": null,
       "bitrate": null
     },
     {
@@ -8045,9 +7935,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "live.spccmc.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
       "bitrate": null
     },
     {
@@ -8055,9 +7945,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "live.spccmc.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
       "bitrate": null
     },
     {
@@ -8065,9 +7955,9 @@
       "upstream": "Guovin",
       "group": "地方",
       "host": "live.spccmc.com",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
       "bitrate": null
     },
     {
@@ -8328,7 +8218,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 225000
+      "bitrate": 230000
     },
     {
       "name": "福建电视剧",
@@ -8358,7 +8248,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 232000
+      "bitrate": 222000
     },
     {
       "name": "福建公共",
@@ -8958,7 +8848,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 213000
+      "bitrate": 214000
     },
     {
       "name": "甘肃经济",
@@ -8988,7 +8878,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 213000
+      "bitrate": 214000
     },
     {
       "name": "甘肃都市",
@@ -9218,7 +9108,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 2545000
+      "bitrate": 2270000
     },
     {
       "name": "滁州科教",
@@ -9348,7 +9238,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 2317000
+      "bitrate": 2393000
     },
     {
       "name": "亳州农村",
@@ -9358,7 +9248,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 2018000
+      "bitrate": 2393000
     },
     {
       "name": "延边卫视",
@@ -9388,7 +9278,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 231000
+      "bitrate": 227000
     },
     {
       "name": "长白朝语",
@@ -10936,7 +10826,7 @@
       "group": "动画",
       "host": "live.ottiptv.cc",
       "alive": true,
-      "resolution": "640x464",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -10946,7 +10836,7 @@
       "group": "动画",
       "host": "live.metshop.top",
       "alive": true,
-      "resolution": "640x464",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": 4096000
     },
@@ -11048,7 +10938,7 @@
       "alive": true,
       "resolution": null,
       "codec": "aac",
-      "bitrate": 226000
+      "bitrate": 232000
     },
     {
       "name": "笑傲江湖",
@@ -11136,7 +11026,7 @@
       "group": "经典",
       "host": "live.ottiptv.cc",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1898x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -11255,10 +11145,10 @@
       "upstream": "iptv-org",
       "group": "宗教",
       "host": "janya-digimix.akamaized.net",
-      "alive": true,
-      "resolution": "1280x720",
-      "codec": "h264",
-      "bitrate": 2187200
+      "alive": false,
+      "resolution": null,
+      "codec": null,
+      "bitrate": null
     },
     {
       "name": "Anhui TV (1080p)",
@@ -11266,9 +11156,9 @@
       "group": "地方",
       "host": "restream.pdtvhd.com",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 3543183
+      "bitrate": 719823
     },
     {
       "name": "Anshun Comprehensive News Channel",
@@ -11288,7 +11178,7 @@
       "alive": true,
       "resolution": "640x360",
       "codec": "h264",
-      "bitrate": 4580000
+      "bitrate": 3560000
     },
     {
       "name": "Baicheng TV [Geo-blocked]",
@@ -11308,7 +11198,7 @@
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 2608711
+      "bitrate": 2598569
     },
     {
       "name": "Beijing Satellite TV [Not 24/7]",
@@ -11376,7 +11266,7 @@
       "group": "央视",
       "host": "cd-live-stream.news.cctvplus.com",
       "alive": true,
-      "resolution": null,
+      "resolution": "426x240",
       "codec": "h264",
       "bitrate": 1000000
     },
@@ -11396,7 +11286,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -11426,7 +11316,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -11435,10 +11325,10 @@
       "upstream": "iptv-org",
       "group": "央视",
       "host": "cdnbarinas.tvzamora.com",
-      "alive": true,
-      "resolution": "544x480",
-      "codec": "h264",
-      "bitrate": 4190000
+      "alive": false,
+      "resolution": null,
+      "codec": null,
+      "bitrate": null
     },
     {
       "name": "CCTV-4 Asia (720p)",
@@ -11526,7 +11416,7 @@
       "group": "央视",
       "host": "192.151.150.154",
       "alive": true,
-      "resolution": "1280x720",
+      "resolution": "1920x1080",
       "codec": "h264",
       "bitrate": null
     },
@@ -11576,7 +11466,7 @@
       "group": "央视",
       "host": "74.91.26.218",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -11696,7 +11586,7 @@
       "group": "央视",
       "host": "38.75.136.137",
       "alive": true,
-      "resolution": "1920x1080",
+      "resolution": "1280x720",
       "codec": "h264",
       "bitrate": null
     },
@@ -12058,7 +11948,7 @@
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 1601850
+      "bitrate": null
     },
     {
       "name": "Discovering China (1080p)",
@@ -12265,10 +12155,10 @@
       "upstream": "iptv-org",
       "group": "港澳台",
       "host": "live.streamingfast.net",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
-      "bitrate": null
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
+      "bitrate": 4000000
     },
     {
       "name": "Guangdong Satellite TV",
@@ -12335,20 +12225,20 @@
       "upstream": "iptv-org",
       "group": "新闻",
       "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": 600000
+      "alive": false,
+      "resolution": null,
+      "codec": null,
+      "bitrate": null
     },
     {
       "name": "Harbin Movie Channel",
       "upstream": "iptv-org",
       "group": "电影",
       "host": "stream.hrbtv.net",
-      "alive": true,
-      "resolution": "640x480",
-      "codec": "h264",
-      "bitrate": 700000
+      "alive": false,
+      "resolution": null,
+      "codec": null,
+      "bitrate": null
     },
     {
       "name": "Hebei TV (540p)",
@@ -12358,7 +12248,7 @@
       "alive": true,
       "resolution": "960x540",
       "codec": "h264",
-      "bitrate": 2405684
+      "bitrate": 2422351
     },
     {
       "name": "Hebi News Channel (480p) [Not 24/7]",
@@ -12456,7 +12346,7 @@
       "group": "地方",
       "host": "hlsal-ldvt.qing.mgtv.com",
       "alive": true,
-      "resolution": "3840x2160",
+      "resolution": "1920x1080",
       "codec": "hevc",
       "bitrate": null
     },
@@ -12778,7 +12668,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 5220000
+      "bitrate": 5310000
     },
     {
       "name": "Luxe TV (1080p)",
@@ -12858,7 +12748,7 @@
       "alive": true,
       "resolution": "640x360",
       "codec": "h264",
-      "bitrate": 5410000
+      "bitrate": 4490000
     },
     {
       "name": "NTD TV West (720p)",
@@ -12868,7 +12758,7 @@
       "alive": true,
       "resolution": "640x360",
       "codec": "h264",
-      "bitrate": 3460000
+      "bitrate": 3390000
     },
     {
       "name": "NTD TV Asia-Pacific",
@@ -13238,7 +13128,7 @@
       "alive": true,
       "resolution": "1280x720",
       "codec": "h264",
-      "bitrate": 2755860
+      "bitrate": 2779755
     },
     {
       "name": "TDM Entertainment (720p)",
@@ -13368,7 +13258,7 @@
       "alive": true,
       "resolution": "1920x1080",
       "codec": "h264",
-      "bitrate": 6290000
+      "bitrate": 8110000
     },
     {
       "name": "TVBS News [Geo-blocked]",
@@ -13475,9 +13365,9 @@
       "upstream": "iptv-org",
       "group": "未分组",
       "host": "pili-live-hls-zdzz-tv.zzxwcm.cn",
-      "alive": false,
-      "resolution": null,
-      "codec": null,
+      "alive": true,
+      "resolution": "1920x1080",
+      "codec": "h264",
       "bitrate": null
     },
     {

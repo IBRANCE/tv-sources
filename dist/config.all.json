@@ -203,13 +203,6 @@
       "key": "网盘_库库光影_js__eebf4976"
     },
     {
-      "name": "网盘 | GG盘[js]",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/js/ggpan.js",
-      "ext": "{\"playArgOrder\":\"vbox\"}",
-      "key": "网盘_GG盘_js__ecdeb74d"
-    },
-    {
       "name": "网盘 | 盘搜[js]",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/js/pansou_top.js",
@@ -247,6 +240,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hsck.py",
       "key": "黄色仓库_cf9a85b4"
+    },
+    {
+      "name": "海角社区",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
+      "key": "海角社区_69a3b18c"
     },
     {
       "name": "看片视频",
@@ -327,22 +326,10 @@
       "key": "熊猫福利_c1209b01"
     },
     {
-      "name": "悦色TV",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yuesetv.py",
-      "key": "悦色TV_2208a7c7"
-    },
-    {
       "name": "四色",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/sise.py",
       "key": "四色_aee8b139"
-    },
-    {
-      "name": "HuoPorn",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/huoporn.py",
-      "key": "HuoPorn_620b1429"
     },
     {
       "name": "五月星空",
@@ -435,16 +422,16 @@
       "key": "疯AV_6935d39d"
     },
     {
+      "name": "秀秀",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiuxiu.py",
+      "key": "秀秀_c9a44d05"
+    },
+    {
       "name": "亚色影库",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yaseyingku.py",
       "key": "亚色影库_a9c5bfcd"
-    },
-    {
-      "name": "夜社",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yeshe.py",
-      "key": "夜社_4de379d6"
     },
     {
       "name": "小学妹",
@@ -519,6 +506,12 @@
       "key": "精仙阁_4a5980a6"
     },
     {
+      "name": "GetAV",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/getav.py",
+      "key": "GetAV_23c5c69e"
+    },
+    {
       "name": "影视 | 天涯",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
@@ -591,13 +584,6 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn/",
       "searchable": 1,
       "key": "茅台资源_刺桐_4bc4fec4"
-    },
-    {
-      "name": "OK资源┃刺桐",
-      "type": 1,
-      "api": "https://api.okzyw.net/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "key": "OK资源_刺桐_d38d5b1c"
     },
     {
       "name": "非凡资源┃刺桐",
@@ -714,6 +700,14 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
       "key": "IK_43736c52"
+    },
+    {
+      "name": "DD┃资源",
+      "type": 1,
+      "api": "https://dd.jzcbed.xyz/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "key": "DD_资源_3d2eacf2"
     },
     {
       "name": "魔都资源",
@@ -1040,12 +1034,38 @@
       "key": "路漫漫_70690f08"
     },
     {
+      "name": "采集集合+",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+      "ext": "0",
+      "key": "采集集合__958a9bc9"
+    },
+    {
+      "name": "老张影视",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/zh/2242.php",
+      "key": "老张影视_664fe93a"
+    },
+    {
+      "name": "影视播放",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
+      "key": "影视播放_af142d6c"
+    },
+    {
       "name": "Emby丨JS",
       "type": 3,
       "api": "https://17264.kstore.space/Emby.js",
       "searchable": 1,
       "filterable": 0,
       "key": "Emby丨JS_80bf5fe7"
+    },
+    {
+      "name": "采集┃聚合",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
+      "searchable": 1,
+      "key": "采集_聚合_0f2da0b4"
     },
     {
       "name": "简易 | 免扫",
@@ -1056,20 +1076,10 @@
       "key": "简易_免扫_a06c0648"
     },
     {
-      "name": "茶杯狐 • cupfox.in",
+      "name": "闪雷 • MP4",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
-      "searchable": 1,
-      "filterable": 0,
-      "key": "茶杯狐_cupfox_in_5521321f"
-    },
-    {
-      "name": "ITalkBB • 外",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/ITalkBBTV.py",
-      "searchable": 1,
-      "filterable": 0,
-      "key": "ITalkBB_外_3356d8cf"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js",
+      "key": "闪雷_MP4_bf1ff97d"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1080,10 +1090,24 @@
       "key": "欧乐影院_外_a012eec3"
     },
     {
+      "name": "金陵 • 影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/jsdb.py",
+      "searchable": 1,
+      "filterable": 1,
+      "key": "金陵_影视_2c97d3d8"
+    },
+    {
       "name": "官源 • 360",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
       "key": "官源_360_1055bfd5"
+    },
+    {
+      "name": "官源 • 优酷",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E4%BC%98%E9%85%B7.js",
+      "key": "官源_优酷_8aa6f164"
     },
     {
       "name": "聚合 • 网易公版",
@@ -1162,20 +1186,20 @@
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-21T02:25:01+0000",
-    "siteCount": 164,
+    "generatedAt": "2026-12-22T04:00:12+0000",
+    "siteCount": 168,
     "scan": {
       "total": 1334,
-      "pass": 1325,
+      "pass": 1324,
       "suspect": 2,
-      "blocked": 7
+      "blocked": 8
     },
     "probe": {
-      "probed": 1184,
-      "unpoppable": 715,
-      "passed": 164,
-      "dropped": 1163,
-      "passRate": 0.35,
+      "probed": 1182,
+      "unpoppable": 713,
+      "passed": 168,
+      "dropped": 1158,
+      "passRate": 0.358,
       "report": "report/vod-probe-public.json"
     }
   }
