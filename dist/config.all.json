@@ -249,12 +249,6 @@
       "key": "黄色仓库_cf9a85b4"
     },
     {
-      "name": "海角社区",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
-      "key": "海角社区_69a3b18c"
-    },
-    {
       "name": "看片视频",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kpsp.py",
@@ -295,6 +289,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yidouge.py",
       "key": "一抖阁_bdc92976"
+    },
+    {
+      "name": "熊猫直播",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/pandalive.py",
+      "key": "熊猫直播_758c638a"
     },
     {
       "name": "PandaLive专业版",
@@ -477,6 +477,12 @@
       "key": "茄子精品_afbe091e"
     },
     {
+      "name": "57短剧(Python)",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/57duanju.py",
+      "key": "57短剧_Python__43badc21"
+    },
+    {
       "name": "阅妹阁聚合",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yumeige_agg.py",
@@ -499,12 +505,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/getav.py",
       "key": "GetAV_23c5c69e"
-    },
-    {
-      "name": "X99视频导航",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/x99dh_video.py",
-      "key": "X99视频导航_4979ded0"
     },
     {
       "name": "影视 | 天涯",
@@ -1068,10 +1068,12 @@
       "key": "简易_免扫_a06c0648"
     },
     {
-      "name": "闪雷 • MP4",
+      "name": "茶杯狐 • cupfox.in",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js",
-      "key": "闪雷_MP4_bf1ff97d"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
+      "searchable": 1,
+      "filterable": 0,
+      "key": "茶杯狐_cupfox_in_5521321f"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1090,43 +1092,10 @@
       "key": "金陵_影视_2c97d3d8"
     },
     {
-      "name": "官源 • 爱奇艺",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js",
-      "key": "官源_爱奇艺_9c0c8502"
-    },
-    {
       "name": "聚合 • 网易公版",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
       "key": "聚合_网易公版_6b446859"
-    },
-    {
-      "name": "影视 • 率率[直连]",
-      "type": 1,
-      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "categories": [
-        "国产剧",
-        "韩剧",
-        "日剧",
-        "港剧",
-        "台剧",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "战争片",
-        "恐怖片",
-        "剧情片",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "大陆综艺",
-        "日韩综艺"
-      ],
-      "key": "影视_率率_直连__530094c8"
     },
     {
       "name": "影视 • 量子[直连]",
@@ -1163,6 +1132,33 @@
       "key": "影视_量子_直连__d83e8c58"
     },
     {
+      "name": "影视 • 率率[直连]",
+      "type": 1,
+      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "国产剧",
+        "韩剧",
+        "日剧",
+        "港剧",
+        "台剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "恐怖片",
+        "剧情片",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "大陆综艺",
+        "日韩综艺"
+      ],
+      "key": "影视_率率_直连__530094c8"
+    },
+    {
       "name": "影视 • 暴風[直连]",
       "type": 1,
       "api": "https://apibfzy.com/api.php/provide/vod/",
@@ -1172,20 +1168,20 @@
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-23T03:27:50+0000",
-    "siteCount": 166,
+    "generatedAt": "2026-12-24T03:32:20+0000",
+    "siteCount": 165,
     "scan": {
-      "total": 1343,
-      "pass": 1334,
+      "total": 1342,
+      "pass": 1332,
       "suspect": 2,
-      "blocked": 7
+      "blocked": 8
     },
     "probe": {
-      "probed": 1189,
-      "unpoppable": 719,
-      "passed": 166,
-      "dropped": 1170,
-      "passRate": 0.353,
+      "probed": 1188,
+      "unpoppable": 718,
+      "passed": 165,
+      "dropped": 1169,
+      "passRate": 0.351,
       "report": "report/vod-probe-public.json"
     }
   }

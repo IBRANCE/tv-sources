@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T03:27:50+0000",
+  "generatedAt": "2026-12-24T03:32:20+0000",
   "summary": {
-    "total": 1343,
-    "pass": 1334,
+    "total": 1342,
+    "pass": 1332,
     "suspect": 2,
-    "blocked": 7
+    "blocked": 8
   },
   "sites": [
     {
@@ -6230,6 +6230,14 @@
       "key": "_儿童_启蒙_e7663b8b"
     },
     {
+      "name": "🤡微微┃动漫🤡",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AnimeVivyTVGuard"
+    },
+    {
       "name": "🎃‍小云┃听书🎃",
       "apiHost": "",
       "jarHost": "",
@@ -8912,14 +8920,6 @@
       "key": "csp_Live2Vod"
     },
     {
-      "name": "白嫖",
-      "apiHost": "www.kxgav.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "白嫖_c7c8d8da"
-    },
-    {
       "name": "🔞鲨鱼影视",
       "apiHost": "shayuapi.com",
       "jarHost": "",
@@ -8928,12 +8928,12 @@
       "key": "_鲨鱼影视_e291d383"
     },
     {
-      "name": "🍭非凡┃采集",
-      "apiHost": "cj.ffzyapi.com",
+      "name": "白嫖",
+      "apiHost": "www.kxgav.com",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "_非凡_采集_093a8fb6"
+      "key": "白嫖_c7c8d8da"
     },
     {
       "name": "电影天堂",
@@ -8944,6 +8944,22 @@
       "key": "电影天堂_5def9f53"
     },
     {
+      "name": "影视 • 量子[直连]",
+      "apiHost": "lzzyapi.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "影视_量子_直连__d83e8c58"
+    },
+    {
+      "name": "影视 • 索尼[直连]",
+      "apiHost": "suonizy.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "影视_索尼_直连__996a7c19"
+    },
+    {
       "name": "影视 • 率率[直连]",
       "apiHost": "suonizy.com",
       "jarHost": "",
@@ -8952,159 +8968,15 @@
       "key": "影视_率率_直连__530094c8"
     },
     {
-      "name": "🍎苹果┃不卡",
-      "apiHost": "",
+      "name": "影视 • 暴風[直连]",
+      "apiHost": "apibfzy.com",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "csp_LiteAppleGuard"
+      "key": "影视_暴風_直连__982c8c7b"
     },
     {
-      "name": "🐟白白┃秒播",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_SbaibaiGuard"
-    },
-    {
-      "name": "🐻小熊┃秒播",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppSKGuard"
-    },
-    {
-      "name": "🍊在线┃秒播",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_ZxzjGuard"
-    },
-    {
-      "name": "🍎花卷┃网盘不卡4K",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_HJZhenCai"
-    },
-    {
-      "name": "🧸玩偶┃网盘不卡4K",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Gege"
-    },
-    {
-      "name": "🐡河豚┃漫剧",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_HetunManju"
-    },
-    {
-      "name": "🍒咖啡┃老剧",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_JingCai"
-    },
-    {
-      "name": "🐷猪猪┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppV7"
-    },
-    {
-      "name": "📦师兄┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_DaShiXiong"
-    },
-    {
-      "name": "🌾麦田┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_MaiTian"
-    },
-    {
-      "name": "🍊太奇┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Mtq"
-    },
-    {
-      "name": "🌿木兮┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Symx"
-    },
-    {
-      "name": "🎬猎手┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Mhdy"
-    },
-    {
-      "name": "🍡麻花┃1080P",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Mahua"
-    },
-    {
-      "name": "💠云韵┃1080P",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_YunYun"
-    },
-    {
-      "name": "📼懂片┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_DongPianDi"
-    },
-    {
-      "name": "⚡闪剧┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_ShanJu"
-    },
-    {
-      "name": "🌻瓜子┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_GuaZi"
-    },
-    {
-      "name": "🦢大鹅┃影视",
+      "name": "多多 • APP",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
@@ -9112,55 +8984,15 @@
       "key": "csp_YunDuo"
     },
     {
-      "name": "📺爱追剧┃追剧",
+      "name": "师兄 • APP",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "csp_AiZj"
+      "key": "csp_AppV7"
     },
     {
-      "name": "🐂牛番┃动漫",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_NiuFan"
-    },
-    {
-      "name": "🥣稀饭┃动漫",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_XiFanAcg"
-    },
-    {
-      "name": "🧚次元┃动漫",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Ciyuancheng"
-    },
-    {
-      "name": "📺电视┃直播",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_MiGu"
-    },
-    {
-      "name": "⚽叭叭┃体育",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_KanQiu"
-    },
-    {
-      "name": "🎭剧圈┃影视",
+      "name": "剧圈 • APP",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
@@ -9168,108 +9000,12 @@
       "key": "csp_App99"
     },
     {
-      "name": "🍏苹果┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppDramaV5"
-    },
-    {
-      "name": "🍊橘子┃影视",
+      "name": "天堂 • APP",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
       "key": "csp_AppDrama"
-    },
-    {
-      "name": "🎧听书┃有声",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_TingShiJie"
-    },
-    {
-      "name": "🥤汽水┃音乐",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_QiShui"
-    },
-    {
-      "name": "🎵库库┃音乐",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_KuKuMusic"
-    },
-    {
-      "name": "🎃南瓜┃影视",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Lanlan"
-    },
-    {
-      "name": "🎮游戏┃直播",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_YXZB"
-    },
-    {
-      "name": "💃糖豆┃舞蹈",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppTd"
-    },
-    {
-      "name": "懂片帝 • AI",
-      "apiHost": "raw.githubusercontent.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "懂片帝_AI_344c73e4"
-    },
-    {
-      "name": "厂长 • 影视",
-      "apiHost": "raw.githubusercontent.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "厂长_影视_d4a1fb77"
-    },
-    {
-      "name": "iKanPP • 外",
-      "apiHost": "raw.githubusercontent.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "iKanPP_外_7ca95de1"
-    },
-    {
-      "name": "快映 • APP",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppFox"
-    },
-    {
-      "name": "马猴 • APP",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_App3Q"
     },
     {
       "name": "ACFun • 合集",
@@ -9398,6 +9134,14 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_KanJuAI"
+    },
+    {
+      "name": "懂片 • 影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_DongPian"
     },
     {
       "name": "星辰 • 影视",
@@ -9560,6 +9304,14 @@
       "key": "csp_QuPanSo"
     },
     {
+      "name": "鬼鬼 • 搜索",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_GuiGui"
+    },
+    {
       "name": "88 • 看球",
       "apiHost": "",
       "jarHost": "",
@@ -9574,6 +9326,14 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_SportsFeiqiu"
+    },
+    {
+      "name": "瓜子 • 体育",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_SportsGuazi"
     },
     {
       "name": "咖啡 • 体育",
@@ -9648,12 +9408,244 @@
       "key": "csp_YST"
     },
     {
-      "name": "懂片 • 影视",
+      "name": "懂片帝 • AI",
+      "apiHost": "raw.githubusercontent.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "懂片帝_AI_344c73e4"
+    },
+    {
+      "name": "iKanPP • 外",
+      "apiHost": "raw.githubusercontent.com",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "iKanPP_外_7ca95de1"
+    },
+    {
+      "name": "🐟白白┃秒播",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "csp_DongPian"
+      "key": "csp_SbaibaiGuard"
+    },
+    {
+      "name": "🐻小熊┃秒播",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AppSKGuard"
+    },
+    {
+      "name": "🍎花卷┃网盘不卡4K",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_HJZhenCai"
+    },
+    {
+      "name": "🧸玩偶┃网盘不卡4K",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Gege"
+    },
+    {
+      "name": "🐡河豚┃漫剧",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_HetunManju"
+    },
+    {
+      "name": "📦师兄┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_DaShiXiong"
+    },
+    {
+      "name": "🌾麦田┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_MaiTian"
+    },
+    {
+      "name": "🍊太奇┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Mtq"
+    },
+    {
+      "name": "🌿木兮┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Symx"
+    },
+    {
+      "name": "🎬猎手┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Mhdy"
+    },
+    {
+      "name": "🍡麻花┃1080P",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Mahua"
+    },
+    {
+      "name": "💠云韵┃1080P",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_YunYun"
+    },
+    {
+      "name": "📼懂片┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_DongPianDi"
+    },
+    {
+      "name": "⚡闪剧┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_ShanJu"
+    },
+    {
+      "name": "🌻瓜子┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_GuaZi"
+    },
+    {
+      "name": "📺爱追剧┃追剧",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AiZj"
+    },
+    {
+      "name": "🐂牛番┃动漫",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_NiuFan"
+    },
+    {
+      "name": "🥣稀饭┃动漫",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_XiFanAcg"
+    },
+    {
+      "name": "🧚次元┃动漫",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Ciyuancheng"
+    },
+    {
+      "name": "📺电视┃直播",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_MiGu"
+    },
+    {
+      "name": "⚽叭叭┃体育",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_KanQiu"
+    },
+    {
+      "name": "🍏苹果┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AppDramaV5"
+    },
+    {
+      "name": "🎧听书┃有声",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_TingShiJie"
+    },
+    {
+      "name": "🥤汽水┃音乐",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_QiShui"
+    },
+    {
+      "name": "🎵库库┃音乐",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_KuKuMusic"
+    },
+    {
+      "name": "🎃南瓜┃影视",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Lanlan"
+    },
+    {
+      "name": "🎮游戏┃直播",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_YXZB"
+    },
+    {
+      "name": "💃糖豆┃舞蹈",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AppTd"
     },
     {
       "name": "厂长资源",
@@ -9718,6 +9710,102 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_gy"
+    },
+    {
+      "name": "👀米陌┃多线",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AppNoxGuard"
+    },
+    {
+      "name": "星牙┃短剧",
+      "apiHost": "git.yylx.win",
+      "jarHost": "tv.菜妮丝.top",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：UnicodeEncodeError: 'latin-1' codec can't encode characters in position 3-5: ordinal not in range(256)"
+      ],
+      "key": "星牙_短剧_2e73dfbd"
+    },
+    {
+      "name": "四叶草",
+      "apiHost": "pan.szfx.top",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "四叶草_5b8a0d69"
+    },
+    {
+      "name": "🐷布布",
+      "apiHost": "pan.szfx.top",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "_布布_614903ae"
+    },
+    {
+      "name": "🥣┃稀饭┃影视",
+      "apiHost": "",
+      "jarHost": "wp.kayyw.com",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+      ],
+      "key": "csp_Getapp"
+    },
+    {
+      "name": "🐲漫剧",
+      "apiHost": "",
+      "jarHost": "zl.wpscdn.cn",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_HgggAmns"
+    },
+    {
+      "name": "大鹅┃1080P",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_App3Q"
+    },
+    {
+      "name": "麦田┃1080P",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_AppV6"
+    },
+    {
+      "name": "虎牙┃1080P",
+      "apiHost": "",
+      "jarHost": "raw.githubusercontent.com",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+      ],
+      "key": "csp_Huya"
+    },
+    {
+      "name": "斗鱼┃1080P",
+      "apiHost": "",
+      "jarHost": "raw.githubusercontent.com",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+      ],
+      "key": "csp_Douyu"
+    },
+    {
+      "name": "短剧┃1080P",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_DuanJu"
     },
     {
       "name": "🔥┃豆瓣┃主线：http://嗷呜cc/tv",
@@ -9920,14 +10008,6 @@
       "key": "csp_DMmoduAmns"
     },
     {
-      "name": "📽️┃嗷嗚┃短剧",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_HgggAmns"
-    },
-    {
       "name": "📽️┃欢喜┃短剧",
       "apiHost": "",
       "jarHost": "",
@@ -10128,40 +10208,20 @@
       "key": "csp_PSdjuAmns"
     },
     {
-      "name": "麦田┃1080P",
+      "name": "⚽超全┃看球",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "csp_AppV6"
+      "key": "csp_ZbzGuard"
     },
     {
-      "name": "虎牙┃1080P",
-      "apiHost": "",
-      "jarHost": "raw.githubusercontent.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
-      ],
-      "key": "csp_Huya"
-    },
-    {
-      "name": "斗鱼┃1080P",
-      "apiHost": "",
-      "jarHost": "raw.githubusercontent.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
-      ],
-      "key": "csp_Douyu"
-    },
-    {
-      "name": "短剧┃1080P",
+      "name": "花柳｜APP",
       "apiHost": "",
       "jarHost": "",
       "verdict": "pass",
       "reasons": [],
-      "key": "csp_DuanJu"
+      "key": "csp_AppFox"
     },
     {
       "name": "甜圈｜短剧",
@@ -10218,92 +10278,6 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_Living"
-    },
-    {
-      "name": "🎀️┃星牙┃短剧",
-      "apiHost": "git.yylx.win",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "_星牙_短剧_2e73dfbd"
-    },
-    {
-      "name": "💤南瓜｜APP",
-      "apiHost": "",
-      "jarHost": "raw.githubusercontent.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
-      ],
-      "key": "csp_Nangua"
-    },
-    {
-      "name": "🚢宇航┃影视",
-      "apiHost": "",
-      "jarHost": "raw.githubusercontent.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
-      ],
-      "key": "csp_Yhys"
-    },
-    {
-      "name": "🌈哈哈┃短剧",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_Djtt"
-    },
-    {
-      "name": "🇨🇳央视┃节目",
-      "apiHost": "catbox.n13.club",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "_央视_节目_368cf562"
-    },
-    {
-      "name": "🏧MTV┃大全",
-      "apiHost": "catbox.n13.club",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "_MTV_大全_e90d45ec"
-    },
-    {
-      "name": "🍬糖豆┃广场舞",
-      "apiHost": "catbox.n13.club",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "_糖豆_广场舞_99c20a21"
-    },
-    {
-      "name": "🐝蜻蜓┃广播",
-      "apiHost": "catbox.n13.club",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "_蜻蜓_广播_803fb1a7"
-    },
-    {
-      "name": "👀米陌┃多线",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_AppNoxGuard"
-    },
-    {
-      "name": "🥣┃稀饭┃影视",
-      "apiHost": "",
-      "jarHost": "wp.kayyw.com",
-      "verdict": "blocked",
-      "reasons": [
-        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
-      ],
-      "key": "csp_Getapp"
     },
     {
       "name": "番茄┃零零",
@@ -10408,6 +10382,66 @@
       "verdict": "pass",
       "reasons": [],
       "key": "csp_DyXia"
+    },
+    {
+      "name": "💤南瓜｜APP",
+      "apiHost": "",
+      "jarHost": "raw.githubusercontent.com",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+      ],
+      "key": "csp_Nangua"
+    },
+    {
+      "name": "🚢宇航┃影视",
+      "apiHost": "",
+      "jarHost": "raw.githubusercontent.com",
+      "verdict": "blocked",
+      "reasons": [
+        "jar 下不动：HTTPError: HTTP Error 404: Not Found"
+      ],
+      "key": "csp_Yhys"
+    },
+    {
+      "name": "🌈哈哈┃短剧",
+      "apiHost": "",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "csp_Djtt"
+    },
+    {
+      "name": "🇨🇳央视┃节目",
+      "apiHost": "catbox.n13.club",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "_央视_节目_368cf562"
+    },
+    {
+      "name": "🏧MTV┃大全",
+      "apiHost": "catbox.n13.club",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "_MTV_大全_e90d45ec"
+    },
+    {
+      "name": "🍬糖豆┃广场舞",
+      "apiHost": "catbox.n13.club",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "_糖豆_广场舞_99c20a21"
+    },
+    {
+      "name": "🐝蜻蜓┃广播",
+      "apiHost": "catbox.n13.club",
+      "jarHost": "",
+      "verdict": "pass",
+      "reasons": [],
+      "key": "_蜻蜓_广播_803fb1a7"
     },
     {
       "name": "Cookie设置",
@@ -10690,14 +10724,6 @@
       "key": "csp_XiongdiPan"
     },
     {
-      "name": "鬼鬼｜网盘搜索",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_GuiGui"
-    },
-    {
       "name": "音海丨网盘搜索",
       "apiHost": "",
       "jarHost": "",
@@ -10736,38 +10762,6 @@
       "verdict": "pass",
       "reasons": [],
       "key": "iKanPP_外_56e8cf58"
-    },
-    {
-      "name": "瓜子 • 体育",
-      "apiHost": "",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "csp_SportsGuazi"
-    },
-    {
-      "name": "影视 • 量子[直连]",
-      "apiHost": "lzzyapi.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "影视_量子_直连__d83e8c58"
-    },
-    {
-      "name": "影视 • 索尼[直连]",
-      "apiHost": "suonizy.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "影视_索尼_直连__996a7c19"
-    },
-    {
-      "name": "影视 • 暴風[直连]",
-      "apiHost": "apibfzy.com",
-      "jarHost": "",
-      "verdict": "pass",
-      "reasons": [],
-      "key": "影视_暴風_直连__982c8c7b"
     }
   ],
   "jars": [
@@ -10862,8 +10856,8 @@
     {
       "host": "qist.wyfc.qzz.io",
       "ok": true,
-      "md5": "59126ce800be5972d1d4864b024aaabb",
-      "size": 1414239,
+      "md5": "f78e7f35f6e342f27de9e855799248bd",
+      "size": 1413793,
       "contentType": "text/plain; charset=utf-8",
       "error": null
     },
@@ -10954,6 +10948,14 @@
       "size": 397830,
       "contentType": "application/java-archive",
       "error": null
+    },
+    {
+      "host": "tv.菜妮丝.top",
+      "ok": false,
+      "md5": null,
+      "size": null,
+      "contentType": null,
+      "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 3-5: ordinal not in range(256)"
     },
     {
       "host": "wp.kayyw.com",
