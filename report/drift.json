@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:40:29+00:00",
+  "generatedAt": "2026-12-25T03:23:50+00:00",
   "timeoutSeconds": 15,
   "concurrency": 4,
   "elapsedSeconds": 0.2,
@@ -14,7 +14,7 @@
       "ok": false,
       "status": "broken",
       "httpStatus": 404,
-      "latencyMs": 32.5,
+      "latencyMs": 89.8,
       "method": "HEAD",
       "error": "HTTP 404",
       "changed": false,
@@ -30,7 +30,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 36.4,
+      "latencyMs": 36.0,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -46,7 +46,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 51.9,
+      "latencyMs": 155.8,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -57,7 +57,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 168.0,
+          "latencyMs": 140.9,
           "method": "HEAD",
           "error": null
         }
@@ -72,7 +72,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 95.1,
+      "latencyMs": 167.8,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -88,7 +88,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 69.1,
+      "latencyMs": 136.6,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -99,7 +99,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 130.4,
+          "latencyMs": 72.1,
           "method": "HEAD",
           "error": null
         }
@@ -134,7 +134,7 @@
     "broken": false,
     "md5Mismatch": false,
     "consecutiveBroken": 0,
-    "checkedAt": "2026-12-24T03:40:29+00:00",
+    "checkedAt": "2026-12-25T03:23:50+00:00",
     "note": "config.sites.json 未找到（已试 1 个候选路径）；跳过 jar 漂移检查（本机未装客户端或未导入源包）"
   }
 }

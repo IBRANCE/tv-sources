@@ -211,12 +211,6 @@
       "key": "快车资源_3e09b1ca"
     },
     {
-      "name": "影视工厂",
-      "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "key": "影视工厂_c8af26ef"
-    },
-    {
       "name": "鸭鸭资源",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod/",
@@ -453,6 +447,12 @@
       "key": "黄色仓库_cf9a85b4"
     },
     {
+      "name": "海角社区",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
+      "key": "海角社区_69a3b18c"
+    },
+    {
       "name": "看片视频",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kpsp.py",
@@ -507,6 +507,12 @@
       "key": "PandaLive专业版_ef6e6d23"
     },
     {
+      "name": "迷妹网",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/mimei.py",
+      "key": "迷妹网_44c563d6"
+    },
+    {
       "name": "爆片库",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/baopianku.py",
@@ -517,6 +523,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiongmao.py",
       "key": "熊猫福利_c1209b01"
+    },
+    {
+      "name": "悦色TV",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yuesetv.py",
+      "key": "悦色TV_2208a7c7"
     },
     {
       "name": "四色",
@@ -559,18 +571,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/jinricp.py",
       "key": "JinriCP韩国女团_4aa33a21"
-    },
-    {
-      "name": "咖啡直播",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kafei_zhibo.py",
-      "key": "咖啡直播_13ac6017"
-    },
-    {
-      "name": "91Porn蝌蚪窝",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/91kdw.py",
-      "key": "91Porn蝌蚪窝_fc1728a3"
     },
     {
       "name": "酷狗直播",
@@ -621,6 +621,12 @@
       "key": "疯AV_6935d39d"
     },
     {
+      "name": "秀秀",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiuxiu.py",
+      "key": "秀秀_c9a44d05"
+    },
+    {
       "name": "亚色影库",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yaseyingku.py",
@@ -637,12 +643,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yeyehanmeng.py",
       "key": "夜夜春梦_a4f6d71e"
-    },
-    {
-      "name": "蜜桃源",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/mitaoyuan.py",
-      "key": "蜜桃源_d322794f"
     },
     {
       "name": "日久生情",
@@ -1184,14 +1184,6 @@
       "key": "天堂_弹幕_9c0be8d7"
     },
     {
-      "name": "HG┃资源",
-      "type": 1,
-      "api": "https://hong.hgyx.vip/api.php/provide/vod/",
-      "searchable": 1,
-      "filterable": 1,
-      "key": "HG_资源_fbfa5eed"
-    },
-    {
       "name": "闪电┃二号",
       "type": 1,
       "api": "https://shandianzy.com/api.php/provide/vod/",
@@ -1230,38 +1222,12 @@
       "key": "哔哩_X_67fb7fe1"
     },
     {
-      "name": "采集集合+",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-      "ext": "0",
-      "key": "采集集合__958a9bc9"
-    },
-    {
-      "name": "老张影视",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/zh/2242.php",
-      "key": "老张影视_664fe93a"
-    },
-    {
-      "name": "影视播放",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-      "key": "影视播放_af142d6c"
-    },
-    {
       "name": "Emby丨JS",
       "type": 3,
       "api": "https://17264.kstore.space/Emby.js",
       "searchable": 1,
       "filterable": 0,
       "key": "Emby丨JS_80bf5fe7"
-    },
-    {
-      "name": "采集┃聚合",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-      "searchable": 1,
-      "key": "采集_聚合_0f2da0b4"
     },
     {
       "name": "简易 | 免扫",
@@ -1272,12 +1238,12 @@
       "key": "简易_免扫_a06c0648"
     },
     {
-      "name": "茶杯狐 • cupfox.in",
+      "name": "ITalkBB • 外",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/ITalkBBTV.py",
       "searchable": 1,
       "filterable": 0,
-      "key": "茶杯狐_cupfox_in_5521321f"
+      "key": "ITalkBB_外_3356d8cf"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1294,6 +1260,18 @@
       "searchable": 1,
       "filterable": 1,
       "key": "金陵_影视_2c97d3d8"
+    },
+    {
+      "name": "官源 • 360",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
+      "key": "官源_360_1055bfd5"
+    },
+    {
+      "name": "音频 • DJ音乐",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/DJ%E9%9F%B3%E4%B9%90.js",
+      "key": "音频_DJ音乐_ed583fdf"
     },
     {
       "name": "聚合 • 网易公版",
@@ -2800,13 +2778,13 @@
   ],
   "_pack": {
     "kind": "local-pool",
-    "siteCount": 330,
+    "siteCount": 327,
     "probe": {
-      "probed": 1188,
-      "passed": 165,
-      "alive": 162,
+      "probed": 1171,
+      "passed": 162,
+      "alive": 159,
       "jarOnly": 168,
-      "dropped": 423,
+      "dropped": 426,
       "report": "report/vod-probe-public.json"
     },
     "note": "csp_ 站未做可播探测（CI 无 jar 支撑），只靠 scan-vod 的 jar md5/可达性把关"

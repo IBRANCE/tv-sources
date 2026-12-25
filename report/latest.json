@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-24T03:40:29.573Z",
-  "generatedAtLocal": "2026/12/24 11:40:29",
+  "generatedAt": "2026-12-25T03:23:50.628Z",
+  "generatedAtLocal": "2026/12/25 11:23:50",
   "timezone": "Asia/Shanghai",
   "missing": [],
   "inputs": {
     "fetch": {
       "path": "dist/fetch-summary.json",
       "present": true,
-      "mtime": "2026-12-24T03:32:08.317Z"
+      "mtime": "2026-12-25T03:15:44.590Z"
     },
     "liveProbe": {
       "path": "report/live-probe.json",
       "present": true,
-      "mtime": "2026-12-24T03:40:29.160Z"
+      "mtime": "2026-12-25T03:23:50.264Z"
     },
     "vodProbe": {
       "path": "report/vod-probe.json",
       "present": true,
-      "mtime": "2026-12-24T03:31:43.066Z"
+      "mtime": "2026-12-25T03:14:56.192Z"
     },
     "vodSecurity": {
       "path": "report/vod-security.json",
@@ -31,14 +31,14 @@
   "live": {
     "fetch": {
       "available": true,
-      "generatedAt": "2026-12-24T03:32:08.317Z",
+      "generatedAt": "2026-12-25T03:15:44.590Z",
       "upstreams": [
         {
           "name": "vbskycn",
           "enabled": true,
           "ok": true,
-          "channels": 300,
-          "urls": 299,
+          "channels": 316,
+          "urls": 316,
           "groups": 10,
           "latencyMs": null,
           "via": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
@@ -59,9 +59,9 @@
           "name": "iptv-org",
           "enabled": true,
           "ok": true,
-          "channels": 233,
-          "urls": 238,
-          "groups": 31,
+          "channels": 244,
+          "urls": 249,
+          "groups": 33,
           "latencyMs": null,
           "via": "https://iptv-org.github.io/iptv/languages/zho.m3u",
           "note": null
@@ -69,53 +69,53 @@
       ],
       "totals": {
         "upstreams": 3,
-        "channels": 879,
-        "mergedChannels": 862,
-        "mergedUrls": 1578,
-        "groups": 65
+        "channels": 906,
+        "mergedChannels": 886,
+        "mergedUrls": 1612,
+        "groups": 66
       }
     },
     "probe": {
       "available": true,
-      "generatedAt": "2026-12-24T03:40:29+00:00",
+      "generatedAt": "2026-12-25T03:23:50+00:00",
       "mode": "sample",
       "upstreams": [
         {
           "name": "vbskycn",
-          "probed": 300,
-          "alive": 245,
-          "aliveRate": 0.817,
+          "probed": 316,
+          "alive": 258,
+          "aliveRate": 0.816,
           "dead": null,
           "note": null
         },
         {
           "name": "Guovin",
           "probed": 775,
-          "alive": 338,
-          "aliveRate": 0.436,
+          "alive": 323,
+          "aliveRate": 0.417,
           "dead": null,
           "note": null
         },
         {
           "name": "iptv-org",
-          "probed": 238,
-          "alive": 90,
-          "aliveRate": 0.378,
+          "probed": 249,
+          "alive": 96,
+          "aliveRate": 0.386,
           "dead": null,
           "note": null
         }
       ],
       "totals": {
         "upstreams": 3,
-        "probed": 1313,
-        "alive": 673,
-        "aliveRate": 0.5125666412795126
+        "probed": 1340,
+        "alive": 677,
+        "aliveRate": 0.505223880597015
       },
       "deadChannels": [
         {
           "upstream": "vbskycn",
-          "name": "延边卫视",
-          "host": "l.cztvcloud.com",
+          "name": "东方卫视",
+          "host": "bp-resource-dfl.bestv.cn",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -125,8 +125,30 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "东阳影视生活",
-          "host": "l.cztvcloud.com",
+          "name": "天津卫视",
+          "host": "222.169.85.8",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "黑龙江卫视",
+          "host": "idclive.hljtv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "东方卫视4K",
+          "host": "bp-resource-dfl.bestv.cn",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -148,6 +170,17 @@
         {
           "upstream": "vbskycn",
           "name": "上虞文化影院",
+          "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "上虞新商都",
           "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
@@ -181,17 +214,6 @@
         {
           "upstream": "vbskycn",
           "name": "余姚姚江文化",
-          "host": "l.cztvcloud.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
-          "name": "余姚新闻综合",
           "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
@@ -268,17 +290,6 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "古县综合",
-          "host": "l2fpdktp.live.sxmty.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
           "name": "夹江新闻综合",
           "host": "tvfile.jjrm.org.cn",
           "status": "fail",
@@ -323,6 +334,17 @@
         },
         {
           "upstream": "vbskycn",
+          "name": "平湖民生休闲",
+          "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
           "name": "广元公共",
           "host": "m3u8.channel.dzsm.com",
           "status": "fail",
@@ -345,29 +367,7 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "庆元新闻综合",
-          "host": "l.cztvcloud.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
           "name": "庆元综合",
-          "host": "l.cztvcloud.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
-          "name": "开化国家公园",
           "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
@@ -466,7 +466,18 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "永嘉新闻综合",
+          "name": "松阳综合",
+          "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "武义新闻综合",
           "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
@@ -499,7 +510,7 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "洞头综合",
+          "name": "浙江遂昌",
           "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
@@ -510,8 +521,8 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "浙江遂昌",
-          "host": "l.cztvcloud.com",
+          "name": "滨海新闻综合",
+          "host": "traffic.jbh.tjbh.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -554,6 +565,28 @@
         },
         {
           "upstream": "vbskycn",
+          "name": "绍兴电视台公共",
+          "host": "live.shaoxing.com.cn",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "缙云新闻综合",
+          "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
           "name": "缙云综合",
           "host": "l.cztvcloud.com",
           "status": "fail",
@@ -567,17 +600,6 @@
           "upstream": "vbskycn",
           "name": "苍南新闻综合",
           "host": "l.cztvcloud.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
-          "name": "荆门新闻综合",
-          "host": "stream.jmtv.com.cn",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -631,6 +653,17 @@
         },
         {
           "upstream": "vbskycn",
+          "name": "诸暨新闻综合",
+          "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
           "name": "象山新闻综合",
           "host": "l.cztvcloud.com",
           "status": "fail",
@@ -642,8 +675,8 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "镇江二套社会民生",
-          "host": "zjtv-wshls.homecdn.com",
+          "name": "遂昌综合",
+          "host": "l.cztvcloud.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -653,8 +686,8 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "青田电视台",
-          "host": "l.cztvcloud.com",
+          "name": "长子综合",
+          "host": "www.wxhcgbds.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -686,17 +719,6 @@
         },
         {
           "upstream": "vbskycn",
-          "name": "龙泉新闻综合",
-          "host": "l.cztvcloud.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "vbskycn",
           "name": "龙游新闻综合",
           "host": "l.cztvcloud.com",
           "status": "fail",
@@ -710,6 +732,17 @@
           "upstream": "vbskycn",
           "name": "龙游生活娱乐",
           "host": "l.cztvcloud.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "vbskycn",
+          "name": "之江纪录",
+          "host": "ali-m-l.cztv.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -1291,6 +1324,28 @@
         },
         {
           "upstream": "Guovin",
+          "name": "央视台球",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "央视台球",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
           "name": "风云音乐",
           "host": "hls-gateway.vpstv.net",
           "status": "fail",
@@ -1512,6 +1567,17 @@
         {
           "upstream": "Guovin",
           "name": "黑龙江卫视",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "黑龙江卫视",
           "host": "2409:8087:8:21::18",
           "status": "fail",
           "dead": true,
@@ -1667,17 +1733,6 @@
           "upstream": "Guovin",
           "name": "广西卫视",
           "host": "zby.130519.xyz",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "Guovin",
-          "name": "广西卫视",
-          "host": "hlscdn.liangtv.cn",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -2138,6 +2193,17 @@
         },
         {
           "upstream": "Guovin",
+          "name": "广东体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
           "name": "广东卫视",
           "host": "2409:8087:8:21::18",
           "status": "fail",
@@ -2193,6 +2259,39 @@
         },
         {
           "upstream": "Guovin",
+          "name": "浙江教育",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "浙江新闻",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "浙江新闻",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
           "name": "浙江教科",
           "host": "ysp.lml1971.ccwu.cc",
           "status": "fail",
@@ -2204,8 +2303,8 @@
         },
         {
           "upstream": "Guovin",
-          "name": "湖州公共",
-          "host": "hzcm-live.media.hugd.com",
+          "name": "浙江经济",
+          "host": "ali-m-l.cztv.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -2215,8 +2314,19 @@
         },
         {
           "upstream": "Guovin",
-          "name": "湖州新闻综合",
-          "host": "hzcm-live.media.hugd.com",
+          "name": "之江纪录",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "浙江经视",
+          "host": "ali-m-l.cztv.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -2237,8 +2347,19 @@
         },
         {
           "upstream": "Guovin",
-          "name": "萧山新闻综合",
-          "host": "l.cztvcloud.com",
+          "name": "浙江数码时代",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "浙江休闲台",
+          "host": "ali-m-l.cztv.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -3392,17 +3513,6 @@
         },
         {
           "upstream": "Guovin",
-          "name": "海南新闻",
-          "host": "ls.qingting.fm",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "Guovin",
           "name": "海南文旅",
           "host": "nn.7x9d.cn",
           "status": "fail",
@@ -3636,17 +3746,6 @@
           "upstream": "Guovin",
           "name": "邢台综合",
           "host": "jwplay.hebyun.com.cn",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "Guovin",
-          "name": "河北农民",
-          "host": "ls.qingting.fm",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -4646,6 +4745,17 @@
         },
         {
           "upstream": "Guovin",
+          "name": "凤凰香港",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
           "name": "凤凰卫视",
           "host": "php.jdshipin.com",
           "status": "fail",
@@ -4659,6 +4769,39 @@
           "upstream": "Guovin",
           "name": "TVBS亚洲",
           "host": "m.italkbbtv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "纬来体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "纬来体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "纬来体育",
+          "host": "epg.pw",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -4791,6 +4934,17 @@
           "upstream": "Guovin",
           "name": "无线新闻",
           "host": "php.jdshipin.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "三立新闻",
+          "host": "epg.pw",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5240,6 +5394,39 @@
         },
         {
           "upstream": "Guovin",
+          "name": "精品体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "精品体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "精品体育",
+          "host": "epg.pw",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
           "name": "天津体育",
           "host": "154.12.37.196",
           "status": "fail",
@@ -5319,6 +5506,17 @@
           "upstream": "Guovin",
           "name": "睛彩广场舞",
           "host": "2409:8087:1e01:20::3",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "Guovin",
+          "name": "足球频道",
+          "host": "epg.pw",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5526,8 +5724,30 @@
         },
         {
           "upstream": "iptv-org",
+          "name": "Angel TV Chinese (720p)",
+          "host": "janya-digimix.akamaized.net",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
           "name": "Anshun Comprehensive News Channel",
           "host": "hplayer1.juyun.tv",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
+          "name": "Arirang TV (1080p)",
+          "host": "amdlive-ch01.ctnd.com.edgesuite.net",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5581,8 +5801,8 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "CCTV+ 1 (600p) [Not 24/7]",
-          "host": "cd-live-stream.news.cctvplus.com",
+          "name": "CCTV-1 HD (1080p)",
+          "host": "69.30.245.50",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5592,8 +5812,8 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "CCTV-1 HD (1080p)",
-          "host": "69.30.245.50",
+          "name": "CCTV-4 Europe",
+          "host": "r.eu.cdn-redge.media",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5627,6 +5847,17 @@
           "upstream": "iptv-org",
           "name": "CCTV-6 [Geo-blocked]",
           "host": "live.eac-news.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
+          "name": "CCTV-6 HD (1080p)",
+          "host": "69.30.245.50",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -5834,17 +6065,6 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "CreaTV Channel 15 (720p)",
-          "host": "reflect-creatv.cablecast.tv",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "iptv-org",
           "name": "CTi Variety (720p)",
           "host": "23.237.10.66",
           "status": "fail",
@@ -5891,6 +6111,17 @@
           "upstream": "iptv-org",
           "name": "DaAi 2 (720p)",
           "host": "pulltv2.wanfudaluye.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
+          "name": "DAAI TV",
+          "host": "pull.daaiplus.com",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -6175,17 +6406,6 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "Hunan Politics & Law Channel",
-          "host": "35848-live.hlsplay.aodianyun.com",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "iptv-org",
           "name": "Hunan Womens Channel [Geo-blocked]",
           "host": "35848.hlsplay.aodianyun.com",
           "status": "fail",
@@ -6406,17 +6626,6 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "Jingmen Comprehensive News Channel",
-          "host": "stream.jmtv.com.cn",
-          "status": "fail",
-          "dead": true,
-          "resolution": null,
-          "codec": null,
-          "bitrate": 0,
-          "error": null
-        },
-        {
-          "upstream": "iptv-org",
           "name": "Jiuquan TV News Comprehensive Channel (576p)",
           "host": "117.156.28.119",
           "status": "fail",
@@ -6538,8 +6747,8 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "Nei Monggol TV (960p)",
-          "host": "cdn4.skygo.mn",
+          "name": "Ningxia Satellite Channel (576p)",
+          "host": "39.134.115.163",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -6549,8 +6758,19 @@
         },
         {
           "upstream": "iptv-org",
-          "name": "Ningxia Satellite Channel (576p)",
-          "host": "39.134.115.163",
+          "name": "now Baogu Movies",
+          "host": "70.39.201.210",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
+          "name": "now Chinese Drama Channel",
+          "host": "70.39.201.210",
           "status": "fail",
           "dead": true,
           "resolution": null,
@@ -7011,6 +7231,28 @@
         },
         {
           "upstream": "iptv-org",
+          "name": "Videoland Drama",
+          "host": "70.39.201.210",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
+          "name": "Videoland Movie",
+          "host": "70.39.201.210",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
           "name": "ViuTV (1080i)",
           "host": "php.jdshipin.com",
           "status": "fail",
@@ -7132,6 +7374,17 @@
         },
         {
           "upstream": "iptv-org",
+          "name": "Zhejiang International Channel",
+          "host": "ali-m-l.cztv.com",
+          "status": "fail",
+          "dead": true,
+          "resolution": null,
+          "codec": null,
+          "bitrate": 0,
+          "error": null
+        },
+        {
+          "upstream": "iptv-org",
           "name": "Zhejiang Minsheng Leisure",
           "host": "splay-qukan.cztv.com",
           "status": "fail",
@@ -7153,18 +7406,18 @@
           "error": null
         }
       ],
-      "deadChannelTotal": 640
+      "deadChannelTotal": 663
     },
     "upstreams": [
       {
         "name": "vbskycn",
-        "channels": 300,
-        "urls": 299,
+        "channels": 316,
+        "urls": 316,
         "groups": 10,
         "fetchOk": true,
-        "probed": 300,
-        "alive": 245,
-        "aliveRate": 0.817,
+        "probed": 316,
+        "alive": 258,
+        "aliveRate": 0.816,
         "note": ""
       },
       {
@@ -7174,36 +7427,36 @@
         "groups": 37,
         "fetchOk": true,
         "probed": 775,
-        "alive": 338,
-        "aliveRate": 0.436,
+        "alive": 323,
+        "aliveRate": 0.417,
         "note": ""
       },
       {
         "name": "iptv-org",
-        "channels": 233,
-        "urls": 238,
-        "groups": 31,
+        "channels": 244,
+        "urls": 249,
+        "groups": 33,
         "fetchOk": true,
-        "probed": 238,
-        "alive": 90,
-        "aliveRate": 0.378,
+        "probed": 249,
+        "alive": 96,
+        "aliveRate": 0.386,
         "note": ""
       }
     ],
     "totals": {
       "upstreams": 3,
-      "channels": 879,
-      "mergedChannels": 862,
-      "groups": 65,
-      "probed": 1313,
-      "alive": 673,
-      "aliveRate": 0.5125666412795126
+      "channels": 906,
+      "mergedChannels": 886,
+      "groups": 66,
+      "probed": 1340,
+      "alive": 677,
+      "aliveRate": 0.505223880597015
     },
     "deadChannels": [
       {
         "upstream": "vbskycn",
-        "name": "延边卫视",
-        "host": "l.cztvcloud.com",
+        "name": "东方卫视",
+        "host": "bp-resource-dfl.bestv.cn",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7213,8 +7466,30 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "东阳影视生活",
-        "host": "l.cztvcloud.com",
+        "name": "天津卫视",
+        "host": "222.169.85.8",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "黑龙江卫视",
+        "host": "idclive.hljtv.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "东方卫视4K",
+        "host": "bp-resource-dfl.bestv.cn",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7236,6 +7511,17 @@
       {
         "upstream": "vbskycn",
         "name": "上虞文化影院",
+        "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "上虞新商都",
         "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
@@ -7269,17 +7555,6 @@
       {
         "upstream": "vbskycn",
         "name": "余姚姚江文化",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
-        "name": "余姚新闻综合",
         "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
@@ -7356,17 +7631,6 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "古县综合",
-        "host": "l2fpdktp.live.sxmty.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
         "name": "夹江新闻综合",
         "host": "tvfile.jjrm.org.cn",
         "status": "fail",
@@ -7411,6 +7675,17 @@
       },
       {
         "upstream": "vbskycn",
+        "name": "平湖民生休闲",
+        "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
         "name": "广元公共",
         "host": "m3u8.channel.dzsm.com",
         "status": "fail",
@@ -7433,29 +7708,7 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "庆元新闻综合",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
         "name": "庆元综合",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
-        "name": "开化国家公园",
         "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
@@ -7554,7 +7807,18 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "永嘉新闻综合",
+        "name": "松阳综合",
+        "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "武义新闻综合",
         "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
@@ -7587,7 +7851,7 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "洞头综合",
+        "name": "浙江遂昌",
         "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
@@ -7598,8 +7862,8 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "浙江遂昌",
-        "host": "l.cztvcloud.com",
+        "name": "滨海新闻综合",
+        "host": "traffic.jbh.tjbh.com",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7642,6 +7906,28 @@
       },
       {
         "upstream": "vbskycn",
+        "name": "绍兴电视台公共",
+        "host": "live.shaoxing.com.cn",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "缙云新闻综合",
+        "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
         "name": "缙云综合",
         "host": "l.cztvcloud.com",
         "status": "fail",
@@ -7655,17 +7941,6 @@
         "upstream": "vbskycn",
         "name": "苍南新闻综合",
         "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
-        "name": "荆门新闻综合",
-        "host": "stream.jmtv.com.cn",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7719,6 +7994,17 @@
       },
       {
         "upstream": "vbskycn",
+        "name": "诸暨新闻综合",
+        "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
         "name": "象山新闻综合",
         "host": "l.cztvcloud.com",
         "status": "fail",
@@ -7730,8 +8016,8 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "镇江二套社会民生",
-        "host": "zjtv-wshls.homecdn.com",
+        "name": "遂昌综合",
+        "host": "l.cztvcloud.com",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7741,8 +8027,8 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "青田电视台",
-        "host": "l.cztvcloud.com",
+        "name": "长子综合",
+        "host": "www.wxhcgbds.com",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -7774,17 +8060,6 @@
       },
       {
         "upstream": "vbskycn",
-        "name": "龙泉新闻综合",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "vbskycn",
         "name": "龙游新闻综合",
         "host": "l.cztvcloud.com",
         "status": "fail",
@@ -7798,6 +8073,17 @@
         "upstream": "vbskycn",
         "name": "龙游生活娱乐",
         "host": "l.cztvcloud.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "vbskycn",
+        "name": "之江纪录",
+        "host": "ali-m-l.cztv.com",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -8379,6 +8665,28 @@
       },
       {
         "upstream": "Guovin",
+        "name": "央视台球",
+        "host": "epg.pw",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
+        "name": "央视台球",
+        "host": "epg.pw",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
         "name": "风云音乐",
         "host": "hls-gateway.vpstv.net",
         "status": "fail",
@@ -8600,6 +8908,17 @@
       {
         "upstream": "Guovin",
         "name": "黑龙江卫视",
+        "host": "epg.pw",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
+        "name": "黑龙江卫视",
         "host": "2409:8087:8:21::18",
         "status": "fail",
         "dead": true,
@@ -8755,17 +9074,6 @@
         "upstream": "Guovin",
         "name": "广西卫视",
         "host": "zby.130519.xyz",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "广西卫视",
-        "host": "hlscdn.liangtv.cn",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -9226,6 +9534,17 @@
       },
       {
         "upstream": "Guovin",
+        "name": "广东体育",
+        "host": "epg.pw",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
         "name": "广东卫视",
         "host": "2409:8087:8:21::18",
         "status": "fail",
@@ -9281,6 +9600,39 @@
       },
       {
         "upstream": "Guovin",
+        "name": "浙江教育",
+        "host": "ali-m-l.cztv.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
+        "name": "浙江新闻",
+        "host": "ali-m-l.cztv.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
+        "name": "浙江新闻",
+        "host": "ali-m-l.cztv.com",
+        "status": "fail",
+        "dead": true,
+        "resolution": null,
+        "codec": null,
+        "bitrate": 0,
+        "error": null
+      },
+      {
+        "upstream": "Guovin",
         "name": "浙江教科",
         "host": "ysp.lml1971.ccwu.cc",
         "status": "fail",
@@ -9292,107 +9644,8 @@
       },
       {
         "upstream": "Guovin",
-        "name": "湖州公共",
-        "host": "hzcm-live.media.hugd.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "湖州新闻综合",
-        "host": "hzcm-live.media.hugd.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "浙江民生休闲",
-        "host": "ysp.lml1971.ccwu.cc",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "萧山新闻综合",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "普陀电视台",
-        "host": "l.cztvcloud.com",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "北京新闻",
-        "host": "iptv.huuc.edu.cn",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "北京新闻",
-        "host": "2409:8087:1:20:20::2a",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "上海纪实",
-        "host": "iptv.huuc.edu.cn",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "上海都市",
-        "host": "zby.130519.xyz",
-        "status": "fail",
-        "dead": true,
-        "resolution": null,
-        "codec": null,
-        "bitrate": 0,
-        "error": null
-      },
-      {
-        "upstream": "Guovin",
-        "name": "东方影视",
-        "host": "zby.130519.xyz",
+        "name": "浙江经济",
+        "host": "ali-m-l.cztv.com",
         "status": "fail",
         "dead": true,
         "resolution": null,
@@ -9401,7 +9654,7 @@
         "error": null
       }
     ],
-    "deadChannelTotal": 640
+    "deadChannelTotal": 663
   },
   "vod": {
     "available": true,
@@ -14031,7 +14284,7 @@
   "drift": {
     "available": true,
     "path": "report/drift.json",
-    "generatedAt": "2026-12-24T03:40:29+00:00",
+    "generatedAt": "2026-12-25T03:23:50+00:00",
     "timeoutSeconds": 15,
     "upstreams": [
       {
@@ -14039,7 +14292,7 @@
         "enabled": false,
         "ok": false,
         "httpStatus": 404,
-        "latencyMs": 32.5,
+        "latencyMs": 89.8,
         "status": "broken",
         "changed": false,
         "error": "HTTP 404",
@@ -14050,7 +14303,7 @@
         "enabled": true,
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 36.4,
+        "latencyMs": 36,
         "status": "ok",
         "changed": false,
         "error": null,
@@ -14061,7 +14314,7 @@
         "enabled": false,
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 51.9,
+        "latencyMs": 155.8,
         "status": "ok",
         "changed": false,
         "error": null,
@@ -14070,7 +14323,7 @@
             "url": "https://gh-proxy.com/raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt",
             "ok": true,
             "httpStatus": 200,
-            "latencyMs": 168,
+            "latencyMs": 140.9,
             "error": null
           }
         ]
@@ -14080,7 +14333,7 @@
         "enabled": true,
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 95.1,
+        "latencyMs": 167.8,
         "status": "ok",
         "changed": false,
         "error": null,
@@ -14091,7 +14344,7 @@
         "enabled": true,
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 69.1,
+        "latencyMs": 136.6,
         "status": "ok",
         "changed": false,
         "error": null,
@@ -14100,7 +14353,7 @@
             "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
             "ok": true,
             "httpStatus": 200,
-            "latencyMs": 130.4,
+            "latencyMs": 72.1,
             "error": null
           }
         ]
@@ -14119,7 +14372,7 @@
       "md5Mismatch": false,
       "sizeBytes": 0,
       "note": "config.sites.json 未找到（已试 1 个候选路径）；跳过 jar 漂移检查（本机未装客户端或未导入源包）",
-      "checkedAt": "2026-12-24T03:40:29+00:00"
+      "checkedAt": "2026-12-25T03:23:50+00:00"
     },
     "summary": {
       "urls": 7,
@@ -14132,10 +14385,10 @@
   },
   "vodSecurity": {
     "available": true,
-    "generatedAt": "2026-12-24T03:32:20+0000",
+    "generatedAt": "2026-12-25T03:15:53+0000",
     "totals": {
-      "total": 1342,
-      "pass": 1332,
+      "total": 1321,
+      "pass": 1311,
       "suspect": 2,
       "blocked": 8
     },
@@ -14237,29 +14490,29 @@
     }
   },
   "health": {
-    "updatedAt": "2026-12-24T03:40:29.573Z",
+    "updatedAt": "2026-12-25T03:23:50.628Z",
     "source": "report/latest.json",
     "upstreams": [
       {
         "name": "vbskycn",
-        "aliveRate": 0.817,
-        "channels": 300,
-        "probed": 300,
-        "alive": 245
+        "aliveRate": 0.816,
+        "channels": 316,
+        "probed": 316,
+        "alive": 258
       },
       {
         "name": "Guovin",
-        "aliveRate": 0.436,
+        "aliveRate": 0.417,
         "channels": 346,
         "probed": 775,
-        "alive": 338
+        "alive": 323
       },
       {
         "name": "iptv-org",
-        "aliveRate": 0.378,
-        "channels": 233,
-        "probed": 238,
-        "alive": 90
+        "aliveRate": 0.386,
+        "channels": 244,
+        "probed": 249,
+        "alive": 96
       }
     ]
   }
