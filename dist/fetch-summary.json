@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:15:44.590Z",
+  "generatedAt": "2026-12-26T03:11:08.183Z",
   "upstreams": [
     {
       "name": "vbskycn",
@@ -7,9 +7,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-      "channels": 316,
+      "channels": 307,
       "groups": 10,
-      "urls": 316,
+      "urls": 307,
       "error": null,
       "attempts": [
         {
@@ -41,9 +41,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-      "channels": 244,
+      "channels": 245,
       "groups": 33,
-      "urls": 249,
+      "urls": 250,
       "error": null,
       "attempts": [
         {
@@ -54,16 +54,16 @@
     }
   ],
   "merged": {
-    "channels": 886,
-    "urls": 1612,
+    "channels": 883,
+    "urls": 1602,
     "groupCount": 66,
     "groupDistribution": {
-      "央视频道": 32,
+      "央视频道": 27,
       "卫视频道": 37,
       "电影频道": 81,
       "数字频道": 2,
       "儿童频道": 9,
-      "地方频道": 167,
+      "地方频道": 168,
       "纪录频道": 18,
       "解说频道": 2,
       "音乐频道": 4,
@@ -110,7 +110,7 @@
       "财经": 7,
       "综艺": 13,
       "体育": 9,
-      "Movies": 17,
+      "Movies": 18,
       "Education": 10,
       "文化": 10,
       "纪实": 5,
