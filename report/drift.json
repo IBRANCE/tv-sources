@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T03:19:44+00:00",
+  "generatedAt": "2026-12-28T03:08:00+00:00",
   "timeoutSeconds": 15,
   "concurrency": 4,
-  "elapsedSeconds": 0.2,
+  "elapsedSeconds": 0.3,
   "upstreamsFile": "upstreams.json",
   "upstreams": [
     {
@@ -14,7 +14,7 @@
       "ok": false,
       "status": "broken",
       "httpStatus": 404,
-      "latencyMs": 33.8,
+      "latencyMs": 198.2,
       "method": "HEAD",
       "error": "HTTP 404",
       "changed": false,
@@ -30,7 +30,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 35.4,
+      "latencyMs": 128.7,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -46,7 +46,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 63.7,
+      "latencyMs": 193.3,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -57,7 +57,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 116.9,
+          "latencyMs": 183.6,
           "method": "HEAD",
           "error": null
         }
@@ -72,7 +72,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 41.7,
+      "latencyMs": 100.3,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -88,7 +88,7 @@
       "ok": true,
       "status": "ok",
       "httpStatus": 200,
-      "latencyMs": 81.0,
+      "latencyMs": 176.3,
       "method": "HEAD",
       "error": null,
       "changed": false,
@@ -99,7 +99,7 @@
           "host": "gh-proxy.com",
           "ok": true,
           "httpStatus": 200,
-          "latencyMs": 110.6,
+          "latencyMs": 136.0,
           "method": "HEAD",
           "error": null
         }
@@ -134,7 +134,7 @@
     "broken": false,
     "md5Mismatch": false,
     "consecutiveBroken": 0,
-    "checkedAt": "2026-12-26T03:19:44+00:00",
+    "checkedAt": "2026-12-28T03:08:00+00:00",
     "note": "config.sites.json 未找到（已试 1 个候选路径）；跳过 jar 漂移检查（本机未装客户端或未导入源包）"
   }
 }

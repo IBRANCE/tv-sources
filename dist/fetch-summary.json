@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:11:08.183Z",
+  "generatedAt": "2026-12-28T03:00:04.059Z",
   "upstreams": [
     {
       "name": "vbskycn",
@@ -7,9 +7,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-      "channels": 307,
+      "channels": 303,
       "groups": 10,
-      "urls": 307,
+      "urls": 303,
       "error": null,
       "attempts": [
         {
@@ -41,9 +41,9 @@
       "format": "m3u",
       "ok": true,
       "urlUsed": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-      "channels": 245,
+      "channels": 246,
       "groups": 33,
-      "urls": 250,
+      "urls": 251,
       "error": null,
       "attempts": [
         {
@@ -54,8 +54,8 @@
     }
   ],
   "merged": {
-    "channels": 883,
-    "urls": 1602,
+    "channels": 882,
+    "urls": 1598,
     "groupCount": 66,
     "groupDistribution": {
       "央视频道": 27,
@@ -63,8 +63,8 @@
       "电影频道": 81,
       "数字频道": 2,
       "儿童频道": 9,
-      "地方频道": 168,
-      "纪录频道": 18,
+      "地方频道": 165,
+      "纪录频道": 19,
       "解说频道": 2,
       "音乐频道": 4,
       "春晚频道": 17,
@@ -115,7 +115,7 @@
       "文化": 10,
       "纪实": 5,
       "音乐": 3,
-      "生活": 8,
+      "生活": 9,
       "经典": 1,
       "气象": 1,
       "动画": 3,

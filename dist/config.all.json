@@ -121,6 +121,12 @@
       "key": "魔都资源_77791ef6"
     },
     {
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "key": "360资源_b06ceb0b"
+    },
+    {
       "name": "天涯资源",
       "type": 1,
       "api": "https://tyyszy.com/api.php/provide/vod/",
@@ -429,6 +435,12 @@
       "key": "疯AV_6935d39d"
     },
     {
+      "name": "秀秀",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiuxiu.py",
+      "key": "秀秀_c9a44d05"
+    },
+    {
       "name": "亚色影库",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yaseyingku.py",
@@ -451,6 +463,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/rijiushengqing.py",
       "key": "日久生情_ade7b88e"
+    },
+    {
+      "name": "国色天香",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/guotianxiang.py",
+      "key": "国色天香_28900228"
     },
     {
       "name": "抖阴",
@@ -499,12 +517,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/getav.py",
       "key": "GetAV_23c5c69e"
-    },
-    {
-      "name": "X99视频导航",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/x99dh_video.py",
-      "key": "X99视频导航_4979ded0"
     },
     {
       "name": "影视 | 天涯",
@@ -1019,13 +1031,6 @@
       "key": "哔哩_X_67fb7fe1"
     },
     {
-      "name": "采集集合+",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-      "ext": "0",
-      "key": "采集集合__958a9bc9"
-    },
-    {
       "name": "老张影视",
       "type": 4,
       "api": "http://zhangqun1818.serv00.net/zh/2242.php",
@@ -1038,35 +1043,12 @@
       "key": "影视播放_af142d6c"
     },
     {
-      "name": "Emby丨JS",
-      "type": 3,
-      "api": "https://17264.kstore.space/Emby.js",
-      "searchable": 1,
-      "filterable": 0,
-      "key": "Emby丨JS_80bf5fe7"
-    },
-    {
-      "name": "采集┃聚合",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
-      "searchable": 1,
-      "key": "采集_聚合_0f2da0b4"
-    },
-    {
       "name": "简易 | 免扫",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
       "searchable": 1,
       "filterable": 1,
       "key": "简易_免扫_a06c0648"
-    },
-    {
-      "name": "ITalkBB • 外",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/ITalkBBTV.py",
-      "searchable": 1,
-      "filterable": 0,
-      "key": "ITalkBB_外_3356d8cf"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1085,22 +1067,16 @@
       "key": "金陵_影视_2c97d3d8"
     },
     {
-      "name": "官源 • 360",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
-      "key": "官源_360_1055bfd5"
-    },
-    {
       "name": "官源 • 腾讯",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js",
       "key": "官源_腾讯_ad2f335b"
     },
     {
-      "name": "官源 • 优酷",
+      "name": "聚合 • 网易公版",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E4%BC%98%E9%85%B7.js",
-      "key": "官源_优酷_8aa6f164"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
+      "key": "聚合_网易公版_6b446859"
     },
     {
       "name": "影视 • 率率[直连]",
@@ -1173,20 +1149,20 @@
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-26T03:11:20+0000",
-    "siteCount": 166,
+    "generatedAt": "2026-12-28T03:00:16+0000",
+    "siteCount": 163,
     "scan": {
-      "total": 1331,
-      "pass": 1321,
-      "suspect": 2,
-      "blocked": 8
+      "total": 1341,
+      "pass": 1324,
+      "suspect": 8,
+      "blocked": 9
     },
     "probe": {
-      "probed": 1178,
-      "unpoppable": 707,
-      "passed": 166,
-      "dropped": 1157,
-      "passRate": 0.352,
+      "probed": 1187,
+      "unpoppable": 712,
+      "passed": 163,
+      "dropped": 1169,
+      "passRate": 0.343,
       "report": "report/vod-probe-public.json"
     }
   }
