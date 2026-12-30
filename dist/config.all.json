@@ -333,6 +333,12 @@
       "key": "熊猫福利_c1209b01"
     },
     {
+      "name": "悦色TV",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yuesetv.py",
+      "key": "悦色TV_2208a7c7"
+    },
+    {
       "name": "四色",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/sise.py",
@@ -483,6 +489,12 @@
       "key": "抖阴_100a50a4"
     },
     {
+      "name": "九合一",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/jiuheyi.py",
+      "key": "九合一_4c4194ec"
+    },
+    {
       "name": "蝴蝶·ThisAV完整版",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/thisav.py",
@@ -511,6 +523,12 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/jingxian.py",
       "key": "精仙阁_4a5980a6"
+    },
+    {
+      "name": "三年高考五年模拟",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/gaokao.py",
+      "key": "三年高考五年模拟_6f39daeb"
     },
     {
       "name": "GetAV",
@@ -683,6 +701,15 @@
       "key": "建安资源_刺桐_eede4d05"
     },
     {
+      "name": "电视 | 直播[js]",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
+      "searchable": 1,
+      "filterable": 1,
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt",
+      "key": "电视_直播_js__c19b4116"
+    },
+    {
       "name": "旺旺┃二号",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod/",
@@ -713,19 +740,19 @@
       "key": "IK_43736c52"
     },
     {
-      "name": "DD┃资源",
-      "type": 1,
-      "api": "https://dd.jzcbed.xyz/api.php/provide/vod/",
-      "searchable": 1,
-      "filterable": 1,
-      "key": "DD_资源_3d2eacf2"
-    },
-    {
       "name": "魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "key": "魔都资源_602e3310"
+    },
+    {
+      "name": "茅台资源",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "filterable": 1,
+      "key": "茅台资源_5e1dd287"
     },
     {
       "name": "茅台资源",
@@ -1086,10 +1113,10 @@
       "key": "金陵_影视_2c97d3d8"
     },
     {
-      "name": "聚合 • 网易公版",
+      "name": "官源 • 360",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
-      "key": "聚合_网易公版_6b446859"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
+      "key": "官源_360_1055bfd5"
     },
     {
       "name": "影视 • 量子[直连]",
@@ -1158,24 +1185,32 @@
       "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "key": "影视_暴風_直连__982c8c7b"
+    },
+    {
+      "name": "新浪资源",
+      "type": 1,
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "key": "新浪资源_e42562f8"
     }
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-29T04:46:59+0000",
-    "siteCount": 165,
+    "generatedAt": "2026-12-30T03:36:29+0000",
+    "siteCount": 170,
     "scan": {
-      "total": 1351,
-      "pass": 1334,
+      "total": 1354,
+      "pass": 1336,
       "suspect": 8,
-      "blocked": 9
+      "blocked": 10
     },
     "probe": {
-      "probed": 1194,
-      "unpoppable": 719,
-      "passed": 165,
-      "dropped": 1177,
-      "passRate": 0.347,
+      "probed": 1196,
+      "unpoppable": 716,
+      "passed": 170,
+      "dropped": 1174,
+      "passRate": 0.354,
       "report": "report/vod-probe-public.json"
     }
   }
