@@ -393,13 +393,6 @@
       "key": "影视_TY影视_js__c8d8194a"
     },
     {
-      "name": "网盘 | 奇点搜索[js]",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/js/duanjutv.js",
-      "ext": "{\"playArgOrder\":\"vbox\"}",
-      "key": "网盘_奇点搜索_js__d72b4000"
-    },
-    {
       "name": "网盘 | 库库光影[js]",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/js/kzzy.js",
@@ -453,12 +446,6 @@
       "key": "黄色仓库_cf9a85b4"
     },
     {
-      "name": "海角社区",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
-      "key": "海角社区_69a3b18c"
-    },
-    {
       "name": "看片视频",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kpsp.py",
@@ -501,12 +488,6 @@
       "key": "一抖阁_bdc92976"
     },
     {
-      "name": "熊猫直播",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/pandalive.py",
-      "key": "熊猫直播_758c638a"
-    },
-    {
       "name": "PandaLive专业版",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/pandalive_pro.py",
@@ -535,12 +516,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiongmao.py",
       "key": "熊猫福利_c1209b01"
-    },
-    {
-      "name": "悦色TV",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yuesetv.py",
-      "key": "悦色TV_2208a7c7"
     },
     {
       "name": "四色",
@@ -643,12 +618,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/airav.py",
       "key": "疯AV_6935d39d"
-    },
-    {
-      "name": "秀秀",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiuxiu.py",
-      "key": "秀秀_c9a44d05"
     },
     {
       "name": "亚色影库",
@@ -891,27 +860,11 @@
       "key": "最大资源_刺桐_53aaaeba"
     },
     {
-      "name": "爱奇艺资源┃刺桐",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "key": "爱奇艺资源_刺桐_acd47931"
-    },
-    {
       "name": "建安资源┃刺桐",
       "type": 1,
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/",
       "searchable": 1,
       "key": "建安资源_刺桐_eede4d05"
-    },
-    {
-      "name": "电视 | 直播[js]",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
-      "searchable": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt",
-      "key": "电视_直播_js__c19b4116"
     },
     {
       "name": "旺旺┃二号",
@@ -1267,6 +1220,13 @@
       "key": "哔哩_X_67fb7fe1"
     },
     {
+      "name": "采集集合+",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
+      "ext": "0",
+      "key": "采集集合__958a9bc9"
+    },
+    {
       "name": "老张影视",
       "type": 4,
       "api": "http://zhangqun1818.serv00.net/zh/2242.php",
@@ -1277,6 +1237,13 @@
       "type": 4,
       "api": "http://zhangqun1818.serv00.net/zh/2243.php",
       "key": "影视播放_af142d6c"
+    },
+    {
+      "name": "采集┃聚合",
+      "type": 4,
+      "api": "http://zhangqun1818.serv00.net/cj/cjjh.php?ac=list",
+      "searchable": 1,
+      "key": "采集_聚合_0f2da0b4"
     },
     {
       "name": "简易 | 免扫",
@@ -1291,14 +1258,6 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js",
       "key": "闪雷_MP4_bf1ff97d"
-    },
-    {
-      "name": "茶杯狐 • cupfox.in",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
-      "searchable": 1,
-      "filterable": 0,
-      "key": "茶杯狐_cupfox_in_5521321f"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1317,10 +1276,16 @@
       "key": "金陵_影视_2c97d3d8"
     },
     {
-      "name": "官源 • 360",
+      "name": "官源 • 腾讯",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
-      "key": "官源_360_1055bfd5"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js",
+      "key": "官源_腾讯_ad2f335b"
+    },
+    {
+      "name": "聚合 • 网易公版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
+      "key": "聚合_网易公版_6b446859"
     },
     {
       "name": "🐮【免费分享】🐮",
@@ -2821,13 +2786,13 @@
   ],
   "_pack": {
     "kind": "local-pool",
-    "siteCount": 334,
+    "siteCount": 329,
     "probe": {
-      "probed": 1196,
-      "passed": 170,
-      "alive": 166,
+      "probed": 1192,
+      "passed": 164,
+      "alive": 161,
       "jarOnly": 168,
-      "dropped": 419,
+      "dropped": 424,
       "report": "report/vod-probe-public.json"
     },
     "note": "csp_ 站未做可播探测（CI 无 jar 支撑），只靠 scan-vod 的 jar md5/可达性把关"
