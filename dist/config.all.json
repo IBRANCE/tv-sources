@@ -242,6 +242,12 @@
       "key": "黄色仓库_cf9a85b4"
     },
     {
+      "name": "海角社区",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/hjsq.py",
+      "key": "海角社区_69a3b18c"
+    },
+    {
       "name": "看片视频",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/kpsp.py",
@@ -300,12 +306,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/baopianku.py",
       "key": "爆片库_d7961f4e"
-    },
-    {
-      "name": "采集聚合",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/juhe.py",
-      "key": "采集聚合_912b9799"
     },
     {
       "name": "熊猫福利",
@@ -416,6 +416,12 @@
       "key": "疯AV_6935d39d"
     },
     {
+      "name": "秀秀",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/xiuxiu.py",
+      "key": "秀秀_c9a44d05"
+    },
+    {
       "name": "亚色影库",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yaseyingku.py",
@@ -476,6 +482,12 @@
       "key": "茄子精品_afbe091e"
     },
     {
+      "name": "57短剧(Python)",
+      "type": 3,
+      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/57duanju.py",
+      "key": "57短剧_Python__43badc21"
+    },
+    {
       "name": "阅妹阁聚合",
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/yumeige_agg.py",
@@ -504,12 +516,6 @@
       "type": 3,
       "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/getav.py",
       "key": "GetAV_23c5c69e"
-    },
-    {
-      "name": "X99视频导航",
-      "type": 3,
-      "api": "https://IBRANCE.github.io/meow-sources-hub/packs/scripts/py/x99dh_video.py",
-      "key": "X99视频导航_4979ded0"
     },
     {
       "name": "影视 | 天涯",
@@ -1050,10 +1056,12 @@
       "key": "简易_免扫_a06c0648"
     },
     {
-      "name": "闪雷 • MP4",
+      "name": "茶杯狐 • cupfox.in",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js",
-      "key": "闪雷_MP4_bf1ff97d"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%8C%B6%E6%9D%AF%E7%8B%90.js",
+      "searchable": 1,
+      "filterable": 0,
+      "key": "茶杯狐_cupfox_in_5521321f"
     },
     {
       "name": "欧乐影院 • 外",
@@ -1072,10 +1080,10 @@
       "key": "金陵_影视_2c97d3d8"
     },
     {
-      "name": "官源 • 腾讯",
+      "name": "官源 • 360",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js",
-      "key": "官源_腾讯_ad2f335b"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js",
+      "key": "官源_360_1055bfd5"
     },
     {
       "name": "聚合 • 网易公版",
@@ -1150,24 +1158,33 @@
       "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "key": "影视_暴風_直连__982c8c7b"
+    },
+    {
+      "name": "毒舌 • 电影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E6%AF%92%E8%88%8C%E7%94%B5%E5%BD%B1.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "key": "毒舌_电影_d009efbe"
     }
   ],
   "_pack": {
     "name": "tv-sources 公开聚合包",
-    "generatedAt": "2026-12-31T03:46:02+0000",
-    "siteCount": 164,
+    "generatedAt": "2027-01-01T03:53:39+0000",
+    "siteCount": 166,
     "scan": {
-      "total": 1350,
-      "pass": 1332,
+      "total": 1355,
+      "pass": 1338,
       "suspect": 8,
-      "blocked": 10
+      "blocked": 9
     },
     "probe": {
-      "probed": 1192,
-      "unpoppable": 717,
-      "passed": 164,
-      "dropped": 1176,
-      "passRate": 0.345,
+      "probed": 1197,
+      "unpoppable": 715,
+      "passed": 166,
+      "dropped": 1180,
+      "passRate": 0.344,
       "report": "report/vod-probe-public.json"
     }
   }
